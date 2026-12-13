@@ -134,7 +134,10 @@ export default class CommonTemplate extends ActorDataModel.mixin(CurrencyTemplat
   prepareAbilities({ rollData={}, originalSaves }={}) {
     const flags = this.parent.flags.dnd5e ?? {};
     const { prof = 0, ac } = this.attributes ?? {};
-    Object.values(this.abilities).forEach(a => a.mod = Math.floor((a.value - 10) / 2));
+    // insight modifier equals its value; other abilities use the standard formula
+    Object.entries(this.abilities).forEach(([key, a]) => {
+      a.mod = (key === "ins") ? a.value : Math.floor((a.value - 10) / 2);
+    });
     const checkBonus = simplifyBonus(this.bonuses?.abilities?.check, rollData);
     const saveBonus = simplifyBonus(this.bonuses?.abilities?.save, rollData);
     const dcBonus = simplifyBonus(this.bonuses?.spell?.dc, rollData);

@@ -30,6 +30,7 @@ import { default as registry } from "./module/registry.mjs";
 import Tooltips5e from "./module/tooltips.mjs";
 import * as utils from "./module/utils.mjs";
 import DragDrop5e from "./module/drag-drop.mjs";
+import { registerObscurityHooks } from "./module/obscurity.mjs";
 
 /* -------------------------------------------- */
 /*  Define Module Structure                     */
@@ -108,6 +109,7 @@ Hooks.once("init", function() {
   // Register System Settings
   registerSystemSettings();
   registerSystemKeybindings();
+  registerObscurityHooks();
 
   // Configure module art
   game.dnd5e.moduleArt = new ModuleArt();

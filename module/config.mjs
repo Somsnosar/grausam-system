@@ -123,6 +123,13 @@ DND5E.abilities = {
     fullKey: "sanity",
     defaults: { npc: "wis", vehicle: 0 },
     improvement: false
+  },
+  ins: {
+    label: "DND5E.AbilityIns",
+    abbreviation: "DND5E.AbilityInsAbbr",
+    type: "mental",
+    fullKey: "insight",
+    defaults: { character: 0, npc: 0, vehicle: 0 }
   }
 };
 preLocalize("abilities", { keys: ["label", "abbreviation"] });
