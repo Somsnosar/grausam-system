@@ -1,57 +1,97 @@
 import assert from "node:assert/strict";
 
-// mocks for foundry globals
-globalThis.PIXI = { Circle: class { constructor(x, y, r) { Object.assign(this, { x, y, r }); } toPolygon() { return { circle: [this.x, this.y, this.r] }; } } };
+// mocks for foundry and pixi globals
+class Graphics {
+  calls = [];
+  beginFill() { this.calls.push("fill"); return this; }
+  drawRect() { this.calls.push("rect"); return this; }
+  beginHole() { this.calls.push("hole"); return this; }
+  drawPolygon() { return this; }
+  endHole() { return this; }
+  endFill() { return this; }
+}
+class Sprite { constructor(texture) { this.texture = texture; this.anchor = { copyFrom: () => {} }; } }
+globalThis.PIXI = {
+  Graphics, Sprite, Point: class { constructor(x, y) { this.x = x; this.y = y; } },
+  Circle: class { constructor(x, y, r) { Object.assign(this, { x, y, r }); } toPolygon() { return { circle: [this.x, this.y, this.r] }; } }
+};
 const sightCalls = [];
-globalThis.CONFIG = { Canvas: { polygonBackends: { sight: { create: (origin, cfg) => { sightCalls.push({ origin, cfg }); return { walls: true }; } } } } };
-globalThis.canvas = { dimensions: { distancePixels: 20 }, tokens: { placeables: [], controlled: [] }, tiles: { placeables: [] } };
+globalThis.CONFIG = { Canvas: { polygonBackends: { sight: { create: (origin, cfg) => { sightCalls.push(cfg); return { walls: true }; } } } } };
+globalThis.canvas = { dimensions: { distancePixels: 20 }, stage: {}, tokens: { placeables: [], controlled: [] }, tiles: { placeables: [] } };
+globalThis.foundry = { canvas: { loadTexture: async src => ({ src }) } };
 globalThis.game = { user: { isGM: false } };
-const { defaultDC, targetSettings, viewerTokens, revealSources } = await import("../module/obscurity.mjs");
+const m = await import("../module/obscurity.mjs");
 
 const doc = (flags = {}, actor) => ({ actor, getFlag: (s, k) => flags[k] });
 const npc = cr => ({ type: "npc", system: { details: { cr } } });
 const pc = level => ({ type: "character", system: { details: { level } } });
+const ins = mod => ({ system: { abilities: { ins: { mod } } } });
 
-// derived dc: npcs use cr, characters use level, tiles and objects use 10
-assert.equal(defaultDC(doc({}, npc(8))), 14);
-assert.equal(defaultDC(doc({}, pc(5))), 12);
-assert.equal(defaultDC(doc({}, undefined)), 10);
+// a target needs a fake image; its dc is the default unless set
+assert.equal(m.targetSettings({ document: doc({ insightDC: 15 }) }), null);
+assert.deepEqual(m.targetSettings({ document: doc({ fakeImage: "f.webp" }, npc(8)) }), { fake: "f.webp", dc: 0 });
+assert.deepEqual(m.targetSettings({ document: doc({ fakeImage: "f.webp", insightDC: 20 }, npc(8)) }), { fake: "f.webp", dc: 20 });
 
-// target settings: needs the flag and an image; dc is derived unless set
-assert.equal(targetSettings({ document: doc({ obscured: true }) }), null);
-assert.equal(targetSettings({ document: doc({ obscuredImage: "a.webp" }) }), null);
-assert.deepEqual(targetSettings({ document: doc({ obscured: true, obscuredImage: "a.webp" }, npc(8)) }), { image: "a.webp", dc: 14 });
-assert.deepEqual(targetSettings({ document: doc({ obscured: true, obscuredImage: "a.webp", obscurityDC: 20 }, npc(8)) }), { image: "a.webp", dc: 20 });
-
-// viewers: players see through owned tokens; a gm sees through selected characters only
+// viewers: players through owned tokens, a gm through selected characters only
 const owned = { isOwner: true, actor: pc(3) }, other = { isOwner: false, actor: pc(3) };
 const selectedNpc = { actor: npc(1) }, selectedPc = { actor: pc(3) };
 canvas.tokens.placeables = [owned, other];
-assert.deepEqual(viewerTokens(), [owned]);
-game.user.isGM = true;
-canvas.tokens.controlled = [selectedNpc, selectedPc];
-assert.deepEqual(viewerTokens(), [selectedPc]);
+assert.deepEqual(m.viewerTokens(), [owned]);
+game.user.isGM = true; canvas.tokens.controlled = [selectedNpc, selectedPc];
+assert.deepEqual(m.viewerTokens(), [selectedPc]);
 game.user.isGM = false;
 
-// sources: vision, with each token's own insight (a summon can be higher than its master)
-const master = { actor: { system: { abilities: { ins: { mod: 1 } } } }, vision: { active: true, shape: "masterVision" } };
-const summon = { actor: { system: { abilities: { ins: { mod: 6 } } } }, vision: { active: true, shape: "summonVision" } };
-const blind = { actor: { system: { abilities: { ins: { mod: 9 } } } }, vision: { active: false, shape: "x" } };
+const skilled = { actor: { system: { skills: { ins: { total: 4 } } } }, vision: { active: true, los: "skilledVision" } };
+assert.equal(m.revealSources([skilled])[0].insight, 4);
+
+// vision sources use each token's own insight, so a summon can out-see its master
+const master = { actor: ins(1), vision: { active: true, los: "masterVision" } };
+const summon = { actor: ins(6), vision: { active: true, los: "summonVision" } };
+const blind = { actor: ins(9), vision: { active: false, los: "x" } };
 canvas.tokens.placeables = [master, summon, blind];
-assert.deepEqual(revealSources([master, summon, blind]), [
-  { insight: 1, shape: "masterVision" }, { insight: 6, shape: "summonVision" }
+assert.deepEqual(m.revealSources([master, summon, blind]), [
+  { insight: 1, reduction: 0, shape: "masterVision" }, { insight: 6, reduction: 0, shape: "summonVision" }
 ]);
 
-// effect sources: circle by default, sight polygon with walls, own insight unless overridden
-const lantern = { center: { x: 100, y: 200 }, actor: { flags: { dnd5e: { reveal: { radius: 15, insight: 5 } } }, system: {} } };
-const walled = { center: { x: 0, y: 0 }, actor: { flags: { dnd5e: { reveal: { radius: 10, walls: true } } }, system: { abilities: { ins: { mod: 2 } } } } };
-const stranger = { center: { x: 0, y: 0 }, actor: { flags: { dnd5e: { reveal: { radius: 30, insight: 9 } } }, system: {} } };
-const shared = { center: { x: 5, y: 5 }, actor: { flags: { dnd5e: { reveal: { radius: 5, insight: 4, public: true } } }, system: {} } };
-canvas.tokens.placeables = [lantern, walled, stranger, shared];
-const found = revealSources([lantern, walled]);
-assert.deepEqual(found[0], { insight: 5, shape: { circle: [100, 200, 300] } });   // 15 ft * 20 px
-assert.deepEqual(found[1], { insight: 2, shape: { walls: true } });
-assert.equal(sightCalls[0].cfg.radius, 200);
-assert.deepEqual(found[2], { insight: 4, shape: { circle: [5, 5, 100] } });       // public: seen by everyone
-assert.equal(found.length, 3);                                                     // the stranger's effect is not ours
+// effect areas lower the dc for the viewer's best insight; walls use a sight polygon
+const lantern = { center: { x: 100, y: 200 }, actor: { flags: { dnd5e: { reveal: { radius: 15, reduction: 3 } } } } };
+const walled = { center: { x: 0, y: 0 }, actor: { flags: { dnd5e: { reveal: { radius: 10, reduction: 1, walls: true } } } } };
+canvas.tokens.placeables = [lantern, walled];
+const areas = m.revealSources([master, summon]).slice(2);   // vision sources come first
+assert.deepEqual(areas[0], { insight: 6, reduction: 3, shape: { circle: [100, 200, 300] } });   // 15 ft * 20 px
+assert.deepEqual(areas[1], { insight: 6, reduction: 1, shape: { walls: true } });
+assert.equal(sightCalls[0].radius, 200);
+
+// overlay decisions
+const meshOf = () => {
+  const children = [];
+  return { texture: { width: 100, height: 100 }, anchor: {}, children, toLocal: p => p,
+    addChild(c) { children.push(c); }, };
+};
+const placeable = (flags, mesh) => ({ document: doc(flags, undefined), mesh });
+const mark = child => { child.destroy = function () { this.destroyed = true; }; return child; };
+const fakeFlags = { fakeImage: "fake.webp", insightDC: 12 };
+
+// no fake image: nothing drawn
+let mesh = meshOf(); await m.refreshOverlay(placeable({}, mesh)); assert.equal(mesh.children.length, 0);
+
+// gm with nothing selected sees the true form
+game.user.isGM = true; canvas.tokens.controlled = [];
+mesh = meshOf(); await m.refreshOverlay(placeable(fakeFlags, mesh)); assert.equal(mesh.children.length, 0);
+game.user.isGM = false;
+
+// player who cannot beat the dc sees the plain fake image, with no holes
+const weak = { isOwner: true, actor: ins(2), vision: { active: true, los: { points: [0, 0, 10, 0, 10, 10] } } };
+canvas.tokens.placeables = [weak];
+mesh = meshOf(); await m.refreshOverlay(placeable(fakeFlags, mesh));
+assert.equal(mesh.children.length, 1); assert.equal(mesh.children[0].texture.src, "fake.webp");
+
+// player who can beat the dc gets the fake image with a hole where they see
+const strong = { isOwner: true, actor: ins(13), vision: { active: true, los: { points: [0, 0, 10, 0, 10, 10] } } };
+canvas.tokens.placeables = [strong];
+mesh = meshOf(); await m.refreshOverlay(placeable(fakeFlags, mesh));
+assert.equal(mesh.children.length, 2);
+const mask = mesh.children.find(c => c instanceof Graphics);
+assert.deepEqual(mask.calls, ["fill", "rect", "hole"]);
+assert.equal(mesh.children.find(c => c instanceof Sprite).mask, mask);
 console.log("obscurity integration: ok");

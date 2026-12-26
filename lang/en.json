@@ -5917,10 +5917,6 @@
   "SIDEBAR.SortModePriority": "Sort by priority",
   "DND5E.AbilityIns": "Insight",
   "DND5E.AbilityInsAbbr": "INS",
-  "DND5E.Obscurity.Obscured": "Obscured",
-  "DND5E.Obscurity.ObscuredHint": "Looks different until a viewer's insight reveals it.",
-  "DND5E.Obscurity.DC": "Obscurity DC",
-  "DND5E.Obscurity.DCHint": "Leave blank for 10 plus half the creature's level or CR.",
-  "DND5E.Obscurity.Image": "Revealed Image",
-  "DND5E.Obscurity.ImageHint": "Shown where a viewer's insight reveals this object."
+  "DND5E.Obscurity.DC": "Insight DC",
+  "DND5E.Obscurity.FakeImage": "Fake Image Path"
 }

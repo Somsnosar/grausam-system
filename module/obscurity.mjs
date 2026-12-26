@@ -1,40 +1,23 @@
-// obscurity: a target shows an alternate image where a viewer's insight reveals it
+import { INSIGHT_DC, revealingShapes } from "./insight.mjs";
 
-import { obscurityDC, revealingShapes } from "./insight.mjs";
+const OVERLAY = "dnd5e-obscured";
 
-const OVERLAY = "dnd5e-reveal";
-
-/* -------------------------------------------- */
-/*  target settings                             */
-/* -------------------------------------------- */
-
-/** dc of a target with no dc set: from the actor's cr or level, else 10 */
-export function defaultDC(doc) {
-  const actor = doc.actor;
-  if ( !actor ) return obscurityDC(0);
-  const { details } = actor.system;
-  return obscurityDC(actor.type === "npc" ? details.cr : details.level);
-}
-
-/** the obscured settings of a token or tile, or null when it is not obscured */
 export function targetSettings(placeable) {
   const doc = placeable.document;
-  const image = doc.getFlag("dnd5e", "obscuredImage");
-  if ( !doc.getFlag("dnd5e", "obscured") || !image ) return null;
-  return { image, dc: doc.getFlag("dnd5e", "obscurityDC") ?? defaultDC(doc) };
+  const fake = doc.getFlag("dnd5e", "fakeImage");
+  if ( !fake ) return null;
+  return { fake, dc: doc.getFlag("dnd5e", "insightDC") ?? INSIGHT_DC };
 }
 
-/* -------------------------------------------- */
-/*  reveal sources                              */
-/* -------------------------------------------- */
-
-/** tokens the viewer sees through: a gm sees through selected characters, a player through owned tokens */
 export function viewerTokens() {
   if ( game.user.isGM ) return canvas.tokens.controlled.filter(t => t.actor?.type === "character");
   return canvas.tokens.placeables.filter(t => t.isOwner);
 }
 
-/** shape of an effect's reveal area: a circle, or a wall-blocked sight polygon */
+function insightOf(token) {
+  return token.actor?.system.abilities?.ins?.mod ?? token.actor?.system.skills?.ins?.total ?? 0;
+}
+
 function effectShape(token, reveal) {
   const origin = token.center;
   const radius = reveal.radius * canvas.dimensions.distancePixels;
@@ -42,46 +25,25 @@ function effectShape(token, reveal) {
   return new PIXI.Circle(origin.x, origin.y, radius).toPolygon();
 }
 
-/**
- * Every area that reveals things for these viewers: vision, then effects.
- * An effect sets flags.dnd5e.reveal.radius (feet), and optionally insight, walls, and public.
- */
 export function revealSources(viewers) {
   const sources = [];
   for ( const token of viewers ) {
-    // vision of owned tokens is shared natively, so a summon adds its own source
-    if ( token.vision?.active ) sources.push({ insight: insightOf(token), shape: token.vision.shape });
+    if ( token.vision?.active ) sources.push({ insight: insightOf(token), reduction: 0, shape: token.vision.los });
   }
+  // effect areas use flags.dnd5e.reveal: radius in feet, reduction, walls
+  const insight = viewers.length ? Math.max(...viewers.map(insightOf)) : 0;
   for ( const token of canvas.tokens.placeables ) {
     const reveal = token.actor?.flags?.dnd5e?.reveal;
-    if ( !reveal?.radius || !(reveal.public || viewers.includes(token)) ) continue;
-    sources.push({ insight: reveal.insight ?? insightOf(token), shape: effectShape(token, reveal) });
+    if ( !reveal?.radius ) continue;
+    sources.push({ insight, reduction: reveal.reduction ?? 0, shape: effectShape(token, reveal) });
   }
   return sources;
 }
 
-function insightOf(token) {
-  return token.actor?.system.abilities?.ins?.mod ?? 0;
-}
-
-/* -------------------------------------------- */
-/*  overlay                                     */
-/* -------------------------------------------- */
-
-/** remove the overlay and mask from a mesh */
 function clearOverlay(mesh) {
   for ( const child of mesh.children.filter(c => c.name === OVERLAY) ) child.destroy();
 }
 
-/** draw polygons, given as flat point lists in mesh space, into a mask */
-function drawMask(mask, polygons) {
-  for ( const points of polygons ) {
-    if ( mask.poly ) mask.poly(points).fill(0xffffff);
-    else mask.beginFill(0xffffff).drawPolygon(points).endFill();
-  }
-}
-
-/** convert a canvas polygon to a flat point list in the mesh's own space */
 function toMeshSpace(mesh, polygon) {
   const points = [];
   for ( let i = 0; i < polygon.points.length; i += 2 ) {
@@ -91,22 +53,35 @@ function toMeshSpace(mesh, polygon) {
   return points;
 }
 
-/** show the alternate image over a token or tile, only inside the areas that reveal it */
-async function refreshOverlay(placeable) {
+function holeMask(mesh, holes) {
+  const { width, height } = mesh.texture;
+  const mask = new PIXI.Graphics();
+  mask.name = OVERLAY;
+  if ( mask.rect ) {
+    // pixi 8 and pixi 7 draw holes differently
+    mask.rect(-width, -height, width * 2, height * 2).fill(0xffffff);
+    for ( const points of holes ) mask.poly(points).cut();
+  } else {
+    mask.beginFill(0xffffff).drawRect(-width, -height, width * 2, height * 2);
+    for ( const points of holes ) mask.beginHole().drawPolygon(points).endHole();
+    mask.endFill();
+  }
+  return mask;
+}
+
+export async function refreshOverlay(placeable) {
   const mesh = placeable.mesh;
   if ( !mesh ) return;
-  const run = placeable._dnd5eRevealRun = (placeable._dnd5eRevealRun ?? 0) + 1;
+  const run = placeable._dnd5eRun = (placeable._dnd5eRun ?? 0) + 1;
   clearOverlay(mesh);
 
   const target = targetSettings(placeable);
-  if ( !target ) return;
   const viewers = viewerTokens();
-  const seesAll = game.user.isGM && !viewers.length;
-  const shapes = seesAll ? [] : revealingShapes(revealSources(viewers), target.dc);
-  if ( !seesAll && !shapes.length ) return;
+  if ( !target || (game.user.isGM && !viewers.length) ) return;
+  const shapes = revealingShapes(revealSources(viewers), target.dc);
 
-  const texture = await foundry.canvas.loadTexture(target.image);
-  if ( run !== placeable._dnd5eRevealRun ) return;
+  const texture = await foundry.canvas.loadTexture(target.fake);
+  if ( run !== placeable._dnd5eRun ) return;
   const overlay = new PIXI.Sprite(texture);
   overlay.name = OVERLAY;
   overlay.anchor.copyFrom(mesh.anchor);
@@ -114,10 +89,8 @@ async function refreshOverlay(placeable) {
   overlay.height = mesh.texture.height;
   mesh.addChild(overlay);
 
-  if ( seesAll ) return;
-  const mask = new PIXI.Graphics();
-  mask.name = OVERLAY;
-  drawMask(mask, shapes.map(shape => toMeshSpace(mesh, shape)));
+  if ( !shapes.length ) return;
+  const mask = holeMask(mesh, shapes.map(shape => toMeshSpace(mesh, shape)));
   mesh.addChild(mask);
   overlay.mask = mask;
 }
@@ -128,50 +101,33 @@ function refreshAll() {
   }
 }
 
-/* -------------------------------------------- */
-/*  token and tile configuration                */
-/* -------------------------------------------- */
-
-/** add the obscured settings below disposition (tokens) or the image (tiles) */
 function injectConfig(app, html) {
   const root = html instanceof HTMLElement ? html : html?.[0];
-  if ( !root || root.querySelector(".dnd5e-obscurity") ) return;
-  const { createFormGroup, createCheckboxInput, createNumberInput } = foundry.applications.fields;
+  if ( !root || root.querySelector("[data-dnd5e-obscurity]") ) return;
+  const { createFormGroup, createNumberInput } = foundry.applications.fields;
   const doc = app.document;
-  const flag = key => doc.getFlag("dnd5e", key);
 
-  const checkbox = createCheckboxInput({ name: "flags.dnd5e.obscured", value: !!flag("obscured") });
-  const dc = createNumberInput({ name: "flags.dnd5e.obscurityDC", value: flag("obscurityDC"), step: 1 });
-  dc.placeholder = String(defaultDC(doc));
   const picker = document.createElement("file-picker");
-  picker.setAttribute("name", "flags.dnd5e.obscuredImage");
+  picker.setAttribute("name", "flags.dnd5e.fakeImage");
   picker.setAttribute("type", "imagevideo");
-  picker.setAttribute("value", flag("obscuredImage") ?? "");
+  picker.setAttribute("value", doc.getFlag("dnd5e", "fakeImage") ?? "");
+  const fakeGroup = createFormGroup({ label: "DND5E.Obscurity.FakeImage", input: picker, localize: true });
 
-  const settings = document.createElement("div");
-  settings.hidden = !checkbox.checked;
-  settings.append(
-    createFormGroup({ label: "DND5E.Obscurity.DC", hint: "DND5E.Obscurity.DCHint", input: dc, localize: true }),
-    createFormGroup({ label: "DND5E.Obscurity.Image", hint: "DND5E.Obscurity.ImageHint", input: picker, localize: true })
-  );
-  checkbox.addEventListener("change", () => settings.hidden = !checkbox.checked);
+  const dc = createNumberInput({ name: "flags.dnd5e.insightDC", value: doc.getFlag("dnd5e", "insightDC"), step: 1 });
+  dc.placeholder = String(INSIGHT_DC);
+  const dcGroup = createFormGroup({ label: "DND5E.Obscurity.DC", input: dc, localize: true });
 
-  const wrapper = document.createElement("div");
-  wrapper.classList.add("dnd5e-obscurity");
-  wrapper.append(
-    createFormGroup({ label: "DND5E.Obscurity.Obscured", hint: "DND5E.Obscurity.ObscuredHint", input: checkbox, localize: true }),
-    settings
-  );
+  for ( const group of [fakeGroup, dcGroup] ) group.dataset.dnd5eObscurity = "";
+  const groupOf = name => root.querySelector(`[name="${name}"]`)?.closest(".form-group");
+  const imageGroup = groupOf("texture.src");
+  const dispositionGroup = groupOf("disposition");
 
-  const field = root.querySelector('[name="disposition"]') ?? root.querySelector('[name="texture.src"]');
-  const anchor = field?.closest(".form-group");
-  if ( anchor ) anchor.after(wrapper);
-  else (root.querySelector(".tab") ?? root).append(wrapper);
+  if ( imageGroup ) imageGroup.after(fakeGroup);
+  else (root.querySelector(".tab") ?? root).append(fakeGroup);
+  if ( dispositionGroup ) dispositionGroup.after(dcGroup);
+  else fakeGroup.after(dcGroup);
 }
 
-/* -------------------------------------------- */
-
-/** register the hooks for obscured targets and the config fields */
 export function registerObscurityHooks() {
   const redraw = foundry.utils.debounce(refreshAll, 50);
   for ( const hook of [
@@ -179,6 +135,6 @@ export function registerObscurityHooks() {
     "updateTile", "createActiveEffect", "updateActiveEffect", "deleteActiveEffect"
   ] ) Hooks.on(hook, redraw);
 
-  // the token config is a dnd5e subclass, so the hook may fire under either name
+  // dnd5e subclasses the token config, so either hook name may fire
   for ( const hook of ["renderTokenConfig", "renderTokenConfig5e", "renderTileConfig"] ) Hooks.on(hook, injectConfig);
 }

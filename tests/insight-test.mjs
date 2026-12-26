@@ -1,31 +1,25 @@
 import assert from "node:assert/strict";
 import * as I from "../module/insight.mjs";
 
-// dc from level or cr
-assert.equal(I.obscurityDC(0), 10);
-assert.equal(I.obscurityDC(5), 12);
-assert.equal(I.obscurityDC(0.125), 10);
-assert.equal(I.obscurityDC(undefined), 10);
+assert.equal(I.INSIGHT_DC, 0);
+assert.equal(I.canPerceive(3, I.INSIGHT_DC), true);
+assert.equal(I.canPerceive(0, I.INSIGHT_DC), false);
 
-// disadvantage at exactly 10 below
-assert.equal(I.insightDisadvantage(2, 12), true);
-assert.equal(I.insightDisadvantage(3, 12), false);
+// insight must be higher than the dc, not equal
+assert.equal(I.canPerceive(12, 12), false);
+assert.equal(I.canPerceive(13, 12), true);
 
-// passive insight, with and without disadvantage
-assert.equal(I.passiveInsight(5, 12), 15);
-assert.equal(I.passiveInsight(2, 12), 7);
+// a reveal area lowers the dc
+assert.equal(I.canPerceive(9, 13), false);
+assert.equal(I.canPerceive(9, 13, 5), true);
 
-// perceived at or above the dc
-assert.equal(I.isPerceived(12, 12), true);
-assert.equal(I.isPerceived(11, 12), false);
-
-// insight 4 perceives dc 13 (9 below, no disadvantage); insight 3 does not (10 below, disadvantage)
-assert.equal(I.sourcePerceives({ insight: 4 }, 13), true);
-assert.equal(I.sourcePerceives({ insight: 3 }, 13), false);
-
-// shared vision: a summon with higher insight reveals what its master cannot
-const sources = [{ insight: 0, shape: "master" }, { insight: 6, shape: "summon" }, { insight: 4, shape: "lantern" }];
-assert.deepEqual(I.revealingShapes(sources, 15), ["summon"]);
+// each source is judged on its own: a summon can out-see its master
+const sources = [
+  { insight: 0, reduction: 0, shape: "master" },
+  { insight: 14, reduction: 0, shape: "summon" },
+  { insight: 9, reduction: 5, shape: "lantern" }
+];
 assert.deepEqual(I.revealingShapes(sources, 13), ["summon", "lantern"]);
+assert.deepEqual(I.revealingShapes(sources, 14), []);
 assert.deepEqual(I.revealingShapes([], 10), []);
 console.log("insight rules: ok");
