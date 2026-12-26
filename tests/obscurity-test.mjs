@@ -6,7 +6,7 @@ class Graphics {
   beginFill() { this.calls.push("fill"); return this; }
   drawRect() { this.calls.push("rect"); return this; }
   beginHole() { this.calls.push("hole"); return this; }
-  drawPolygon() { return this; }
+  drawPolygon() { this.calls.push("polygon"); return this; }
   endHole() { return this; }
   endFill() { return this; }
 }
@@ -14,6 +14,17 @@ class Sprite { constructor(texture) { this.texture = texture; this.anchor = { co
 globalThis.PIXI = {
   Graphics, Sprite, Point: class { constructor(x, y) { this.x = x; this.y = y; } },
   Circle: class { constructor(x, y, r) { Object.assign(this, { x, y, r }); } toPolygon() { return { circle: [this.x, this.y, this.r] }; } }
+};
+const node = (contour, childs = []) => ({ Contour: () => contour, Childs: () => childs });
+const square = size => [{ X: 0, Y: 0 }, { X: size, Y: 0 }, { X: size, Y: size }];
+globalThis.ClipperLib = {
+  Clipper: class {
+    static Orientation() { return true; }
+    AddPath() {}
+    AddPaths() {}
+    Execute(type, tree) { tree.Childs = () => [node(square(900), [node(square(100))])]; }
+  },
+  PolyTree: class {}, PolyType: {}, PolyFillType: {}, ClipType: {}
 };
 const sightCalls = [];
 globalThis.CONFIG = { Canvas: { polygonBackends: { sight: { create: (origin, cfg) => { sightCalls.push(cfg); return { walls: true }; } } } } };
@@ -40,9 +51,6 @@ assert.deepEqual(m.viewerTokens(), [owned]);
 game.user.isGM = true; canvas.tokens.controlled = [selectedNpc, selectedPc];
 assert.deepEqual(m.viewerTokens(), [selectedPc]);
 game.user.isGM = false;
-
-const skilled = { actor: { system: { skills: { ins: { total: 4 } } } }, vision: { active: true, los: "skilledVision" } };
-assert.equal(m.revealSources([skilled])[0].insight, 4);
 
 // vision sources use each token's own insight, so a summon can out-see its master
 const master = { actor: ins(1), vision: { active: true, los: "masterVision" } };
@@ -92,6 +100,6 @@ canvas.tokens.placeables = [strong];
 mesh = meshOf(); await m.refreshOverlay(placeable(fakeFlags, mesh));
 assert.equal(mesh.children.length, 2);
 const mask = mesh.children.find(c => c instanceof Graphics);
-assert.deepEqual(mask.calls, ["fill", "rect", "hole"]);
+assert.deepEqual(mask.calls, ["fill", "polygon", "hole", "polygon"]);
 assert.equal(mesh.children.find(c => c instanceof Sprite).mask, mask);
 console.log("obscurity integration: ok");

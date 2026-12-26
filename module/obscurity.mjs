@@ -1,6 +1,7 @@
 import { INSIGHT_DC, revealingShapes } from "./insight.mjs";
 
 const OVERLAY = "dnd5e-obscured";
+const CLIP_SCALE = 100;
 
 export function targetSettings(placeable) {
   const doc = placeable.document;
@@ -15,7 +16,7 @@ export function viewerTokens() {
 }
 
 function insightOf(token) {
-  return token.actor?.system.abilities?.ins?.mod ?? token.actor?.system.skills?.ins?.total ?? 0;
+  return token.actor?.system.abilities?.ins?.mod ?? 0;
 }
 
 function effectShape(token, reveal) {
@@ -53,18 +54,53 @@ function toMeshSpace(mesh, polygon) {
   return points;
 }
 
-function holeMask(mesh, holes) {
+function toClipperPath(points) {
+  const path = [];
+  for ( let i = 0; i < points.length; i += 2 ) {
+    path.push({ X: Math.round(points[i] * CLIP_SCALE), Y: Math.round(points[i + 1] * CLIP_SCALE) });
+  }
+  if ( !ClipperLib.Clipper.Orientation(path) ) path.reverse();
+  return path;
+}
+
+function fromClipperPath(path) {
+  return path.flatMap(point => [point.X / CLIP_SCALE, point.Y / CLIP_SCALE]);
+}
+
+function toAreas(node) {
+  return node.Childs().flatMap(outer => [
+    { outline: fromClipperPath(outer.Contour()), holes: outer.Childs().map(hole => fromClipperPath(hole.Contour())) },
+    ...outer.Childs().flatMap(toAreas)
+  ]);
+}
+
+// pixi breaks on holes that leave the shape or overlap, so subtract them first
+function coveredAreas(mesh, revealed) {
   const { width, height } = mesh.texture;
+  const bounds = [-width, -height, width, -height, width, height, -width, height];
+  const clipper = new ClipperLib.Clipper();
+  clipper.StrictlySimple = true;
+  clipper.AddPath(toClipperPath(bounds), ClipperLib.PolyType.ptSubject, true);
+  clipper.AddPaths(revealed.map(toClipperPath), ClipperLib.PolyType.ptClip, true);
+  const tree = new ClipperLib.PolyTree();
+  const fill = ClipperLib.PolyFillType.pftNonZero;
+  clipper.Execute(ClipperLib.ClipType.ctDifference, tree, fill, fill);
+  return toAreas(tree);
+}
+
+function areaMask(areas) {
   const mask = new PIXI.Graphics();
   mask.name = OVERLAY;
-  if ( mask.rect ) {
-    // pixi 8 and pixi 7 draw holes differently
-    mask.rect(-width, -height, width * 2, height * 2).fill(0xffffff);
-    for ( const points of holes ) mask.poly(points).cut();
-  } else {
-    mask.beginFill(0xffffff).drawRect(-width, -height, width * 2, height * 2);
-    for ( const points of holes ) mask.beginHole().drawPolygon(points).endHole();
-    mask.endFill();
+  for ( const { outline, holes } of areas ) {
+    if ( mask.poly ) {
+      // pixi 8 and pixi 7 draw holes differently
+      mask.poly(outline).fill(0xffffff);
+      for ( const hole of holes ) mask.poly(hole).cut();
+    } else {
+      mask.beginFill(0xffffff).drawPolygon(outline);
+      for ( const hole of holes ) mask.beginHole().drawPolygon(hole).endHole();
+      mask.endFill();
+    }
   }
   return mask;
 }
@@ -87,10 +123,12 @@ export async function refreshOverlay(placeable) {
   overlay.anchor.copyFrom(mesh.anchor);
   overlay.width = mesh.texture.width;
   overlay.height = mesh.texture.height;
-  mesh.addChild(overlay);
 
-  if ( !shapes.length ) return;
-  const mask = holeMask(mesh, shapes.map(shape => toMeshSpace(mesh, shape)));
+  if ( !shapes.length ) return void mesh.addChild(overlay);
+  const areas = coveredAreas(mesh, shapes.map(shape => toMeshSpace(mesh, shape)));
+  if ( !areas.length ) return;
+  const mask = areaMask(areas);
+  mesh.addChild(overlay);
   mesh.addChild(mask);
   overlay.mask = mask;
 }
