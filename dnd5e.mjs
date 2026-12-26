@@ -32,6 +32,9 @@ import * as utils from "./module/utils.mjs";
 import DragDrop5e from "./module/drag-drop.mjs";
 import { registerObscurityHooks } from "./module/obscurity.mjs";
 import { registerOldFilmHooks } from "./module/old-film.mjs";
+import { registerChalkGridHooks } from "./module/chalk-grid.mjs";
+import { registerWoundHooks } from "./module/wounds.mjs";
+import AttributesFields from "./module/data/actor/templates/attributes.mjs";
 
 /* -------------------------------------------- */
 /*  Define Module Structure                     */
@@ -112,6 +115,11 @@ Hooks.once("init", function() {
   registerSystemKeybindings();
   registerObscurityHooks();
   registerOldFilmHooks();
+  registerChalkGridHooks();
+  const { CharacterActorSheet, NPCActorSheet } = applications.actor;
+  registerWoundHooks({
+    AttributesFields, Dialog5e: applications.api.Dialog5e, sheetClasses: [CharacterActorSheet, NPCActorSheet]
+  });
 
   // Configure module art
   game.dnd5e.moduleArt = new ModuleArt();
