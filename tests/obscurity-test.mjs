@@ -28,7 +28,7 @@ globalThis.ClipperLib = {
 };
 const sightCalls = [];
 globalThis.CONFIG = { Canvas: { polygonBackends: { sight: { create: (origin, cfg) => { sightCalls.push(cfg); return { walls: true }; } } } } };
-globalThis.canvas = { dimensions: { distancePixels: 20 }, stage: {}, tokens: { placeables: [], controlled: [] }, tiles: { placeables: [] } };
+globalThis.canvas = { dimensions: { distancePixels: 20 }, stage: {}, tokens: { placeables: [], controlled: [] }, tiles: { placeables: [] }, lighting: { placeables: [] } };
 globalThis.foundry = { canvas: { loadTexture: async src => ({ src }) } };
 globalThis.game = { user: { isGM: false } };
 const m = await import("../module/obscurity.mjs");

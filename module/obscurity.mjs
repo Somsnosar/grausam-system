@@ -1,4 +1,5 @@
 import { INSIGHT_DC, revealingShapes } from "./insight.mjs";
+import { lightRevealSources, registerRevealingLightHooks } from "./revealing-light.mjs";
 
 const OVERLAY = "dnd5e-obscured";
 const CLIP_SCALE = 100;
@@ -38,6 +39,7 @@ export function revealSources(viewers) {
     if ( !reveal?.radius ) continue;
     sources.push({ insight, reduction: reveal.reduction ?? 0, shape: effectShape(token, reveal) });
   }
+  sources.push(...lightRevealSources(insight));
   return sources;
 }
 
@@ -170,9 +172,11 @@ export function registerObscurityHooks() {
   const redraw = foundry.utils.debounce(refreshAll, 50);
   for ( const hook of [
     "canvasReady", "refreshToken", "refreshTile", "sightRefresh", "controlToken", "updateActor", "updateToken",
-    "updateTile", "createActiveEffect", "updateActiveEffect", "deleteActiveEffect"
+    "updateTile", "createActiveEffect", "updateActiveEffect", "deleteActiveEffect", "lightingRefresh",
+    "createAmbientLight", "updateAmbientLight", "deleteAmbientLight"
   ] ) Hooks.on(hook, redraw);
 
   // dnd5e subclasses the token config, so either hook name may fire
   for ( const hook of ["renderTokenConfig", "renderTokenConfig5e", "renderTileConfig"] ) Hooks.on(hook, injectConfig);
+  registerRevealingLightHooks();
 }

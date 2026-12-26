@@ -5918,5 +5918,14 @@
   "DND5E.AbilityIns": "Insight",
   "DND5E.AbilityInsAbbr": "INS",
   "DND5E.Obscurity.DC": "Insight DC",
-  "DND5E.Obscurity.FakeImage": "Fake Image Path"
+  "DND5E.Obscurity.FakeImage": "Fake Image Path",
+  "DND5E.Obscurity.Insight": "Insight",
+  "DND5E.Obscurity.Reveals": "Reveals the Unfathomable",
+  "DND5E.OldFilm.Enabled": "Enable Noise Filter",
+  "DND5E.OldFilm.Noise": "Film Grain",
+  "DND5E.OldFilm.NoiseSize": "Grain Size",
+  "DND5E.OldFilm.Scratch": "Scratches",
+  "DND5E.OldFilm.ScratchDensity": "Scratch Density",
+  "DND5E.OldFilm.Sepia": "Sepia",
+  "DND5E.OldFilm.Title": "Noise Filter"
 }
