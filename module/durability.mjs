@@ -1,4 +1,4 @@
-import { DURABILITY, armorReduction, degrade, fumbleWeapon, penaltyFor } from "./gear-rules.mjs";
+import { DURABILITY, armorReduction, fumbleWeapon, penaltyFor, wearGarb } from "./gear-rules.mjs";
 
 const ACTOR_TYPES = ["character", "npc"];
 const pending = new Map();
@@ -91,7 +91,13 @@ async function onApplyDamage(actor) {
   pending.delete(actor.uuid);
   if ( !stages || !ACTOR_TYPES.includes(actor.type) ) return;
   for ( const item of actor.items.filter(isWornGarb) ) {
-    await setDurability(item, degrade(durabilityOf(item), stages));
+    const result = wearGarb({
+      state: durabilityOf(item),
+      strain: item.flags.dnd5e?.strain ?? 0,
+      sturdy: item.system.properties.has("stu"),
+      stages
+    });
+    await setDurability(item, result.state, result.strain);
   }
 }
 

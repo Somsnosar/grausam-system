@@ -1,0 +1,121 @@
+name: Labyrinthian
+type: background
+img: icons/equipment/back/cloak-brown-collared-fur-white-tied.webp
+system:
+  description:
+    value: <p>You’ve dedicated yourself to the hopeless ambition of mapping out the
+      subterrains. You believe to see patterns in the ever-changing tunnels and caverns,
+      or perhaps you’ve simply deluded yourself. All this work and study must be for
+      something... right?</p><hr /><p><strong>Skill Proficiencies:</strong> History,
+      Nature</p><p><strong>Tool Proficiencies:</strong> None</p><p><strong>Languages:</strong>
+      One of your choice</p><p><strong>Equipment:</strong> An Explorer's Pack, a set
+      of traveler's clothes, handheld gyrocompass, storage tube filled with maps,
+      5 pieces of chalk of various color, and a pouch containing 7gp.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  advancement:
+  - _id: ZWsMnS8ci6LC4FI3
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: true
+      grants:
+      - skills:his
+      - skills:nat
+      choices: []
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: d68F099JwPf47yR0
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 1
+        pool:
+        - languages:*
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  startingEquipment:
+  - type: AND
+    _id: JzZ4HxSVZrIrbWy2
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.8KWz5DJbWUpNWniP
+    _id: 9ChRUzPZhaoVYo2g
+    group: JzZ4HxSVZrIrbWy2
+    sort: 200000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT
+    _id: hd9gdbvFrEI8JrME
+    group: JzZ4HxSVZrIrbWy2
+    sort: 300000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.AeVxCo7CBl3ISfSC
+    _id: QJ5EM9QOGx3me09w
+    group: JzZ4HxSVZrIrbWy2
+    sort: 400000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.5mIeX824uMklU3xq
+    _id: Vibvrn6NxefpiMsK
+    group: JzZ4HxSVZrIrbWy2
+    sort: 500000
+    requiresProficiency: false
+  - type: linked
+    count: 5
+    key: Compendium.dnd5e.items.Item.5fJn3LQ2eQG7luEO
+    _id: qUa4wWuEN7sv8kpW
+    group: JzZ4HxSVZrIrbWy2
+    sort: 600000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
+    _id: Tu1ffa7V6cGVyxfb
+    group: JzZ4HxSVZrIrbWy2
+    sort: 700000
+    requiresProficiency: false
+  - type: currency
+    count: 7
+    key: gp
+    _id: GZdrdf5QNDMUktHg
+    group: JzZ4HxSVZrIrbWy2
+    sort: 800000
+    requiresProficiency: false
+  identifier: labyrinthian
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_id: fPYgqwfqAC9gxJSn
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 4.0.0
+  createdTime: 1798502400000
+  modifiedTime: 1798502400000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!fPYgqwfqAC9gxJSn'

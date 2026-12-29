@@ -1,0 +1,79 @@
+_id: lJWIWpd90BY4EEKr
+name: Fakir Horns
+type: equipment
+img: icons/equipment/shield/oval-wooden-boss-steel.webp
+system:
+  description:
+    value: ''
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  quantity: 1
+  weight:
+    value: 3
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  attunement: ''
+  equipped: false
+  rarity: ''
+  identified: true
+  cover: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  armor:
+    value: 1
+    dex: null
+    magicalBonus: null
+  hp:
+    value: 0
+    max: 0
+    dt: null
+    conditions: ''
+  speed:
+    value: null
+    conditions: ''
+  strength: null
+  proficient: null
+  type:
+    value: shield
+    baseItem: maduvuparryinghorns
+  unidentified:
+    description: ''
+  container: null
+  crewed: false
+  properties:
+    - due
+    - lit
+  activities: {}
+  attuned: false
+  identifier: maduvu-parrying-horns
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    light:
+      value: 5
+      mode: climb
+    durability: intact
+    eloquent: false
+_stats:
+  duplicateSource: null
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1798502400000
+  modifiedTime: 1798534889530
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!lJWIWpd90BY4EEKr'

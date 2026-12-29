@@ -21,6 +21,11 @@ function familyOf(item) {
   return item?.flags.dnd5e?.family ?? "";
 }
 
+function tortures(item, rolls) {
+  const type = item.flags.dnd5e?.tortureType;
+  return has(item, "tor") && (!type || !!rolls?.some(roll => roll.options.type === type));
+}
+
 function attackerToken(actor) {
   const { token } = ChatMessage.getSpeaker({ actor });
   return canvas.tokens?.get(token) ?? actor.getActiveTokens()[0] ?? null;
@@ -93,7 +98,7 @@ function onPreApplyDamage(actor, amount, updates, options) {
   if ( (amount <= 0) || (item?.type !== "weapon") ) return;
   if ( has(item, "cru") && isMaximumDamage(message.rolls) ) options.wounds = (options.wounds ?? 0) + 1;
   const dropped = (updates["system.attributes.hp.value"] <= 0) && (actor.system.attributes.hp.value > 0);
-  if ( dropped && has(item, "tor") ) {
+  if ( dropped && tortures(item, message.rolls) ) {
     updates["system.attributes.hp.value"] = 1;
     options.torture = true;
   }

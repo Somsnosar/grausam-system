@@ -1,0 +1,113 @@
+_id: InKW5jUJ570iHFVn
+name: Soldier's Linen
+type: equipment
+img: icons/equipment/chest/shirt-collared-brown.webp
+system:
+  description:
+    value: ''
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  quantity: 1
+  weight:
+    value: 3
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  attunement: ''
+  equipped: false
+  rarity: ''
+  identified: true
+  cover: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  armor:
+    value: 10
+    dex: null
+    magicalBonus: null
+  hp:
+    value: 0
+    max: 0
+    dt: null
+    conditions: ''
+  speed:
+    value: null
+    conditions: ''
+  strength: null
+  proficient: null
+  type:
+    value: light
+    baseItem: soldierslinen
+  unidentified:
+    description: ''
+  container: null
+  crewed: false
+  properties:
+    - lit
+  activities: {}
+  attuned: false
+  identifier: soldiers-linen
+effects:
+  - _id: vgR305mnoyLXZm4y
+    name: Stealth Advantage
+    img: icons/equipment/chest/shirt-collared-brown.webp
+    type: base
+    system:
+      changes:
+        - key: system.skills.ste.roll.mode
+          value: 1
+          priority: null
+          type: add
+    disabled: false
+    transfer: true
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    origin: null
+    tint: '#ffffff'
+    statuses: []
+    description: ''
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.360'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    start: null
+    showIcon: 1
+    folder: null
+    _key: '!items.effects!InKW5jUJ570iHFVn.vgR305mnoyLXZm4y'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    light:
+      value: 5
+      mode: ''
+_stats:
+  duplicateSource: null
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 4.0.0
+  createdTime: 1798502400000
+  modifiedTime: 1798502400000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!InKW5jUJ570iHFVn'

@@ -1,0 +1,122 @@
+name: Preacher
+type: background
+img: icons/equipment/neck/pendant-bronze-gem-blue.webp
+system:
+  description:
+    value: <p>You are someone who attempts to evangelize; influence the vulnerable
+      and gullible to adopt beliefs.</p><hr /><p><strong>Skill Proficiencies:</strong>
+      Religion, Deception</p><p><strong>Tool Proficiencies:</strong> None</p><p><strong>Languages:</strong>
+      One of Famen, Maret, Celsissime or Sky Script and one other language of your
+      choice</p><p><strong>Equipment:</strong> A Priest's Pack, a holy symbol (amulet),
+      a set of fine clothes, and a pouch containing 15gp</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  advancement:
+  - _id: BaS4vBcY4txMCGqM
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: true
+      grants:
+      - skills:rel
+      - skills:dec
+      choices: []
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: 3XGhWPLwkExu1N1N
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 1
+        pool:
+        - languages:standard:famen
+        - languages:standard:maret
+        - languages:standard:celsissime
+        - languages:standard:skyscript
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: SgOGreMJndINEJRJ
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 1
+        pool:
+        - languages:*
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  startingEquipment:
+  - type: AND
+    _id: iAkuMgkL3LeJ3vx0
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.6BybWxK5GcEzqcOV
+    _id: AwYiB9I5bDSyomNW
+    group: iAkuMgkL3LeJ3vx0
+    sort: 200000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.paqlMjggWkBIAeCe
+    _id: GD2IY96FfgbWHhOu
+    group: iAkuMgkL3LeJ3vx0
+    sort: 300000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.FqFmdzIBUSxFKKfi
+    _id: fYWgcBWzWlnjZRwG
+    group: iAkuMgkL3LeJ3vx0
+    sort: 400000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
+    _id: 8HLp96gU39iOqwtQ
+    group: iAkuMgkL3LeJ3vx0
+    sort: 500000
+    requiresProficiency: false
+  - type: currency
+    count: 15
+    key: gp
+    _id: LPIss9xVGs5nvLox
+    group: iAkuMgkL3LeJ3vx0
+    sort: 600000
+    requiresProficiency: false
+  identifier: preacher
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_id: zaAS1AnWEdpgNcV9
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 4.0.0
+  createdTime: 1798502400000
+  modifiedTime: 1798502400000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!zaAS1AnWEdpgNcV9'

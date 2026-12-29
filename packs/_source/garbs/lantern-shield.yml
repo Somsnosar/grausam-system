@@ -1,0 +1,73 @@
+_id: gXkOGpoUAatBWyoy
+name: Lantern Shield
+type: equipment
+img: icons/equipment/shield/heater-stone-orange.webp
+system:
+  description:
+    value: ''
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  quantity: 1
+  weight:
+    value: 4
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  attunement: ''
+  equipped: false
+  rarity: ''
+  identified: true
+  cover: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  armor:
+    value: 1
+    dex: null
+    magicalBonus: '1'
+  hp:
+    value: 0
+    max: 0
+    dt: null
+    conditions: ''
+  speed:
+    value: null
+    conditions: ''
+  strength: null
+  proficient: null
+  type:
+    value: shield
+    baseItem: lanternshield
+  unidentified:
+    description: ''
+  container: null
+  crewed: false
+  properties:
+    - due
+    - mgc
+  activities: {}
+  attuned: false
+  identifier: lantern-shield
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 4.0.0
+  createdTime: 1798502400000
+  modifiedTime: 1798502400000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!gXkOGpoUAatBWyoy'

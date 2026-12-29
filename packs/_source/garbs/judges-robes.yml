@@ -1,0 +1,113 @@
+_id: br9lEcI5moclEc0H
+name: Judge's Robes
+type: equipment
+img: icons/equipment/chest/robe-layered-teal.webp
+system:
+  description:
+    value: ''
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  quantity: 1
+  weight:
+    value: 4
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  attunement: ''
+  equipped: false
+  rarity: ''
+  identified: true
+  cover: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  hp:
+    value: 0
+    max: 0
+    dt: null
+    conditions: ''
+  speed:
+    value: null
+    conditions: ''
+  strength: null
+  proficient: null
+  type:
+    value: eloquent
+    baseItem: ''
+  unidentified:
+    description: ''
+  container: null
+  crewed: false
+  properties:
+    - bur
+  activities: {}
+  attuned: false
+  identifier: judges-robes
+effects:
+  - _id: rUbZed8l0t9L5VOg
+    name: Judge's Robes
+    img: icons/equipment/chest/robe-layered-teal.webp
+    type: base
+    system:
+      changes:
+        - key: system.skills.itm.bonuses.check
+          value: '+4'
+          priority: null
+          type: add
+    disabled: false
+    transfer: true
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    origin: null
+    tint: '#ffffff'
+    statuses: []
+    description: ''
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.360'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    start: null
+    showIcon: 1
+    folder: null
+    _key: '!items.effects!br9lEcI5moclEc0H.rUbZed8l0t9L5VOg'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    burdensome:
+      value: 5
+      mode: climb
+_stats:
+  duplicateSource: null
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 4.0.0
+  createdTime: 1798502400000
+  modifiedTime: 1798502400000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!br9lEcI5moclEc0H'

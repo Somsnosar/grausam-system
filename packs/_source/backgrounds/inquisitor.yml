@@ -1,0 +1,131 @@
+name: Inquisitor
+type: background
+img: icons/tools/hand/pliers-steel-grey.webp
+system:
+  description:
+    value: <p>You are an official in your church's inquisition. You've spent your
+      time eliminating that which is contrary to the doctrine of the church, through
+      any means necessary.</p><hr /><p><strong>Skill Proficiencies:</strong> Religion,
+      Insight</p><p><strong>Tool Proficiencies:</strong> Torturer's Kit</p><p><strong>Languages:</strong>
+      One of Famen, Maret, Celsissime or Sky Script and one other language of your
+      choice</p><p><strong>Equipment:</strong> A Priest's Pack, a torturer's kit,
+      holy water (flask), a set of fine clothes, and a pouch containing 25gp</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  advancement:
+  - _id: DgUUnt2cJcphOWWv
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: true
+      grants:
+      - skills:rel
+      - skills:ins
+      - tool:tort
+      choices: []
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: QQhj4njksiz0kyQu
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 1
+        pool:
+        - languages:standard:famen
+        - languages:standard:maret
+        - languages:standard:celsissime
+        - languages:standard:skyscript
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: ka0rH9eIbgyft1Ak
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 1
+        pool:
+        - languages:*
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  startingEquipment:
+  - type: AND
+    _id: Y1OLBuPK2lWdEHb8
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.6BybWxK5GcEzqcOV
+    _id: UrIU3y6pMfB1hRZv
+    group: Y1OLBuPK2lWdEHb8
+    sort: 200000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.4CCH7kfuEqva2KIA
+    _id: vX592iW3bDqAEVdZ
+    group: Y1OLBuPK2lWdEHb8
+    sort: 300000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.WPWszFTGzmdIuDRJ
+    _id: C0HIkfwn538EcwJs
+    group: Y1OLBuPK2lWdEHb8
+    sort: 400000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.FqFmdzIBUSxFKKfi
+    _id: V7jeAi42cPOaS48E
+    group: Y1OLBuPK2lWdEHb8
+    sort: 500000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
+    _id: dsEopE5dsSsg6pti
+    group: Y1OLBuPK2lWdEHb8
+    sort: 600000
+    requiresProficiency: false
+  - type: currency
+    count: 25
+    key: gp
+    _id: 7dlNVQsyZB1ngnGh
+    group: Y1OLBuPK2lWdEHb8
+    sort: 700000
+    requiresProficiency: false
+  identifier: inquisitor
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_id: 1qMSuXEg6ZHT1tEl
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 4.0.0
+  createdTime: 1798502400000
+  modifiedTime: 1798502400000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!1qMSuXEg6ZHT1tEl'

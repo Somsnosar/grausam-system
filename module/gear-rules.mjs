@@ -17,12 +17,32 @@ export function fumbleWeapon({ state="intact", strain=0, fragile=false, sturdy=f
   return { state: degrade(state), strain: 0 };
 }
 
+export function wearGarb({ state="intact", strain=0, sturdy=false, stages=1 }) {
+  if ( !sturdy ) return { state: degrade(state, stages), strain: 0 };
+  const total = strain + stages;
+  return { state: degrade(state, Math.floor(total / 2)), strain: total % 2 };
+}
+
 export function armorReduction({ state, armor=0, shield=0, dex=0, isShield=false }) {
   const penalty = penaltyFor(state);
   if ( state === "shattered" ) return 0;
   if ( isShield ) return Math.min(shield, penalty);
   const lostDex = state === "broken" ? Math.max(0, dex) : 0;
   return armor ? penalty + lostDex : 0;
+}
+
+export function garbSpeed(garbs, type) {
+  const largest = key => Math.max(0, ...garbs
+    .filter(({ properties }) => properties.has(key === "light" ? "lit" : "bur"))
+    .map(garb => garb[key])
+    .filter(speed => speed && (!speed.mode || (speed.mode === type)))
+    .map(speed => speed.value));
+  return largest("light") - largest("burdensome");
+}
+
+export function fallbackCostFactor(walk, change) {
+  const speed = walk / 2;
+  return speed + change > 0 ? speed / (speed + change) : Infinity;
 }
 
 export function isMaximumDamage(rolls) {

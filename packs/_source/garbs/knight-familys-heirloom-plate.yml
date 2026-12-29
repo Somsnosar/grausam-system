@@ -1,0 +1,115 @@
+_id: 6FySuggd45LKrklG
+name: Knight Family's Heirloom Plate
+type: equipment
+img: icons/equipment/chest/breastplate-collared-steel.webp
+system:
+  description:
+    value: ''
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  quantity: 1
+  weight:
+    value: 55
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  attunement: ''
+  equipped: false
+  rarity: ''
+  identified: true
+  cover: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  armor:
+    value: 14
+    dex: 0
+    magicalBonus: null
+  hp:
+    value: 0
+    max: 0
+    dt: null
+    conditions: ''
+  speed:
+    value: null
+    conditions: ''
+  strength: 16
+  proficient: null
+  type:
+    value: heavy
+    baseItem: knightfamilysheirloomplate
+  unidentified:
+    description: ''
+  container: null
+  crewed: false
+  properties:
+    - bur
+    - stealthDisadvantage
+  activities: {}
+  attuned: false
+  identifier: knight-familys-heirloom-plate
+effects:
+  - _id: KdV2nqIWEMOAaaxG
+    name: Knight Family's Heirloom Plate
+    img: icons/equipment/chest/breastplate-collared-steel.webp
+    type: base
+    system:
+      changes:
+        - key: system.skills.itm.bonuses.check
+          value: '+3'
+          priority: null
+          type: add
+    disabled: false
+    transfer: true
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    origin: null
+    tint: '#ffffff'
+    statuses: []
+    description: ''
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.360'
+      systemId: null
+      systemVersion: null
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    start: null
+    showIcon: 1
+    folder: null
+    _key: '!items.effects!6FySuggd45LKrklG.KdV2nqIWEMOAaaxG'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    burdensome:
+      value: 10
+      mode: ''
+    eloquent: true
+_stats:
+  duplicateSource: null
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 4.0.0
+  createdTime: 1798502400000
+  modifiedTime: 1798502400000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!6FySuggd45LKrklG'

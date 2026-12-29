@@ -1,0 +1,113 @@
+name: Busker
+type: background
+img: icons/equipment/head/crown-feather-brown.webp
+system:
+  description:
+    value: <p>You are a performer, playing songs for the public, and expecting donations
+      in return, for which you may need a dash of coersion to aquire.</p><hr /><p><strong>Skill
+      Proficiencies:</strong> Performance, Deception</p><p><strong>Tool Proficiencies:</strong>
+      Any three musical instruments or gaming sets of your choice</p><p><strong>Languages:</strong>
+      Two of your choice</p><p><strong>Equipment:</strong> An Entertainer's Pack,
+      a set of costume clothes, a pouch, and 3gp</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  advancement:
+  - _id: gbFdyntNaxgX0LAT
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: true
+      grants:
+      - skills:prf
+      - skills:dec
+      choices: []
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: PZNxYkCh6Z3QocmJ
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 3
+        pool:
+        - tool:music:*
+        - tool:game:*
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: kOtth95JOxNeJLf5
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 2
+        pool:
+        - languages:*
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  startingEquipment:
+  - type: AND
+    _id: VO26SvCovzSp2SLw
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.6OYR11aJX2dEVtOj
+    _id: 0hnr8KivQLOMJBHG
+    group: VO26SvCovzSp2SLw
+    sort: 200000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.ug9bTGmTTEN7JwmP
+    _id: MLrBcmRM8ipRl49B
+    group: VO26SvCovzSp2SLw
+    sort: 300000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
+    _id: 2xzeS1LS8A4RV8T9
+    group: VO26SvCovzSp2SLw
+    sort: 400000
+    requiresProficiency: false
+  - type: currency
+    count: 3
+    key: gp
+    _id: qCIN6sFLmrVNkBqC
+    group: VO26SvCovzSp2SLw
+    sort: 500000
+    requiresProficiency: false
+  identifier: busker
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_id: cxAPWgOa8rDkohBU
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 4.0.0
+  createdTime: 1798502400000
+  modifiedTime: 1798502400000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!cxAPWgOa8rDkohBU'

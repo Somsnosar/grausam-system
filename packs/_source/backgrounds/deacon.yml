@@ -1,0 +1,138 @@
+name: Deacon
+type: background
+img: icons/sundries/books/book-symbol-triangle-silver-brown.webp
+system:
+  description:
+    value: <p>You are a deacon in solumn service to a specific church, accomplishing
+      your duties in good faith.</p><hr /><p><strong>Skill Proficiencies:</strong>
+      Religion, Arcana</p><p><strong>Tool Proficiencies:</strong> Any one musical
+      instrument or gaming set of your choice</p><p><strong>Languages:</strong> One
+      of Famen, Maret, Celsissime or Sky Script and one other language of your choice</p><p><strong>Equipment:</strong>
+      A Priest's Pack, a spellbook, a holy symbol (reliquary), and a pouch containing
+      10gp</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  advancement:
+  - _id: KzRZyroAGVQq48zQ
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: true
+      grants:
+      - skills:rel
+      - skills:arc
+      choices: []
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: vPuotsIJ3umxNVI3
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 1
+        pool:
+        - tool:music:*
+        - tool:game:*
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: KVGPfFXvPGFKSmHA
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 1
+        pool:
+        - languages:standard:famen
+        - languages:standard:maret
+        - languages:standard:celsissime
+        - languages:standard:skyscript
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: ELXNkDxySkYkBTOI
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 1
+        pool:
+        - languages:*
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  startingEquipment:
+  - type: AND
+    _id: oZmw3LpoInvA0TJs
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.6BybWxK5GcEzqcOV
+    _id: FVqClwN3HhHPrchQ
+    group: oZmw3LpoInvA0TJs
+    sort: 200000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.LBajgahniRJbAgDr
+    _id: bRu7nG2bjY7ei1ny
+    group: oZmw3LpoInvA0TJs
+    sort: 300000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.gP1URGq3kVIIFHJ7
+    _id: 8TwpqKUCNb7T3ydZ
+    group: oZmw3LpoInvA0TJs
+    sort: 400000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
+    _id: Yvi37yebUT0c3lOe
+    group: oZmw3LpoInvA0TJs
+    sort: 500000
+    requiresProficiency: false
+  - type: currency
+    count: 10
+    key: gp
+    _id: ivQ3Qh0YilQmPZEg
+    group: oZmw3LpoInvA0TJs
+    sort: 600000
+    requiresProficiency: false
+  identifier: deacon
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_id: XJ9wT6cIKVx4i0LJ
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 4.0.0
+  createdTime: 1798502400000
+  modifiedTime: 1798502400000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!XJ9wT6cIKVx4i0LJ'

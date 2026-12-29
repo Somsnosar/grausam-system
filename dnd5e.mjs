@@ -144,7 +144,7 @@ Hooks.once("init", function() {
   registerConditionHooks();
   registerDurabilityHooks({ AttributesFields });
   registerWeaponryHooks({ AttributesFields, WeaponData: dataModels.item.WeaponData });
-  registerGarbHooks();
+  registerGarbHooks({ AttributesFields, TokenDocument5e: documents.TokenDocument5e });
 
   // Configure module art
   game.dnd5e.moduleArt = new ModuleArt();

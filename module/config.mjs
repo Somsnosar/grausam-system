@@ -809,6 +809,9 @@ DND5E.tools = {
  * starting equipment provided by classes and backgrounds.
  * @enum {string}
  */
+DND5E.tools.healer = { ability: "wis", id: "Compendium.dnd5e.items.Item.6rocoBx5jdzG1QQH" };
+DND5E.tools.tort = { ability: "wis", id: "Compendium.dnd5e.items.Item.4CCH7kfuEqva2KIA" };
+
 DND5E.toolIds = new Proxy(DND5E.tools, {
   get(target, prop) {
     return target[prop]?.id ?? target[prop];
@@ -1671,6 +1674,8 @@ DND5E.consumableTypes = {
       crossbowBolt: "DND5E.CONSUMABLE.Type.Ammunition.Bolt",
       energyCell: "DND5E.CONSUMABLE.Type.Ammunition.EnergyCell",
       firearmBullet: "DND5E.CONSUMABLE.Type.Ammunition.BulletFirearm",
+      greatarrow: "DND5E.Weaponry.Ammunition.Greatarrow",
+      greatbolt: "DND5E.Weaponry.Ammunition.Greatbolt",
       slingBullet: "DND5E.CONSUMABLE.Type.Ammunition.BulletSling",
       blowgunNeedle: "DND5E.CONSUMABLE.Type.Ammunition.Needle"
     }
@@ -2007,6 +2012,10 @@ preLocalize("itemProperties", { keys: ["label", "abbreviation"], sort: true });
  * The various properties of an item per item type.
  * @enum {object}
  */
+DND5E.itemProperties.due = { label: "DND5E.Garb.Property.Dueling" };
+DND5E.itemProperties.lit = { label: "DND5E.Garb.Property.Light" };
+DND5E.itemProperties.bur = { label: "DND5E.Garb.Property.Burdensome" };
+
 DND5E.validProperties = {
   class: new Set([
     "sidekick"
@@ -2022,7 +2031,11 @@ DND5E.validProperties = {
     "ada",
     "foc",
     "mgc",
-    "stealthDisadvantage"
+    "stealthDisadvantage",
+    "stu",
+    "due",
+    "lit",
+    "bur"
   ]),
   feat: new Set([
     "mgc",
@@ -3967,7 +3980,11 @@ DND5E.languages = {
       goblin: "DND5E.Language.Language.Goblin",
       halfling: "DND5E.Language.Language.Halfling",
       orc: "DND5E.Language.Language.Orc",
-      sign: "DND5E.Language.Language.CommonSign"
+      sign: "DND5E.Language.Language.CommonSign",
+      famen: "DND5E.Language.Language.Famen",
+      maret: "DND5E.Language.Language.Maret",
+      celsissime: "DND5E.Language.Language.Celsissime",
+      skyscript: "DND5E.Language.Language.SkyScript"
     }
   },
   exotic: {

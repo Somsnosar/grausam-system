@@ -225,6 +225,32 @@
       }
     },
     {
+      "name": "weapons",
+      "label": "Weapons",
+      "system": "dnd5e",
+      "path": "packs/weapons",
+      "type": "Item",
+      "private": false,
+      "flags": {
+        "dnd5e": {
+          "types": ["weapon"]
+        }
+      }
+    },
+    {
+      "name": "garbs",
+      "label": "Garbs",
+      "system": "dnd5e",
+      "path": "packs/garbs",
+      "type": "Item",
+      "private": false,
+      "flags": {
+        "dnd5e": {
+          "types": ["equipment"]
+        }
+      }
+    },
+    {
       "name": "items",
       "label": "Items (SRD)",
       "system": "dnd5e",

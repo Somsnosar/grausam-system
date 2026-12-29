@@ -1,0 +1,114 @@
+name: Corsair
+type: background
+img: icons/equipment/head/crown-feather-brown.webp
+system:
+  description:
+    value: <p>You sail the seas with your crew, performing your duties upon the ship,
+      plundering treasures, and mutiliating those who attempt to stop you.</p><hr
+      /><p><strong>Skill Proficiencies:</strong> Intimidation, Performance</p><p><strong>Tool
+      Proficiencies:</strong> Navigator's tools, vehicles (water)</p><p><strong>Languages:</strong>
+      Two of your choice</p><p><strong>Equipment:</strong> A Soldier's Pack, a set
+      of costume clothes, a flask, and a pouch containing 8gp</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  advancement:
+  - _id: QZvREzeVBeoTA5YP
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: true
+      grants:
+      - skills:itm
+      - skills:prf
+      - tool:navg
+      - tool:vehicle:water
+      choices: []
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: GchFi7DKR2vk6O5w
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 2
+        pool:
+        - languages:*
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  startingEquipment:
+  - type: AND
+    _id: 36iN1aiXg9MmtVXp
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.wF6xYTWZ8kfcGIKX
+    _id: eu4BKuKPuuzhSeH2
+    group: 36iN1aiXg9MmtVXp
+    sort: 200000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.ug9bTGmTTEN7JwmP
+    _id: ULHfMAK0ykxUI78r
+    group: 36iN1aiXg9MmtVXp
+    sort: 300000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.lHS63sC6bypENNlR
+    _id: QZ70Y8vdIhZZZWs7
+    group: 36iN1aiXg9MmtVXp
+    sort: 400000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
+    _id: rXfYiO0LF7GK7wh9
+    group: 36iN1aiXg9MmtVXp
+    sort: 500000
+    requiresProficiency: false
+  - type: currency
+    count: 8
+    key: gp
+    _id: OqdaqvcEZhUiXDgI
+    group: 36iN1aiXg9MmtVXp
+    sort: 600000
+    requiresProficiency: false
+  - type: tool
+    count: null
+    key: game
+    _id: jbpwZHqEVRFSoURq
+    group: 36iN1aiXg9MmtVXp
+    sort: 700000
+    requiresProficiency: false
+  identifier: corsair
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_id: 1R89RmKxnYzmWJN8
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 4.0.0
+  createdTime: 1798502400000
+  modifiedTime: 1798502400000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!1R89RmKxnYzmWJN8'

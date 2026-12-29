@@ -1,0 +1,78 @@
+_id: IvGEAbvU7FVKBoSd
+name: Guardian's Monolith
+type: equipment
+img: icons/equipment/shield/heater-steel-sword-yellow-black.webp
+system:
+  description:
+    value: ''
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  quantity: 1
+  weight:
+    value: 65
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  attunement: ''
+  equipped: false
+  rarity: ''
+  identified: true
+  cover: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  armor:
+    value: 4
+    dex: null
+    magicalBonus: null
+  hp:
+    value: 80
+    max: 80
+    dt: null
+    conditions: ''
+  speed:
+    value: null
+    conditions: ''
+  strength: 19
+  proficient: null
+  type:
+    value: shield
+    baseItem: guardiansmonolith
+  unidentified:
+    description: ''
+  container: null
+  crewed: false
+  properties:
+    - bur
+    - stealthDisadvantage
+    - stu
+  activities: {}
+  attuned: false
+  identifier: guardians-monolith
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    burdensome:
+      value: 15
+      mode: ''
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 4.0.0
+  createdTime: 1798502400000
+  modifiedTime: 1798502400000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!IvGEAbvU7FVKBoSd'

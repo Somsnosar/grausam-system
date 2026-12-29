@@ -1,0 +1,77 @@
+_id: SgtLA65GqjIJDJen
+name: Guardian's Stoneplate
+type: equipment
+img: icons/equipment/chest/breastplate-layered-steel-black.webp
+system:
+  description:
+    value: ''
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  quantity: 1
+  weight:
+    value: 220
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  attunement: ''
+  equipped: false
+  rarity: ''
+  identified: true
+  cover: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  armor:
+    value: 20
+    dex: 0
+    magicalBonus: null
+  hp:
+    value: 100
+    max: 100
+    dt: null
+    conditions: ''
+  speed:
+    value: null
+    conditions: ''
+  strength: 20
+  proficient: null
+  type:
+    value: colossal
+    baseItem: guardiansstoneplate
+  unidentified:
+    description: ''
+  container: null
+  crewed: false
+  properties:
+    - bur
+    - stealthDisadvantage
+  activities: {}
+  attuned: false
+  identifier: guardians-stoneplate
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    burdensome:
+      value: 15
+      mode: ''
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 4.0.0
+  createdTime: 1798502400000
+  modifiedTime: 1798502400000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!SgtLA65GqjIJDJen'

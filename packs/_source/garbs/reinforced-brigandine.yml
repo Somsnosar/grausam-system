@@ -1,0 +1,78 @@
+_id: UP8huy9EEVsFruqT
+name: Reinforced Brigandine
+type: equipment
+img: icons/equipment/chest/breastplate-rivited-red.webp
+system:
+  description:
+    value: ''
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  quantity: 1
+  weight:
+    value: 32
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  attunement: ''
+  equipped: false
+  rarity: ''
+  identified: true
+  cover: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  armor:
+    value: 15
+    dex: 0
+    magicalBonus: null
+  hp:
+    value: 0
+    max: 0
+    dt: null
+    conditions: ''
+  speed:
+    value: null
+    conditions: ''
+  strength: 13
+  proficient: null
+  type:
+    value: heavy
+    baseItem: reinforcedbrigandine
+  unidentified:
+    description: ''
+  container: null
+  crewed: false
+  properties:
+    - bur
+    - stealthDisadvantage
+    - stu
+  activities: {}
+  attuned: false
+  identifier: reinforced-brigandine
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    burdensome:
+      value: 10
+      mode: swim
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 4.0.0
+  createdTime: 1798502400000
+  modifiedTime: 1798502400000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!UP8huy9EEVsFruqT'

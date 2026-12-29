@@ -1,0 +1,120 @@
+name: Wealthman
+type: background
+img: icons/equipment/chest/robe-layered-white.webp
+system:
+  description:
+    value: <p>You possess wealth whether by family, effort, or endowment, that of
+      which you have seldom lived without.</p><hr /><p><strong>Skill Proficiencies:</strong>
+      Performance, Investigation</p><p><strong>Tool Proficiencies:</strong> Any one
+      musical instrument or gaming set of your choice</p><p><strong>Languages:</strong>
+      Two of your choice</p><p><strong>Equipment:</strong> A Diplomat's Pack, a set
+      of fine clothes, a signet ring, and a pouch containing 50gp</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  advancement:
+  - _id: bMTC9ma08bERhfiS
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: true
+      grants:
+      - skills:prf
+      - skills:inv
+      choices: []
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: QHz4WASUDFfn6b05
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 1
+        pool:
+        - tool:music:*
+        - tool:game:*
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: Olir0ukM7KXJ0ktO
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 2
+        pool:
+        - languages:*
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  startingEquipment:
+  - type: AND
+    _id: XynlGDyFBLGQEkg4
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.Qy2aRjl4iQ8EmaT5
+    _id: DfTTokNU9yAShkMl
+    group: XynlGDyFBLGQEkg4
+    sort: 200000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.FqFmdzIBUSxFKKfi
+    _id: rlmcBXmukherEgWk
+    group: XynlGDyFBLGQEkg4
+    sort: 300000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.kdkpSZMUHGXGM15H
+    _id: f3DsMEiNpjanMjlt
+    group: XynlGDyFBLGQEkg4
+    sort: 400000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
+    _id: ZHilkp4YhdGgRe7c
+    group: XynlGDyFBLGQEkg4
+    sort: 500000
+    requiresProficiency: false
+  - type: currency
+    count: 50
+    key: gp
+    _id: wQCzQLYmdZbhMNZy
+    group: XynlGDyFBLGQEkg4
+    sort: 600000
+    requiresProficiency: false
+  identifier: wealthman
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_id: J8jEUqQrokJICuEX
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 4.0.0
+  createdTime: 1798502400000
+  modifiedTime: 1798502400000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!J8jEUqQrokJICuEX'

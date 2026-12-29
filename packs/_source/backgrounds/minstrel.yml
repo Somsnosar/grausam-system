@@ -1,0 +1,126 @@
+name: Minstrel
+type: background
+img: icons/equipment/chest/robe-layered-white.webp
+system:
+  description:
+    value: <p>You are a musician who sings heroic tales and plays their instrument,
+      for a price, of course.</p><hr /><p><strong>Skill Proficiencies:</strong> Performance,
+      Persuasion</p><p><strong>Tool Proficiencies:</strong> Any two musical instruments
+      of your choice</p><p><strong>Languages:</strong> One of your choice</p><p><strong>Equipment:</strong>
+      An Entertainer's Pack, a set of fine clothes, a pouch, perfume (vial), a steel
+      mirror, and 5gp</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  advancement:
+  - _id: lqZLJVwQKs53Phnz
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: true
+      grants:
+      - skills:prf
+      - skills:per
+      choices: []
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: YzJUndPwb61k81a9
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 2
+        pool:
+        - tool:music:*
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: fGTBrnzuDer5QmZL
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 1
+        pool:
+        - languages:*
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  startingEquipment:
+  - type: AND
+    _id: XTkml4mxO8u8EfLA
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.6OYR11aJX2dEVtOj
+    _id: C05U3tcWT7tBAE9s
+    group: XTkml4mxO8u8EfLA
+    sort: 200000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.FqFmdzIBUSxFKKfi
+    _id: CahyR35QCZ7YLraw
+    group: XTkml4mxO8u8EfLA
+    sort: 300000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
+    _id: 08HOeWH66YUyl8Wf
+    group: XTkml4mxO8u8EfLA
+    sort: 400000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.LECtCKWa0mt0Vy1U
+    _id: JjbWX6sFzo8AMlK5
+    group: XTkml4mxO8u8EfLA
+    sort: 500000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.HZsvDPmvysQKGzGy
+    _id: YvQ1p0gNGGhNna9P
+    group: XTkml4mxO8u8EfLA
+    sort: 600000
+    requiresProficiency: false
+  - type: currency
+    count: 5
+    key: gp
+    _id: 6bRkPeGBZsGN58RC
+    group: XTkml4mxO8u8EfLA
+    sort: 700000
+    requiresProficiency: false
+  identifier: minstrel
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_id: ae8LlPZWFV3fmmjR
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 4.0.0
+  createdTime: 1798502400000
+  modifiedTime: 1798502400000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!ae8LlPZWFV3fmmjR'

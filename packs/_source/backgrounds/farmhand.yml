@@ -1,0 +1,134 @@
+name: Farmhand
+type: background
+img: icons/equipment/chest/shirt-collared-brown.webp
+system:
+  description:
+    value: <p>You've worked on a farm, whether being born into a farming family or
+      being a hired worker, you've certainly became part of the family by now.</p><hr
+      /><p><strong>Skill Proficiencies:</strong> Athletics, Nature</p><p><strong>Tool
+      Proficiencies:</strong> Any one gaming set of your choice</p><p><strong>Languages:</strong>
+      One of your choice</p><p><strong>Equipment:</strong> An Explorer's Pack, a set
+      of common clothes, a shovel, a rope (hempen, 50 feet), a whetstone, and a pouch
+      containing 2gp</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  advancement:
+  - _id: LbjynFrhdT5P6TM7
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: true
+      grants:
+      - skills:ath
+      - skills:nat
+      choices: []
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: kwdMYtYlb9j2MGPK
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 1
+        pool:
+        - tool:game:*
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: SiaxpgCKi3VwX9iq
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 1
+        pool:
+        - languages:*
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  startingEquipment:
+  - type: AND
+    _id: y59Y0SKOgG47BLow
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.8KWz5DJbWUpNWniP
+    _id: pdGeqOjUxlphSLZ4
+    group: y59Y0SKOgG47BLow
+    sort: 200000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.8RXjiddJ6VGyE7vB
+    _id: ncR8uCDDRp5P1A5P
+    group: y59Y0SKOgG47BLow
+    sort: 300000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.qWlXDEgqdmdZWoab
+    _id: wYahhcCx7uLq3Bv0
+    group: y59Y0SKOgG47BLow
+    sort: 400000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.oRrNK2H2vcN4Kp74
+    _id: X5gtdwpzHgIMDdyn
+    group: y59Y0SKOgG47BLow
+    sort: 500000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.SuQmsJfxyJl2hPcM
+    _id: 2ZNGUSyf8CaafJws
+    group: y59Y0SKOgG47BLow
+    sort: 600000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
+    _id: CMaUKJyN6HYygSDc
+    group: y59Y0SKOgG47BLow
+    sort: 700000
+    requiresProficiency: false
+  - type: currency
+    count: 2
+    key: gp
+    _id: Y2K1AVUNUPXgZcn3
+    group: y59Y0SKOgG47BLow
+    sort: 800000
+    requiresProficiency: false
+  identifier: farmhand
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_id: hGtoCuz5gWugqvOs
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 4.0.0
+  createdTime: 1798502400000
+  modifiedTime: 1798502400000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!hGtoCuz5gWugqvOs'

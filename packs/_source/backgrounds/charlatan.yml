@@ -1,0 +1,107 @@
+name: Charlatan
+type: background
+img: icons/equipment/head/crown-feather-brown.webp
+system:
+  description:
+    value: <p>You are a cunning charlatan, taking advantage of men's beliefs, ignorant
+      to your deception.</p><hr /><p><strong>Skill Proficiencies:</strong> Religion,
+      Sleight of Hand</p><p><strong>Tool Proficiencies:</strong> Disguise Kit, Forgery
+      Kit</p><p><strong>Languages:</strong> Two of your choice</p><p><strong>Equipment:</strong>
+      A set of fine clothes, a set of costume clothes, a disguise kit, and a pouch
+      containing 25gp</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  advancement:
+  - _id: MdG9d3HadnJ1kqHV
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: true
+      grants:
+      - skills:rel
+      - skills:slt
+      - tool:disg
+      - tool:forg
+      choices: []
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: erBRbogf3mOAf04P
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 2
+        pool:
+        - languages:*
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  startingEquipment:
+  - type: AND
+    _id: 6S9zyQHqkCiDzjTw
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.FqFmdzIBUSxFKKfi
+    _id: xAEBWSni0a2YQxzL
+    group: 6S9zyQHqkCiDzjTw
+    sort: 200000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.ug9bTGmTTEN7JwmP
+    _id: XgaIQIT1aNMPX0zU
+    group: 6S9zyQHqkCiDzjTw
+    sort: 300000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.kj5DNiBKasYWyuj6
+    _id: XXx4kPjUBfc8kRuc
+    group: 6S9zyQHqkCiDzjTw
+    sort: 400000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
+    _id: ctTcIvuZy3UmWnzN
+    group: 6S9zyQHqkCiDzjTw
+    sort: 500000
+    requiresProficiency: false
+  - type: currency
+    count: 25
+    key: gp
+    _id: 4ngN87HgnZecGiqh
+    group: 6S9zyQHqkCiDzjTw
+    sort: 600000
+    requiresProficiency: false
+  identifier: charlatan
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_id: dPwoqwrFvDlVhrNY
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 4.0.0
+  createdTime: 1798502400000
+  modifiedTime: 1798502400000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!dPwoqwrFvDlVhrNY'

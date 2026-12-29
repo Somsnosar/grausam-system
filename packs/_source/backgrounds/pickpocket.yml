@@ -1,0 +1,112 @@
+name: Pickpocket
+type: background
+img: icons/equipment/chest/shirt-collared-brown.webp
+system:
+  description:
+    value: <p>You make your wealth via sneaky theft from the unaware's gaping pockets.</p><hr
+      /><p><strong>Skill Proficiencies:</strong> Sleight of Hand, Stealth</p><p><strong>Tool
+      Proficiencies:</strong> Thieves' Tools</p><p><strong>Languages:</strong> One
+      of your choice</p><p><strong>Equipment:</strong> A Burglar's Pack, a set of
+      common clothes, a pouch, a steel mirror, chalk, and 8gp</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  advancement:
+  - _id: mUsxgjhP2Sw1XaMW
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: true
+      grants:
+      - skills:slt
+      - skills:ste
+      - tool:thief
+      choices: []
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: JXgfgS2aF0QX5ziu
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 1
+        pool:
+        - languages:*
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  startingEquipment:
+  - type: AND
+    _id: 3TcoLf2E1Pnq7dt0
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.xsB7Y2WI476kvOt4
+    _id: HHtm5GipYzbIwxrF
+    group: 3TcoLf2E1Pnq7dt0
+    sort: 200000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.8RXjiddJ6VGyE7vB
+    _id: laAIEhZomg9NPijB
+    group: 3TcoLf2E1Pnq7dt0
+    sort: 300000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
+    _id: Xy1R8fVxtHVIYdGa
+    group: 3TcoLf2E1Pnq7dt0
+    sort: 400000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.HZsvDPmvysQKGzGy
+    _id: ptt3tWUxjeDXOJuZ
+    group: 3TcoLf2E1Pnq7dt0
+    sort: 500000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.5fJn3LQ2eQG7luEO
+    _id: IdwwyGqEV99UgFbO
+    group: 3TcoLf2E1Pnq7dt0
+    sort: 600000
+    requiresProficiency: false
+  - type: currency
+    count: 8
+    key: gp
+    _id: MSaCpVNYsmx8002S
+    group: 3TcoLf2E1Pnq7dt0
+    sort: 700000
+    requiresProficiency: false
+  identifier: pickpocket
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_id: TfHzsN2XQPschC9F
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 4.0.0
+  createdTime: 1798502400000
+  modifiedTime: 1798502400000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!TfHzsN2XQPschC9F'

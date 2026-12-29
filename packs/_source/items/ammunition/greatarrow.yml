@@ -1,0 +1,71 @@
+_id: s9d2fnDlYtiIVPe8
+name: Greatarrow
+type: consumable
+img: icons/weapons/ammunition/arrows-war-red.webp
+system:
+  description:
+    value: ''
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  attunement: ''
+  equipped: false
+  rarity: ''
+  identified: true
+  uses:
+    max: ''
+    recovery: []
+    autoDestroy: false
+    spent: 0
+  damage:
+    base:
+      number: null
+      denomination: 0
+      bonus: ''
+      types: []
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    replace: false
+  type:
+    value: ammo
+    subtype: greatarrow
+  unidentified:
+    description: ''
+  container: null
+  properties: []
+  magicalBonus: null
+  activities: {}
+  attuned: false
+  identifier: greatarrow
+effects: []
+folder: NdDvXSjfqlghXpQZ
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 4.0.0
+  createdTime: 1798502400000
+  modifiedTime: 1798502400000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!s9d2fnDlYtiIVPe8'

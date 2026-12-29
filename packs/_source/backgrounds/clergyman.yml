@@ -1,0 +1,139 @@
+name: Clergyman
+type: background
+img: icons/sundries/flags/banner-symbol-sun-gold-red.webp
+system:
+  description:
+    value: <p>You are a member of and have dedicated yourself to a religious clergy.
+      Your faith earns you the reverence of the followers of your religion, as well
+      as your purpose in this world.</p><hr /><p><strong>Skill Proficiencies:</strong>
+      Religion, Insight</p><p><strong>Tool Proficiencies:</strong> Any one musical
+      instrument or gaming set of your choice</p><p><strong>Languages:</strong> One
+      of Famen, Maret, Celsissime or Sky Script and one other language of your choice</p><p><strong>Equipment:</strong>
+      A Priest's Pack, a holy symbol (emblem), a set of fine clothes, a candle, and
+      a bell</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  advancement:
+  - _id: jW7BJYzDlKOlA3Jd
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: true
+      grants:
+      - skills:rel
+      - skills:ins
+      choices: []
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: iPexFECCnMpa0IK4
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 1
+        pool:
+        - tool:music:*
+        - tool:game:*
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: 1Pin7JRUOhDFMEZu
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 1
+        pool:
+        - languages:standard:famen
+        - languages:standard:maret
+        - languages:standard:celsissime
+        - languages:standard:skyscript
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: nOsybW5svi7l14wl
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 1
+        pool:
+        - languages:*
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  startingEquipment:
+  - type: AND
+    _id: h71O9H1rcsFYJPgZ
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.6BybWxK5GcEzqcOV
+    _id: 6tErri8pWW0BwZT3
+    group: h71O9H1rcsFYJPgZ
+    sort: 200000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.laVqttkGMW4B9654
+    _id: a4qaMwNF31C7zK1h
+    group: h71O9H1rcsFYJPgZ
+    sort: 300000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.FqFmdzIBUSxFKKfi
+    _id: PSV7BoicXyXwQ9mA
+    group: h71O9H1rcsFYJPgZ
+    sort: 400000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.CNVsvqfTbtcoHiEo
+    _id: L54tNP1tTxWqbrmI
+    group: h71O9H1rcsFYJPgZ
+    sort: 500000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.KyW8s4pCgPAkgTXI
+    _id: Tlg077ZiEx9SZVzh
+    group: h71O9H1rcsFYJPgZ
+    sort: 600000
+    requiresProficiency: false
+  identifier: clergyman
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_id: sNjNpXyiIHNrLrTY
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 4.0.0
+  createdTime: 1798502400000
+  modifiedTime: 1798502400000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!sNjNpXyiIHNrLrTY'

@@ -1,0 +1,113 @@
+name: Hunter
+type: background
+img: icons/equipment/back/cloak-brown-collared-fur-white-tied.webp
+system:
+  description:
+    value: <p>You take it upon yourself to claim the skins, fleshes, and bones of
+      the animals at your feet, taking pride in your hunt.</p><hr /><p><strong>Skill
+      Proficiencies:</strong> Perception, Survival</p><p><strong>Tool Proficiencies:</strong>
+      Herbalism Kit</p><p><strong>Languages:</strong> One of your choice</p><p><strong>Equipment:</strong>
+      An Explorer's Pack, a set of traveler's clothes, case (crossbow bolt), a bag
+      of 20 caltrops, and a pouch containing 5gp</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  advancement:
+  - _id: pzc2Kz6iR4spNYSe
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: true
+      grants:
+      - skills:prc
+      - skills:sur
+      - tool:herb
+      choices: []
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: OJTbjU3dfQ9aFUdL
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 1
+        pool:
+        - languages:*
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  startingEquipment:
+  - type: AND
+    _id: A4wlZ5FvRnDwYKAe
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.8KWz5DJbWUpNWniP
+    _id: Nww76l9UMjv6YYeD
+    group: A4wlZ5FvRnDwYKAe
+    sort: 200000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT
+    _id: MqQp2HyRqvWHhtCO
+    group: A4wlZ5FvRnDwYKAe
+    sort: 300000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.eJtPBiZtr2pp6ynt
+    _id: bfQEWsH9EruHXje8
+    group: A4wlZ5FvRnDwYKAe
+    sort: 400000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.8tvhh5wqG5FRh3Sf
+    _id: PZlyXVkn1ufLY6QS
+    group: A4wlZ5FvRnDwYKAe
+    sort: 500000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
+    _id: WJs8ePgVIzzOss4Y
+    group: A4wlZ5FvRnDwYKAe
+    sort: 600000
+    requiresProficiency: false
+  - type: currency
+    count: 5
+    key: gp
+    _id: u1qRb1FkGDUsNnL2
+    group: A4wlZ5FvRnDwYKAe
+    sort: 700000
+    requiresProficiency: false
+  identifier: hunter
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_id: A2lRditttA321nPY
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 4.0.0
+  createdTime: 1798502400000
+  modifiedTime: 1798502400000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!A2lRditttA321nPY'

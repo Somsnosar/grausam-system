@@ -1,0 +1,80 @@
+_id: ek8IaVh7Y1wAxavf
+name: Steel Target Shield
+type: equipment
+img: icons/equipment/shield/round-wooden-boss-gold-brown.webp
+system:
+  description:
+    value: ''
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  quantity: 1
+  weight:
+    value: 9
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  attunement: ''
+  equipped: false
+  rarity: ''
+  identified: true
+  cover: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  armor:
+    value: 2
+    dex: null
+    magicalBonus: null
+  hp:
+    value: 0
+    max: 0
+    dt: null
+    conditions: ''
+  speed:
+    value: null
+    conditions: ''
+  strength: null
+  proficient: null
+  type:
+    value: shield
+    baseItem: rotellasteeltarget
+  unidentified:
+    description: ''
+  container: null
+  crewed: false
+  properties:
+    - bur
+    - due
+    - stu
+  activities: {}
+  attuned: false
+  identifier: rotella-steel-target
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    burdensome:
+      value: 5
+      mode: swim
+    durability: intact
+    eloquent: false
+_stats:
+  duplicateSource: null
+  coreVersion: '14.360'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1798502400000
+  modifiedTime: 1798534710796
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!ek8IaVh7Y1wAxavf'

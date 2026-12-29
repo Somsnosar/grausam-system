@@ -1,0 +1,127 @@
+name: Driftwood
+type: background
+img: icons/equipment/back/cloak-brown-collared-fur-white-tied.webp
+system:
+  description:
+    value: <p>Drifting across Hällirska, akin to driftwood at sea, you meet and speak
+      to countless folk, and stay in numerous beds, few of which made from cloth rather
+      than grass.</p><hr /><p><strong>Skill Proficiencies:</strong> Survival, Persuasion</p><p><strong>Tool
+      Proficiencies:</strong> Any one musical instrument or gaming set of your choice</p><p><strong>Languages:</strong>
+      Two of your choice</p><p><strong>Equipment:</strong> An Explorer's Pack, a set
+      of traveler's clothes, a flask, a waterskin, a bedroll, and a wooden staff</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  advancement:
+  - _id: 3BIRk9m0rnrU2CQ5
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: true
+      grants:
+      - skills:sur
+      - skills:per
+      choices: []
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: shwRc53Uh5a3mbGU
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 1
+        pool:
+        - tool:music:*
+        - tool:game:*
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  - _id: Qnr4C8Tf259ChaYa
+    type: Trait
+    configuration:
+      mode: default
+      allowReplacements: false
+      grants: []
+      choices:
+      - count: 2
+        pool:
+        - languages:*
+    level: 0
+    title: ''
+    value:
+      chosen: []
+  startingEquipment:
+  - type: AND
+    _id: 6sBxFMvPuccWErTf
+    group: ''
+    sort: 100000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.8KWz5DJbWUpNWniP
+    _id: 6TwLQukBgRrM8CuS
+    group: 6sBxFMvPuccWErTf
+    sort: 200000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT
+    _id: XjsHIYOy8o0ADM7y
+    group: 6sBxFMvPuccWErTf
+    sort: 300000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.lHS63sC6bypENNlR
+    _id: Cfox8BZwEmozQCLe
+    group: 6sBxFMvPuccWErTf
+    sort: 400000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.q4RcCLeKviqgckqt
+    _id: YiJXFL0tGblPrGyh
+    group: 6sBxFMvPuccWErTf
+    sort: 500000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.DxfCBU7uBoRNAnDm
+    _id: smV1nngKXX3dIX79
+    group: 6sBxFMvPuccWErTf
+    sort: 600000
+    requiresProficiency: false
+  - type: linked
+    count: null
+    key: Compendium.dnd5e.items.Item.FF1ktpb2YSiyv896
+    _id: WpJ39PEAHQUY4GPv
+    group: 6sBxFMvPuccWErTf
+    sort: 700000
+    requiresProficiency: false
+  identifier: driftwood
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_id: 4TwzeZhKxk4SwhrA
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 4.0.0
+  createdTime: 1798502400000
+  modifiedTime: 1798502400000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!4TwzeZhKxk4SwhrA'
