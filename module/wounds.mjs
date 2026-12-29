@@ -74,10 +74,10 @@ async function rollTotal(formula) {
   return (await new Roll(formula).evaluate()).total;
 }
 
-async function onRestCompleted(actor, result) {
+async function onRestCompleted(actor, result, config) {
   const before = getWounds(actor);
   if ( !before.length ) return;
-  const longRest = result.type === "long";
+  const longRest = (result.type === "long") && !config?.forgoBenefits;
   const { wounds, results } = await restWounds(before, { longRest, roll: rollTotal });
   await setWounds(actor, wounds);
   const restored = woundPenalty(actor, before) - woundPenalty(actor, wounds);
@@ -162,8 +162,8 @@ function injectWounds(app, html) {
   else tab.append(section);
 }
 
-function effectsDialogClass(Dialog5e) {
-  return class EffectsCreateDialog extends Dialog5e {
+export function createChooserClass(Dialog5e, types) {
+  return class CreateChooserDialog extends Dialog5e {
     static PARTS = {
       ...Dialog5e.PARTS,
       content: { template: "systems/dnd5e/templates/apps/document-create.hbs" }
@@ -171,19 +171,13 @@ function effectsDialogClass(Dialog5e) {
 
     async _prepareContentContext(context) {
       context.hasTypes = true;
-      context.types = [
-        { type: "effect", label: game.i18n.localize("DOCUMENT.ActiveEffect"), icon: "icons/svg/aura.svg" },
-        {
-          type: "wound", label: game.i18n.localize("DND5E.Wound.Label"),
-          icon: "systems/dnd5e/icons/svg/statuses/bleeding.svg"
-        }
-      ];
+      context.types = types();
       return context;
     }
   };
 }
 
-function chooseEffectsDocument(sheet, DialogClass) {
+export function chooseDocument(sheet, DialogClass) {
   return new Promise(resolve => {
     let choice = null;
     const label = game.i18n.localize("CONTROLS.CommonCreate");
@@ -205,11 +199,21 @@ function chooseEffectsDocument(sheet, DialogClass) {
   });
 }
 
+function effectChoices() {
+  return [
+    { type: "effect", label: game.i18n.localize("DOCUMENT.ActiveEffect"), icon: "icons/svg/aura.svg" },
+    {
+      type: "wound", label: game.i18n.localize("DND5E.Wound.Label"),
+      icon: "systems/dnd5e/icons/svg/statuses/bleeding.svg"
+    }
+  ];
+}
+
 function addWoundChoice(sheetClass, DialogClass) {
   const addDocument = sheetClass.prototype._addDocument;
   sheetClass.prototype._addDocument = async function(event, target) {
     if ( this.tabGroups.primary !== "effects" ) return addDocument.call(this, event, target);
-    const choice = await chooseEffectsDocument(this, DialogClass);
+    const choice = await chooseDocument(this, DialogClass);
     const name = choice?.name?.trim();
     if ( choice?.type === "wound" ) return addWounds(this.actor, { source: name });
     if ( choice?.type === "effect" ) return ActiveEffect.implementation.create({
@@ -220,7 +224,7 @@ function addWoundChoice(sheetClass, DialogClass) {
 }
 
 export function registerWoundHooks({ AttributesFields, Dialog5e, sheetClasses=[] }) {
-  const DialogClass = effectsDialogClass(Dialog5e);
+  const DialogClass = createChooserClass(Dialog5e, effectChoices);
   for ( const sheetClass of sheetClasses ) addWoundChoice(sheetClass, DialogClass);
   const prepareHitPoints = AttributesFields.prepareHitPoints;
   AttributesFields.prepareHitPoints = function(hp, options) {

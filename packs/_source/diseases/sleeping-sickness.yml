@@ -1,0 +1,17 @@
+name: "Sleeping Sickness"
+type: feat
+_id: dissleepingsickn
+img: systems/dnd5e/icons/svg/statuses/diseased.svg
+system:
+  identifier: sleeping-sickness
+  type:
+    value: disease
+    subtype: ''
+  description:
+    value: "<p>You fall into deep slumbers of which you cannot be woken up from. You cannot take short rests & you cannot be woken up in the middle of long rests. Additionally, if you are put to sleep, you cannot wake until 1 day has passed, regardless of the duration of the effect.</p>"
+    chat: ''
+effects: []
+folder: null
+sort: 0
+flags: {}
+_key: '!items!dissleepingsickn'

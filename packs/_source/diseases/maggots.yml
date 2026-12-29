@@ -1,0 +1,17 @@
+name: "Maggots"
+type: feat
+_id: dismaggots000000
+img: systems/dnd5e/icons/svg/statuses/diseased.svg
+system:
+  identifier: maggots
+  type:
+    value: disease
+    subtype: ''
+  description:
+    value: "<p>When long resting, your maggots creep out of your body to spread their children. Any creature resting within 30ft of you will contract all of your diseases and infections.</p>"
+    chat: ''
+effects: []
+folder: null
+sort: 0
+flags: {}
+_key: '!items!dismaggots000000'

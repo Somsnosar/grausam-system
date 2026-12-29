@@ -1,0 +1,23 @@
+name: Pot Ash
+type: loot
+_id: suffpotash000000
+img: systems/dnd5e/icons/svg/items/loot.svg
+system:
+  identifier: pot-ash
+  type:
+    value: substance
+    subtype: ''
+  description:
+    value: <p>Thickening in a mixture, though benign in general.</p>
+    chat: ''
+  quantity: 10
+  weight:
+    value: 0.001
+    units: kg
+effects: []
+folder: null
+sort: 0
+flags:
+  dnd5e:
+    substanceId: potash
+_key: '!items!suffpotash000000'

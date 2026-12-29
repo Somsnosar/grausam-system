@@ -291,7 +291,8 @@ export default class NPCActorSheet extends BaseActorSheet {
 
     // Visibility
     if ( this._mode === this.constructor.MODES.PLAY ) {
-      context.showDeathSaves = context.important && !context.system.attributes.hp.value;
+      context.showDeathSaves = (context.important || (this.actor.flags.dnd5e?.dyingState === "dying"))
+        && !context.system.attributes.hp.value;
       context.showInitiativeScore = dnd5e.settings.rulesVersion === "modern";
     }
     context.showLoyalty = context.important && game.settings.get("dnd5e", "loyaltyScore") && game.user.isGM;

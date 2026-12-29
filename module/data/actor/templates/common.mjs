@@ -1,4 +1,5 @@
 import Proficiency from "../../../documents/actor/proficiency.mjs";
+import { applyFatiguePenalties } from "../../../fatigues.mjs";
 import { simplifyBonus } from "../../../utils.mjs";
 import ActorDataModel from "../../abstract/actor-data-model.mjs";
 import AdvantageModeField from "../../fields/advantage-mode-field.mjs";
@@ -133,6 +134,7 @@ export default class CommonTemplate extends ActorDataModel.mixin(CurrencyTemplat
    */
   prepareAbilities({ rollData={}, originalSaves }={}) {
     const flags = this.parent.flags.dnd5e ?? {};
+    if ( this.isCreature ) applyFatiguePenalties(this);
     const { prof = 0, ac } = this.attributes ?? {};
     // insight modifier equals its value; other abilities use the standard formula
     Object.entries(this.abilities).forEach(([key, a]) => {
@@ -195,7 +197,7 @@ export default class CommonTemplate extends ActorDataModel.mixin(CurrencyTemplat
    */
   calculateAbilityCheckProficiency(multiplier, ability, options={}) {
     let roundDown = true;
-    if ( (multiplier < 1) && ((game.settings.get("dnd5e", "rulesVersion") === "legacy") || options.skill) ) {
+    if ( (multiplier < 1) && ((dnd5e.settings.rulesVersion === "legacy") || options.skill) ) {
       if ( this.parent._isRemarkableAthlete(ability) ) {
         multiplier = .5;
         roundDown = false;

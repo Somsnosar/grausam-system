@@ -76,7 +76,7 @@
                 {{#each conditions}}
                 <li class="condition {{#unless disabled}}active{{/unless}} {{#if reference}}content-link{{/if}}"
                     data-action="toggleCondition" data-uuid="{{ reference }}" data-condition-id="{{ id }}"
-                    data-tooltip="<section class=&quot;loading&quot;><i class=&quot;fas fa-spinner fa-spin-pulse&quot;></i></section>">
+                    {{#if reference}}data-tooltip="<section class=&quot;loading&quot;><i class=&quot;fas fa-spinner fa-spin-pulse&quot;></i></section>"{{/if}}>
                     <div class="icon">
                         <dnd5e-icon src="{{ img }}"></dnd5e-icon>
                     </div>

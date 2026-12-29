@@ -1,0 +1,23 @@
+name: Frankincense
+type: loot
+_id: sufffrankincense
+img: systems/dnd5e/icons/svg/items/loot.svg
+system:
+  identifier: frankincense
+  type:
+    value: substance
+    subtype: ''
+  description:
+    value: <p>Favored by the angels and hated by evil beings.</p>
+    chat: ''
+  quantity: 10
+  weight:
+    value: 0.001
+    units: kg
+effects: []
+folder: null
+sort: 0
+flags:
+  dnd5e:
+    substanceId: frankincense
+_key: '!items!sufffrankincense'

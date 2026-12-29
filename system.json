@@ -151,7 +151,10 @@
     },
     "RegionBehavior": {
       "dnd5e.difficultTerrain": {},
-      "dnd5e.rotateArea": {}
+      "dnd5e.rotateArea": {},
+      "dnd5e.fog": {},
+      "dnd5e.runningWater": {},
+      "dnd5e.submersion": {}
     }
   },
   "packs": [
@@ -180,6 +183,44 @@
         "dnd5e": {
           "sourceBook": "SRD 5.1",
           "types": ["npc"]
+        }
+      }
+    },
+    {
+      "name": "substances",
+      "label": "Substances",
+      "system": "dnd5e",
+      "path": "packs/substances",
+      "type": "Item",
+      "private": false,
+      "flags": {
+        "dnd5e": {
+          "types": ["loot"]
+        }
+      }
+    },
+    {
+      "name": "conditions",
+      "label": "Conditions",
+      "system": "dnd5e",
+      "path": "packs/conditions",
+      "type": "JournalEntry",
+      "private": false,
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "diseases",
+      "label": "Diseases",
+      "system": "dnd5e",
+      "path": "packs/diseases",
+      "type": "Item",
+      "private": false,
+      "flags": {
+        "dnd5e": {
+          "types": ["feat"]
         }
       }
     },
@@ -331,169 +372,9 @@
       "type": "RollTable",
       "private": false,
       "flags": {}
-    },
-    {
-      "name": "content24",
-      "label": "Rules",
-      "path": "packs/content24",
-      "type": "JournalEntry",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
-      "system": "dnd5e",
-      "flags": {
-        "display": "table-of-contents"
-      }
-    },
-    {
-      "name": "classes24",
-      "label": "Character Classes",
-      "path": "packs/classes24",
-      "type": "Item",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
-      "system": "dnd5e",
-      "flags": {
-        "dnd5e": {
-          "sourceBook": "SRD 5.2",
-          "types": ["class", "subclass", "feat"]
-        }
-      }
-    },
-    {
-      "name": "origins24",
-      "label": "Character Origins",
-      "path": "packs/origins24",
-      "type": "Item",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
-      "system": "dnd5e",
-      "flags": {
-        "dnd5e": {
-          "sourceBook": "SRD 5.2",
-          "types": ["race", "background", "feat"]
-        }
-      }
-    },
-    {
-      "name": "feats24",
-      "label": "Feats",
-      "path": "packs/feats24",
-      "type": "Item",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
-      "system": "dnd5e",
-      "flags": {
-        "dnd5e": {
-          "sourceBook": "SRD 5.2",
-          "types": ["feat"]
-        }
-      }
-    },
-    {
-      "name": "spells24",
-      "label": "Spells",
-      "path": "packs/spells24",
-      "type": "Item",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
-      "system": "dnd5e",
-      "flags": {
-        "dnd5e": {
-          "sorting": "m",
-          "sourceBook": "SRD 5.2",
-          "types": ["spell"]
-        }
-      }
-    },
-    {
-      "name": "equipment24",
-      "label": "Equipment",
-      "path": "packs/equipment24",
-      "type": "Item",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
-      "system": "dnd5e",
-      "flags": {
-        "dnd5e": {
-          "sourceBook": "SRD 5.2",
-          "types": ["weapon", "equipment", "consumable", "tool", "loot", "feat", "container"]
-        }
-      }
-    },
-    {
-      "name": "tables24",
-      "label": "Roll Tables",
-      "path": "packs/tables24",
-      "type": "RollTable",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
-      "system": "dnd5e"
-    },
-    {
-      "name": "actors24",
-      "label": "Actors",
-      "path": "packs/actors24",
-      "type": "Actor",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
-      "system": "dnd5e",
-      "flags": {
-        "dnd5e": {
-          "sorting": "m",
-          "sourceBook": "SRD 5.2"
-        }
-      }
-    },
-    {
-      "name": "monsterfeatures24",
-      "label": "Monster Features",
-      "path": "packs/monsterfeatures24",
-      "type": "Item",
-      "ownership": {
-        "ASSISTANT": "OWNER"
-      },
-      "system": "dnd5e",
-      "flags": {
-        "dnd5e": {
-          "sourceBook": "SRD 5.2",
-          "types": ["feat", "weapon"]
-        }
-      }
     }
   ],
   "packFolders": [
-    {
-      "name": "D&D Modern Content",
-      "color": "#cd2c1e",
-      "sorting": "m",
-      "packs": [
-        "content24",
-        "classes24",
-        "origins24",
-        "feats24",
-        "spells24",
-        "tables24",
-        "actors24",
-        "equipment24",
-        "monsterfeatures24"
-      ]
-    },
     {
       "name": "D&D Legacy Content",
       "sorting": "m",
@@ -574,8 +455,7 @@
     },
     "dnd5e": {
       "sourceBooks": {
-        "SRD 5.1": "SOURCE.BOOK.SRD51",
-        "SRD 5.2": "SOURCE.BOOK.SRD52"
+        "SRD 5.1": "SOURCE.BOOK.SRD51"
       }
     },
     "needsMigrationVersion": "5.3.0",

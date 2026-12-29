@@ -34,6 +34,18 @@ import { registerObscurityHooks } from "./module/obscurity.mjs";
 import { registerOldFilmHooks } from "./module/old-film.mjs";
 import { registerChalkGridHooks } from "./module/chalk-grid.mjs";
 import { registerWoundHooks } from "./module/wounds.mjs";
+import { registerDiseaseHooks } from "./module/diseases.mjs";
+import { registerConditionHooks } from "./module/conditions.mjs";
+import { registerDurabilityHooks } from "./module/durability.mjs";
+import { registerGarbHooks } from "./module/garbs.mjs";
+import { registerWeaponryHooks } from "./module/weaponry.mjs";
+import { registerAppendageHooks } from "./module/appendages.mjs";
+import { registerRestActivity, registerRestHooks } from "./module/rest-activities.mjs";
+import { registerSuffumigationHooks, restPreparations } from "./module/suffumigation.mjs";
+import { registerObscurationHooks } from "./module/obscuration.mjs";
+import { registerPositioningHooks } from "./module/positioning.mjs";
+import { registerTerrainRegions } from "./module/terrain-regions.mjs";
+import { registerFatigueHooks } from "./module/fatigues.mjs";
 import AttributesFields from "./module/data/actor/templates/attributes.mjs";
 
 /* -------------------------------------------- */
@@ -116,10 +128,23 @@ Hooks.once("init", function() {
   registerObscurityHooks();
   registerOldFilmHooks();
   registerChalkGridHooks();
+  registerFatigueHooks();
   const { CharacterActorSheet, NPCActorSheet } = applications.actor;
+  registerRestHooks();
+  registerAppendageHooks({ AttributesFields });
+  registerSuffumigationHooks({ Dialog5e: applications.api.Dialog5e, sheetClass: CharacterActorSheet });
+  registerRestActivity(restPreparations);
+  registerObscurationHooks();
+  registerPositioningHooks();
+  registerTerrainRegions();
   registerWoundHooks({
     AttributesFields, Dialog5e: applications.api.Dialog5e, sheetClasses: [CharacterActorSheet, NPCActorSheet]
   });
+  registerDiseaseHooks({ sheetClasses: [CharacterActorSheet, NPCActorSheet] });
+  registerConditionHooks();
+  registerDurabilityHooks({ AttributesFields });
+  registerWeaponryHooks({ AttributesFields, WeaponData: dataModels.item.WeaponData });
+  registerGarbHooks();
 
   // Configure module art
   game.dnd5e.moduleArt = new ModuleArt();
@@ -377,6 +402,7 @@ function _configureConsumableAttributes() {
     "attributes.ac.flat",
     "attributes.hp.value",
     "attributes.exhaustion",
+    "attributes.insanity",
     ...Object.keys(DND5E.senses).map(sense => `attributes.senses.ranges.${sense}`),
     ...Object.keys(DND5E.movementTypes).map(type => `attributes.movement.${type}`),
     ...Object.keys(DND5E.currencies).map(denom => `currency.${denom}`),

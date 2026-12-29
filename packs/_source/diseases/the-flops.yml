@@ -1,0 +1,17 @@
+name: "The Flops"
+type: feat
+_id: distheflops00000
+img: systems/dnd5e/icons/svg/statuses/diseased.svg
+system:
+  identifier: the-flops
+  type:
+    value: disease
+    subtype: ''
+  description:
+    value: "<p>Your muscles occasionally go limp when exerting them. When making an attack, roll a 1d2. If the result of that roll is a 1, your attack's bludgeoning, piercing, and slashing damage is reduced to 0.</p>"
+    chat: ''
+effects: []
+folder: null
+sort: 0
+flags: {}
+_key: '!items!distheflops00000'

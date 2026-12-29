@@ -1,0 +1,17 @@
+name: "Bubonic Plague"
+type: feat
+_id: disbubonicplague
+img: systems/dnd5e/icons/svg/statuses/diseased.svg
+system:
+  identifier: bubonic-plague
+  type:
+    value: disease
+    subtype: ''
+  description:
+    value: "<p>Those who contract the plague don't live long. When awakening from a long rest, roll two d4s. If the result of the first roll is more than 2, nothing happens. Otherwise, reduce your maximum health by the result of the second roll. This disease is incurable.</p>"
+    chat: ''
+effects: []
+folder: null
+sort: 0
+flags: {}
+_key: '!items!disbubonicplague'

@@ -1,0 +1,17 @@
+name: "Tapeworm"
+type: feat
+_id: distapeworm00000
+img: systems/dnd5e/icons/svg/statuses/diseased.svg
+system:
+  identifier: tapeworm
+  type:
+    value: disease
+    subtype: ''
+  description:
+    value: "<p>Your anal tapeworms enter a frenzy when feces passes through their cavern. Eating food causes you to gain an infected wound, per days worth of food eaten.</p>"
+    chat: ''
+effects: []
+folder: null
+sort: 0
+flags: {}
+_key: '!items!distapeworm00000'

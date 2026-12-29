@@ -272,9 +272,6 @@ export default class BaseAttackActivityData extends BaseActivityData {
       situational
     }, rollData);
 
-    // Add exhaustion reduction
-    this.actor?.addRollExhaustion(parts, data);
-
     return { data, parts };
   }
 

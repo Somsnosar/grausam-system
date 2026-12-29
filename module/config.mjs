@@ -377,7 +377,8 @@ preLocalize("weaponTypes");
  */
 DND5E.weaponProficiencies = {
   sim: "DND5E.WeaponSimpleProficiency",
-  mar: "DND5E.WeaponMartialProficiency"
+  mar: "DND5E.WeaponMartialProficiency",
+  sil: "DND5E.Weaponry.SilveredProficiency"
 };
 preLocalize("weaponProficiencies");
 
@@ -387,40 +388,7 @@ preLocalize("weaponProficiencies");
  * Weapon masteries.
  * @enum {WeaponMasterConfiguration}
  */
-DND5E.weaponMasteries = {
-  cleave: {
-    label: "DND5E.WEAPON.Mastery.Cleave",
-    reference: "Compendium.dnd5e.content24.JournalEntry.phbAppendixDRule.JournalEntryPage.ULDpodOdTxTTiNEx"
-  },
-  graze: {
-    label: "DND5E.WEAPON.Mastery.Graze",
-    reference: "Compendium.dnd5e.content24.JournalEntry.phbAppendixDRule.JournalEntryPage.PPnaXKPsQvAZp0J4"
-  },
-  nick: {
-    label: "DND5E.WEAPON.Mastery.Nick",
-    reference: "Compendium.dnd5e.content24.JournalEntry.phbAppendixDRule.JournalEntryPage.l0uao3UVco5ptQso"
-  },
-  push: {
-    label: "DND5E.WEAPON.Mastery.Push",
-    reference: "Compendium.dnd5e.content24.JournalEntry.phbAppendixDRule.JournalEntryPage.BPD7ScnLyuPwl145"
-  },
-  sap: {
-    label: "DND5E.WEAPON.Mastery.Sap",
-    reference: "Compendium.dnd5e.content24.JournalEntry.phbAppendixDRule.JournalEntryPage.fPkZQ7TkKCCA3nTc"
-  },
-  slow: {
-    label: "DND5E.WEAPON.Mastery.Slow",
-    reference: "Compendium.dnd5e.content24.JournalEntry.phbAppendixDRule.JournalEntryPage.OQQ7hAp6OAxX1rXY"
-  },
-  topple: {
-    label: "DND5E.WEAPON.Mastery.Topple",
-    reference: "Compendium.dnd5e.content24.JournalEntry.phbAppendixDRule.JournalEntryPage.IMnpuysdrSalmZJg"
-  },
-  vex: {
-    label: "DND5E.WEAPON.Mastery.Vex",
-    reference: "Compendium.dnd5e.content24.JournalEntry.phbAppendixDRule.JournalEntryPage.hg3adn9O1O5Z2QxL"
-  }
-};
+DND5E.weaponMasteries = {};
 preLocalize("weaponMasteries", { key: "label", sort: true });
 
 /* -------------------------------------------- */
@@ -1526,6 +1494,7 @@ DND5E.armorTypes = {
   light: "DND5E.EquipmentLight",
   medium: "DND5E.EquipmentMedium",
   heavy: "DND5E.EquipmentHeavy",
+  colossal: "DND5E.Garb.Colossal",
   natural: "DND5E.EquipmentNatural",
   shield: "DND5E.EquipmentShield"
 };
@@ -1541,6 +1510,8 @@ DND5E.armorProficiencies = {
   lgt: "DND5E.ArmorLightProficiency",
   med: "DND5E.ArmorMediumProficiency",
   hvy: "DND5E.ArmorHeavyProficiency",
+  col: "DND5E.Garb.Colossal",
+  elo: "DND5E.Garb.EloquentType",
   shl: "DND5E.EquipmentShieldProficiency"
 };
 preLocalize("armorProficiencies");
@@ -1558,6 +1529,8 @@ DND5E.armorProficienciesMap = {
   light: "lgt",
   medium: "med",
   heavy: "hvy",
+  colossal: "col",
+  eloquent: "elo",
   shield: "shl"
 };
 
@@ -1648,6 +1621,7 @@ preLocalize("armorClasses", { key: "label" });
  */
 DND5E.miscEquipmentTypes = {
   clothing: "DND5E.EQUIPMENT.Type.Clothing.Label",
+  eloquent: "DND5E.Garb.EloquentType",
   ring: "DND5E.EQUIPMENT.Type.Ring.Label",
   rod: "DND5E.EQUIPMENT.Type.Rod.Label",
   trinket: "DND5E.EQUIPMENT.Type.Trinket.Label",
@@ -1836,6 +1810,9 @@ DND5E.featureTypes = {
   race: {
     label: "DND5E.Feature.Species"
   },
+  disease: {
+    label: "DND5E.Disease.Label"
+  },
   enchantment: {
     label: "DND5E.ENCHANTMENT.Label",
     subtypes: {
@@ -1877,6 +1854,51 @@ preLocalize("featureTypes.supernaturalGift.subtypes", { sort: true });
  * @enum {ItemPropertyConfiguration}
  */
 DND5E.itemProperties = {
+  arc: {
+    label: "DND5E.Weaponry.Property.Arcing"
+  },
+  clv: {
+    label: "DND5E.Weaponry.Property.Cleaving"
+  },
+  cru: {
+    label: "DND5E.Weaponry.Property.Cruel"
+  },
+  def: {
+    label: "DND5E.Weaponry.Property.Defensive"
+  },
+  frg: {
+    label: "DND5E.Weaponry.Property.Fragile"
+  },
+  gpc: {
+    label: "DND5E.Weaponry.Property.Guardpierce"
+  },
+  mrc: {
+    label: "DND5E.Weaponry.Property.Mercy"
+  },
+  prc: {
+    label: "DND5E.Weaponry.Property.Piercing"
+  },
+  prf: {
+    label: "DND5E.Weaponry.Property.Profund"
+  },
+  sap: {
+    label: "DND5E.Weaponry.Property.Sapping"
+  },
+  stn: {
+    label: "DND5E.Weaponry.Property.Stanced"
+  },
+  stu: {
+    label: "DND5E.Weaponry.Property.Sturdy"
+  },
+  tor: {
+    label: "DND5E.Weaponry.Property.Torture"
+  },
+  unc: {
+    label: "DND5E.Weaponry.Property.Unconventional"
+  },
+  wer: {
+    label: "DND5E.Weaponry.Property.Wear"
+  },
   ada: {
     label: "DND5E.ITEM.Property.Adamantine",
     isPhysical: true
@@ -2010,20 +2032,28 @@ DND5E.validProperties = {
     "mgc"
   ]),
   weapon: new Set([
-    "ada",
-    "amm",
+    "arc",
+    "clv",
+    "cru",
+    "def",
+    "frg",
+    "gpc",
+    "mrc",
+    "prc",
+    "prf",
+    "sap",
+    "stn",
+    "stu",
+    "tor",
+    "unc",
+    "wer",
     "fin",
-    "fir",
-    "foc",
     "hvy",
     "lgt",
     "lod",
     "mgc",
     "rch",
-    "rel",
-    "ret",
     "sil",
-    "spc",
     "thr",
     "two",
     "ver"
@@ -2094,12 +2124,6 @@ DND5E.currencies = {
     abbreviation: "DND5E.CurrencyAbbrGP",
     conversion: 1,
     icon: "systems/dnd5e/icons/currency/gold.webp"
-  },
-  ep: {
-    label: "DND5E.CurrencyEP",
-    abbreviation: "DND5E.CurrencyAbbrEP",
-    conversion: 2,
-    icon: "systems/dnd5e/icons/currency/electrum.webp"
   },
   sp: {
     label: "DND5E.CurrencySP",
@@ -3643,10 +3667,13 @@ DND5E.conditionTypes = {
     reference: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.uDogReMO6QtH6NDw",
     special: "BLIND"
   },
+  broken: {
+    name: "DND5E.Condition.BrokenName",
+    img: "systems/dnd5e/icons/svg/statuses/cursed.svg"
+  },
   burning: {
     name: "EFFECT.DND5E.StatusBurning",
     img: "systems/dnd5e/icons/svg/statuses/burning.svg",
-    reference: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.mPBGM1vguT5IPzxT",
     pseudo: true
   },
   charmed: {
@@ -3662,7 +3689,6 @@ DND5E.conditionTypes = {
   dehydration: {
     name: "EFFECT.DND5E.StatusDehydration",
     img: "systems/dnd5e/icons/svg/statuses/dehydration.svg",
-    reference: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.FZFvLNOX0lHaHZ1k",
     pseudo: true
   },
   deafened: {
@@ -3673,20 +3699,20 @@ DND5E.conditionTypes = {
   diseased: {
     name: "DND5E.ConDiseased",
     img: "systems/dnd5e/icons/svg/statuses/diseased.svg",
-    pseudo: true,
     reference: "Compendium.dnd5e.rules.JournalEntry.NizgRXLNUqtdlC1s.JournalEntryPage.oNQWvyRZkTOJ8PBq"
   },
   exhaustion: {
     name: "DND5E.ConExhaustion",
     img: "systems/dnd5e/icons/svg/statuses/exhaustion.svg",
-    reference: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.jSQtPgNm0i4f3Qi3",
-    levels: 6,
-    reduction: { rolls: 2, speed: 5 }
+    levels: 5
+  },
+  fatigued: {
+    name: "DND5E.Condition.Fatigued",
+    img: "systems/dnd5e/icons/svg/statuses/exhaustion.svg"
   },
   falling: {
     name: "EFFECT.DND5E.StatusFalling",
     img: "systems/dnd5e/icons/svg/statuses/falling.svg",
-    reference: "Compendium.dnd5e.content24.JournalEntry.phbAppendixDRule.JournalEntryPage.kREHL5pgNUOhay9f",
     pseudo: true
   },
   frightened: {
@@ -3705,6 +3731,15 @@ DND5E.conditionTypes = {
     reference: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.4i3G895hy99piand",
     neverBlockMovement: true
   },
+  infected: {
+    name: "DND5E.Condition.Infected",
+    img: "systems/dnd5e/icons/svg/statuses/diseased.svg"
+  },
+  insanity: {
+    name: "DND5E.ConInsanity",
+    img: "systems/dnd5e/icons/svg/statuses/insanity.svg",
+    levels: 5
+  },
   invisible: {
     name: "DND5E.ConInvisible",
     img: "systems/dnd5e/icons/svg/statuses/invisible.svg",
@@ -3713,7 +3748,6 @@ DND5E.conditionTypes = {
   malnutrition: {
     name: "EFFECT.DND5E.StatusMalnutrition",
     img: "systems/dnd5e/icons/svg/statuses/malnutrition.svg",
-    reference: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.earBo4vQPC1ti4g7",
     pseudo: true
   },
   paralyzed: {
@@ -3748,6 +3782,10 @@ DND5E.conditionTypes = {
     img: "systems/dnd5e/icons/svg/statuses/silenced.svg",
     pseudo: true
   },
+  skinned: {
+    name: "DND5E.Condition.Skinned",
+    img: "systems/dnd5e/icons/svg/statuses/bleeding.svg"
+  },
   stunned: {
     name: "DND5E.ConStunned",
     img: "systems/dnd5e/icons/svg/statuses/stunned.svg",
@@ -3757,13 +3795,15 @@ DND5E.conditionTypes = {
   suffocation: {
     name: "EFFECT.DND5E.StatusSuffocation",
     img: "systems/dnd5e/icons/svg/statuses/suffocation.svg",
-    reference: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.gAvV8TLyS8UGq00x",
     pseudo: true
   },
   surprised: {
     name: "EFFECT.DND5E.StatusSurprised",
-    img: "systems/dnd5e/icons/svg/statuses/surprised.svg",
-    pseudo: true
+    img: "systems/dnd5e/icons/svg/statuses/surprised.svg"
+  },
+  wounded: {
+    name: "DND5E.Condition.Wounded",
+    img: "systems/dnd5e/icons/svg/statuses/bleeding.svg"
   },
   transformed: {
     name: "EFFECT.DND5E.StatusTransformed",
@@ -3783,21 +3823,20 @@ preLocalize("conditionTypes", { key: "name", sort: true });
 /* -------------------------------------------- */
 
 /**
- * Various effects of conditions and which conditions apply it. Either keys for the conditions,
- * and with a number appended for a level of exhaustion.
+ * Various effects of conditions and which conditions apply it. Keys for the conditions.
  * @enum {Set<string>}
  */
 DND5E.conditionEffects = {
-  noMovement: new Set(["exhaustion-5", "grappled", "paralyzed", "petrified", "restrained", "unconscious"]),
-  halfMovement: new Set(["exhaustion-2"]),
+  noMovement: new Set(["grappled", "paralyzed", "petrified", "restrained", "unconscious"]),
+  halfMovement: new Set(),
   crawl: new Set(["prone", "exceedingCarryingCapacity"]),
   petrification: new Set(["petrified"]),
-  halfHealth: new Set(["exhaustion-4"]),
+  halfHealth: new Set(),
   dehydrated: new Set(["dehydration"]),
   malnourished: new Set(["malnutrition"]),
-  abilityCheckDisadvantage: new Set(["poisoned", "exhaustion-1"]),
-  abilitySaveDisadvantage: new Set(["exhaustion-3"]),
-  attackDisadvantage: new Set(["poisoned", "exhaustion-3"]),
+  abilityCheckDisadvantage: new Set(["poisoned"]),
+  abilitySaveDisadvantage: new Set(),
+  attackDisadvantage: new Set(["poisoned"]),
   dexteritySaveDisadvantage: new Set(["restrained"]),
   initiativeAdvantage: new Set(["invisible"]),
   initiativeDisadvantage: new Set(["incapacitated", "surprised"])
@@ -4183,7 +4222,7 @@ DND5E.traits = {
     actorKeyPath: "system.traits.weaponProf",
     configKey: "weaponProficiencies",
     subtypes: { keyPath: "weaponType", ids: ["weaponIds"] },
-    mastery: true
+    mastery: false
   },
   tool: {
     labels: {
@@ -4824,30 +4863,7 @@ DND5E.rules = {
   legendaryactions: "Compendium.dnd5e.content24.JournalEntry.phbAppendixDRule.JournalEntryPage.C1awOyZh78pq1xmY",
   lairactions: "Compendium.dnd5e.content24.JournalEntry.phbAppendixDRule.JournalEntryPage.07PtjpMxiRIhkBEp",
   regionaleffects: "Compendium.dnd5e.content24.JournalEntry.phbAppendixDRule.JournalEntryPage.uj8W27NKFyzygPUd",
-  disease: "Compendium.dnd5e.content24.JournalEntry.phbAppendixDRule.JournalEntryPage.oNQWvyRZkTOJ8PBq",
-  d20test: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.nxPH59t3iNtWJxnU",
-  advantage: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.lvs9RRDi1UA1Lff8",
-  disadvantage: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.fFrHBgqKUMY0Nnco",
-  difficultyclass: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.afnB0KZZk2hKtjv4",
-  armorclass: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.IL73rq9BlQowdon7",
-  abilitycheck: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.XBQqXCoTbvp5Dika",
-  savingthrow: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.Vlri6Mp6grn9wt3g",
-  challengerating: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.BMoxmXB8pX6bOBus",
-  expertise: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.69nu4Sk3V5O15GFf",
-  influence: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.4V59Q1dlWjNhpJGo",
-  magic: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.iIIDUsmSOkL0xNzF",
-  study: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.Nuz0Wx4a4aAPcC34",
-  utilize: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.UDlogfdiT2uYEZz4",
-  friendly: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.RVcWSqblHIs7SUzn",
-  indifferent: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.eYX5eimGuYhHPoj4",
-  hostile: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.BNxLbtJofbNGzjsp",
-  breakingobjects: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.RXTLVpAwcGm1qtKf",
-  hazards: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.5hyEitPd1Kb27fP5",
-  bloodied: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.shZaSIlFPpHufPFn",
-  jumping: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.aaJOlRhI1H6vAxt9",
-  resistance: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.Uk3xhCTvEfx8BN1O",
-  stable: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.klXWp4c90n7Kt5LB",
-  dead: "Compendium.dnd5e.content24.JournalEntry.phbAppendixCRule.JournalEntryPage.OP0YhS6iOm4yfPIt"
+  disease: "Compendium.dnd5e.content24.JournalEntry.phbAppendixDRule.JournalEntryPage.oNQWvyRZkTOJ8PBq"
 };
 
 /* -------------------------------------------- */

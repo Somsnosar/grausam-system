@@ -1,4 +1,5 @@
 import D20RollConfigurationDialog from "./d20-configuration-dialog.mjs";
+import { positionFields } from "../../positioning.mjs";
 
 /**
  * @import { AttackRollConfigurationDialogOptions } from "../../dice/_types.mjs";
@@ -35,7 +36,8 @@ export default class AttackRollConfigurationDialog extends D20RollConfigurationD
         options,
         value: this.config[key]
       } : null).filter(_ => _),
-      ...context.fields
+      ...context.fields,
+      ...positionFields(this.config.dnd5ePosition, this.options.attackModeOptions)
     ];
     return context;
   }

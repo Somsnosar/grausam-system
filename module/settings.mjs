@@ -71,13 +71,9 @@ export function registerSystemSettings() {
     name: "SETTINGS.DND5E.RULESVERSION.Name",
     hint: "SETTINGS.DND5E.RULESVERSION.Hint",
     scope: "world",
-    config: true,
-    default: "modern",
+    config: false,
+    default: "legacy",
     type: String,
-    choices: {
-      modern: "SETTINGS.DND5E.RULESVERSION.Modern",
-      legacy: "SETTINGS.DND5E.RULESVERSION.Legacy"
-    },
     requiresReload: true
   });
 
@@ -638,6 +634,7 @@ function cacheSettings() {
       onChange?.(value, ...args);
     };
   }
+  dnd5e.settings.rulesVersion = "legacy";
 }
 
 /* -------------------------------------------- */

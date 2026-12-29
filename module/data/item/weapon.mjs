@@ -138,11 +138,32 @@ export default class WeaponData extends ItemDataModel.mixin(
   /* -------------------------------------------- */
 
   /**
+   * Does this weapon fire ammunition?
+   * @type {boolean}
+   */
+  get usesAmmunition() {
+    return (this.parent.flags.dnd5e?.family === "missile") || !!this._source.properties?.includes("amm");
+  }
+
+  /* -------------------------------------------- */
+
+  /**
+   * Localized name of this weapon's family.
+   * @type {string}
+   */
+  get familyLabel() {
+    const family = this.parent.flags.dnd5e?.family;
+    return family ? game.i18n.localize(`DND5E.Weaponry.${family}`) : "";
+  }
+
+  /* -------------------------------------------- */
+
+  /**
    * Ammunition that can be used with this weapon.
    * @type {FormSelectOption[]}
    */
   get ammunitionOptions() {
-    if ( !this.parent.actor || !this.properties.has("amm") ) return [];
+    if ( !this.parent.actor || !this.usesAmmunition ) return [];
     return this.parent.actor.itemTypes.consumable
       .filter(i => (i.system.type.value === "ammo")
         && (!this.ammunition?.type || (i.system.type.subtype === this.ammunition.type)))
@@ -325,7 +346,8 @@ export default class WeaponData extends ItemDataModel.mixin(
    * @type {FormSelectOption[]|null}
    */
   get masteryOptions() {
-    if ( !this.parent.actor?.system.traits?.weaponProf?.mastery?.value?.has?.(this.type.baseItem) || !this.mastery ) {
+    if ( !this.parent.actor?.system.traits?.weaponProf?.mastery?.value?.has?.(this.type.baseItem)
+      || !CONFIG.DND5E.weaponMasteries[this.mastery] ) {
       return null;
     }
     const extras = [];
@@ -471,11 +493,17 @@ export default class WeaponData extends ItemDataModel.mixin(
   /** @inheritDoc */
   prepareDerivedData() {
     super.prepareDerivedData();
+    for ( const property of this.properties ) {
+      if ( !this.validProperties.has(property) ) this.properties.delete(property);
+    }
     this.prepareDescriptionData();
     this.prepareIdentifiable();
     this.preparePhysicalData();
     this.prepareMountableData();
-    this.type.label = CONFIG.DND5E.weaponTypes[this.type.value] ?? game.i18n.localize(CONFIG.Item.typeLabels.weapon);
+    this.type.label = [
+      this.familyLabel,
+      CONFIG.DND5E.weaponTypes[this.type.value] ?? game.i18n.localize(CONFIG.Item.typeLabels.weapon)
+    ].filterJoin(" • ");
     this.type.identifier = CONFIG.DND5E.weaponIds[this.type.baseItem];
 
     const labels = this.parent.labels ??= {};

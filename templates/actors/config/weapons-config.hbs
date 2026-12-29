@@ -6,10 +6,6 @@
             <div class="proficiency">
                 <i class="fa-regular fa-circle-dot" data-tooltip aria-label="{{ localize 'DND5E.Proficiency' }}"></i>
             </div>
-            <div class="mastery">
-                <i class="fa-solid fa-award" data-tooltip
-                   aria-label="{{ localize 'DND5E.WEAPON.FIELDS.mastery.label' }}"></i>
-            </div>
         </div>
         {{> ".weapon-list" choices=children topLevel=true }}
     </fieldset>
@@ -41,11 +37,6 @@
         </div>
         {{#if children}}
         {{> ".weapon-list" choices=children topLevel=false }}
-        {{else}}
-        <div class="mastery">
-            {{ formInput @root.checkbox name=(concat "system.traits.weaponProf.mastery.value." @key)
-                         value=mastery.chosen disabled=mastery.disabled input=@root.inputs.createCheckboxInput }}
-        </div>
         {{/if}}
     </li>
     {{/each}}

@@ -17,9 +17,6 @@
                  choices=CONFIG.weaponAndArmorProficiencyLevels rootId=partId }}
     {{/unless}}
 
-    {{!-- Weapon Mastery --}}
-    {{ formField fields.mastery value=source.mastery choices=CONFIG.weaponMasteries labelAttr="label" rootId=partId }}
-
     {{!-- Weapon Properties --}}
     {{ formField fields.properties options=properties.options label="DND5E.ItemWeaponProperties" localize=true
                  input=inputs.createMultiCheckboxInput stacked=true classes="checkbox-grid" }}

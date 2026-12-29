@@ -516,6 +516,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
     for ( const status of this.statuses ) {
       data.statuses[status] = status === "exhaustion"
         ? this.system.attributes?.exhaustion ?? 1
+        : status === "insanity" ? this.system.attributes?.insanity ?? 1
         : status === "concentrating" ? this.concentration.effects.size : 1;
     }
     return data;
@@ -524,21 +525,14 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
   /* -------------------------------------------- */
 
   /**
-   * Is this actor under the effect of this property from some status or due to its level of exhaustion?
+   * Is this actor under the effect of this property from some status?
    * @param {string} key      A key in `DND5E.conditionEffects`.
    * @returns {boolean}       Whether the actor is affected.
    */
   hasConditionEffect(key) {
     const props = CONFIG.DND5E.conditionEffects[key] ?? new Set();
-    const level = this.system.attributes?.exhaustion ?? null;
     const imms = this.system.traits?.ci?.value ?? new Set();
-    const applyExhaustion = (level !== null) && !imms.has("exhaustion")
-      && (dnd5e.settings.rulesVersion === "legacy");
-    const statuses = this.statuses;
-    return props.some(k => {
-      const l = Number(k.split("-").pop());
-      return (statuses.has(k) && !imms.has(k)) || (applyExhaustion && Number.isInteger(l) && (level >= l));
-    });
+    return props.some(k => this.statuses.has(k) && !imms.has(k));
   }
 
   /* -------------------------------------------- */
@@ -1166,23 +1160,6 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
   /* -------------------------------------------- */
 
   /**
-   * Add the reduction to this roll from exhaustion if using the modern rules.
-   * @param {string[]} parts  Roll parts.
-   * @param {object} data     Roll data.
-   */
-  addRollExhaustion(parts, data) {
-    if ( (dnd5e.settings.rulesVersion !== "modern") || !this.system.attributes?.exhaustion
-      || this.system.traits?.ci?.value?.has("exhaustion") ) return;
-    const amount = this.system.attributes.exhaustion * (CONFIG.DND5E.conditionTypes.exhaustion?.reduction?.rolls ?? 0);
-    if ( amount ) {
-      parts.push("@exhaustion");
-      data.exhaustion = -amount;
-    }
-  }
-
-  /* -------------------------------------------- */
-
-  /**
    * Handle rolling a skill as part of a requested group check.
    * @param {Actor5e} actor                                      The actor.
    * @param {ChatMessage5e} request                              The request message.
@@ -1382,9 +1359,6 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
       abilityCheckBonus: this.system.bonuses?.abilities?.check
     }, { ...rollData });
 
-    // Add exhaustion reduction
-    this.addRollExhaustion(parts, data);
-
     config.parts = [...(config.parts ?? []), ...parts];
     config.data = { ...data, ...(config.data ?? {}) };
     config.data.abilityId = abilityId;
@@ -1504,7 +1478,6 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
     rollConfig.rolls = [
       CONFIG.Dice.D20Roll.mergeConfigs({ parts, data, options }, config.rolls?.shift())
     ].concat(config.rolls ?? []);
-    rollConfig.rolls.forEach(({ parts, data }) => this.addRollExhaustion(parts, data));
     rollConfig.subject = this;
 
     const dialogConfig = foundry.utils.deepClone(dialog);
@@ -1811,9 +1784,6 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
       `abilities.${abilityId}.check.roll.mode`,
       "attributes.init.roll.mode"
     ]);
-
-    // Add exhaustion reduction
-    this.addRollExhaustion(parts, data);
 
     // Ability score tiebreaker
     const tiebreaker = game.settings.get("dnd5e", "initiativeDexTiebreaker");
@@ -2818,6 +2788,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
     // Specific additional adjustments
     d.system.details.alignment = o.system.details.alignment; // Don't change alignment
     d.system.attributes.exhaustion = o.system.attributes.exhaustion; // Keep your prior exhaustion level
+    d.system.attributes.insanity = o.system.attributes.insanity;
     d.system.attributes.inspiration = o.system.attributes.inspiration; // Keep inspiration
     d.system.spells = o.system.spells; // Keep spell slots
     d.system.attributes.ac.flat = source.system.attributes.ac.value; // Override AC

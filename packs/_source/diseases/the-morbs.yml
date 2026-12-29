@@ -1,0 +1,17 @@
+name: "The Morbs"
+type: feat
+_id: disthemorbs00000
+img: systems/dnd5e/icons/svg/statuses/diseased.svg
+system:
+  identifier: the-morbs
+  type:
+    value: disease
+    subtype: ''
+  description:
+    value: "<p>You feel a certain closeness to and intimacy with death. You automatically fail death saving throws.</p>"
+    chat: ''
+effects: []
+folder: null
+sort: 0
+flags: {}
+_key: '!items!disthemorbs00000'

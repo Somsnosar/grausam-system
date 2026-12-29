@@ -42,16 +42,18 @@
         {{!-- Stats --}}
         <div class="stats">
 
-            {{!-- AC & Exhaustion --}}
+            {{!-- AC & Fatigues --}}
             <div class="top">
 
-                {{#if exhaustion}}
-                <div class="pips" data-prop="system.attributes.exhaustion">
-                    {{#each exhaustion.left}}
-                    {{> ".pip" }}
+                <div class="pips" data-prop="system.attributes.exhaustion" style="flex-direction: column; align-items: center; padding: 10px 6px">
+                    {{#each fatigues.exhaustion}}
+                    <div style="display: flex; gap: 4px">
+                        {{#each this}}
+                        {{> ".pip" }}
+                        {{/each}}
+                    </div>
                     {{/each}}
                 </div>
-                {{/if}}
 
                 {{!-- AC --}}
                 <div class="ac-badge badge" aria-label="{{ localize 'DND5E.ArmorClass' }}">
@@ -69,13 +71,15 @@
                     {{/if}}
                 </div>
 
-                {{#if exhaustion}}
-                <div class="pips" data-prop="system.attributes.exhaustion">
-                    {{#each exhaustion.right}}
-                    {{> ".pip" }}
+                <div class="pips" data-prop="system.attributes.insanity" style="flex-direction: column; align-items: center; padding: 10px 6px">
+                    {{#each fatigues.insanity}}
+                    <div style="display: flex; gap: 4px">
+                        {{#each this}}
+                        {{> ".pip" }}
+                        {{/each}}
+                    </div>
                     {{/each}}
                 </div>
-                {{/if}}
             </div>
 
             {{!-- Initiative, Speed, & Proficiency --}}

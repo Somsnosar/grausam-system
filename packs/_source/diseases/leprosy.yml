@@ -1,0 +1,17 @@
+name: "Leprosy"
+type: feat
+_id: disleprosy000000
+img: systems/dnd5e/icons/svg/statuses/diseased.svg
+system:
+  identifier: leprosy
+  type:
+    value: disease
+    subtype: ''
+  description:
+    value: "<p>Your flesh is dead, and has begun to decompose. When taking damage, roll a d12. If the result of that roll is a critical failure, roll a d4. If the result of that roll is a 1, lose your right arm; 2, lose your left arm; 3, lose your right leg; 4, lose your left leg.</p>"
+    chat: ''
+effects: []
+folder: null
+sort: 0
+flags: {}
+_key: '!items!disleprosy000000'

@@ -1,0 +1,17 @@
+name: "Typhoid Fever"
+type: feat
+_id: distyphoidfever0
+img: systems/dnd5e/icons/svg/statuses/diseased.svg
+system:
+  identifier: typhoid-fever
+  type:
+    value: disease
+    subtype: ''
+  description:
+    value: "<p>Your flesh swells with a light redness and deathly heat. You gain a permanent level of exhaustion curable only after ridding yourself of typhoid fever.</p>"
+    chat: ''
+effects: []
+folder: null
+sort: 0
+flags: {}
+_key: '!items!distyphoidfever0'

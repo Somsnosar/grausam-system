@@ -1,0 +1,17 @@
+name: "Syphilis"
+type: feat
+_id: dissyphilis00000
+img: systems/dnd5e/icons/svg/statuses/diseased.svg
+system:
+  identifier: syphilis
+  type:
+    value: disease
+    subtype: ''
+  description:
+    value: "<p>Your body is rife with itchy sores and your eyewhites turn yellow. Reduce your charisma-based skill modifiers by double your proficiency bonus.</p>"
+    chat: ''
+effects: []
+folder: null
+sort: 0
+flags: {}
+_key: '!items!dissyphilis00000'

@@ -699,17 +699,6 @@ export default class BaseActorSheet extends PrimarySheetMixin(
       traits.languages.push({ label, value: data.value });
     }
 
-    // Display weapon masteries
-    for ( const key of this.actor.system.traits?.weaponProf?.mastery?.value ?? [] ) {
-      let value = traits.weapon?.find(w => w.key === key);
-      if ( !value ) {
-        value = { key, label: Trait.keyLabel(key, { trait: "weapon" }) ?? key, icons: [] };
-        traits.weapon ??= [];
-        traits.weapon.push(value);
-      }
-      value.icons.push({ icon: "mastery", label: game.i18n.format("DND5E.WEAPON.Mastery.Label") });
-    }
-
     return traits;
   }
 

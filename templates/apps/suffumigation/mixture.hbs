@@ -1,0 +1,53 @@
+<div>
+    <div class="form-group">
+        <label>{{ localize "Name" }}</label>
+        <div class="form-fields">
+            <input type="text" name="name" value="{{ mixture.name }}" required autofocus>
+        </div>
+    </div>
+
+    <fieldset>
+        <legend>{{ localize "DND5E.Suffumigation.Ingredients" }} ({{ maxGrams }} g)</legend>
+        {{#each ingredients}}
+        <div class="form-group">
+            <label>{{ name }}</label>
+            <div class="form-fields">
+                <input type="number" name="grams.{{ id }}" value="{{ grams }}" min="0" step="1" placeholder="g">
+                <input type="text" name="how.{{ id }}" value="{{ how }}"
+                       placeholder="{{ localize "DND5E.Suffumigation.Field.how" }}">
+            </div>
+        </div>
+        {{/each}}
+    </fieldset>
+
+    <fieldset>
+        <legend>{{ localize "DND5E.Suffumigation.Procedure" }}</legend>
+        <div class="form-group">
+            <label>{{ localize "DND5E.Suffumigation.Field.use" }}</label>
+            <div class="form-fields">
+                <select name="use">{{ selectOptions uses selected=mixture.use }}</select>
+            </div>
+        </div>
+        <div class="form-group">
+            <label>{{ localize "DND5E.Suffumigation.Field.mixing" }}</label>
+            <div class="form-fields"><input type="text" name="mixing" value="{{ mixture.mixing }}"></div>
+        </div>
+        <div class="form-group">
+            <label>{{ localize "DND5E.Suffumigation.Field.moisture" }}</label>
+            <div class="form-fields"><input type="text" name="moisture" value="{{ mixture.moisture }}"></div>
+        </div>
+        <div class="form-group">
+            <label>{{ localize "DND5E.Suffumigation.Field.aging" }}</label>
+            <div class="form-fields"><input type="text" name="aging" value="{{ mixture.aging }}"></div>
+        </div>
+        <div class="form-group">
+            <label>{{ localize "DND5E.Suffumigation.Field.concentration" }}</label>
+            <div class="form-fields"><input type="text" name="concentration" value="{{ mixture.concentration }}"></div>
+        </div>
+    </fieldset>
+
+    <div class="form-group stacked">
+        <label>{{ localize "DND5E.Suffumigation.Field.observations" }}</label>
+        <textarea name="observations" rows="3">{{ mixture.observations }}</textarea>
+    </div>
+</div>
