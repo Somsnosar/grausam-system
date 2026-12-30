@@ -20,7 +20,7 @@ system:
     denomination: gp
   rarity: ''
   identified: true
-  container: wF6xYTWZ8kfcGIKX
+  container: TviUUa7FKcBMlKHS
   type:
     value: ''
     subtype: ''
@@ -45,4 +45,3 @@ sort: 500000
 ownership:
   default: 0
 _key: '!items!RUZSScBxVsyviPdi'
-

@@ -77,7 +77,7 @@ system:
             optional: false
           - uuid: Compendium.dnd5e.items.Item.DVXmyetZuvxbzAwW
             optional: false
-          - uuid: Compendium.dnd5e.items.Item.g2dWN7PQiMRYWzyk
+          - uuid: Compendium.dnd5e.items.Item.FF1ktpb2YSiyv896
             optional: false
         optional: false
         spell:

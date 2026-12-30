@@ -703,12 +703,6 @@ export function applyLegacyRules() {
   // Incapacitated creatures within 2 size categories still cannot be moved through in legacy
   delete DND5E.conditionTypes.incapacitated.neverBlockMovement;
 
-  // Adjust references.
-  Object.assign(DND5E.rules, LEGACY.RULES);
-  for ( const [cat, value] of Object.entries(LEGACY.REFERENCES) ) {
-    Object.entries(value).forEach(([k, v]) => DND5E[cat][k].reference = v);
-  }
-
   // Adjust base item IDs.
   for ( const [cat, value] of Object.entries(LEGACY.IDS) ) {
     if ( cat === "focusTypes" ) Object.entries(value).forEach(([k, v]) => DND5E[cat][k].itemIds = v);
@@ -717,7 +711,6 @@ export function applyLegacyRules() {
   }
 
   // Swap spell lists.
-  DND5E.SPELL_LISTS = LEGACY.SPELL_LISTS;
 }
 
 /* -------------------------------------------- */

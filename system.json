@@ -267,7 +267,7 @@
     },
     {
       "name": "backgrounds",
-      "label": "Backgrounds (SRD)",
+      "label": "Backgrounds",
       "system": "dnd5e",
       "path": "packs/backgrounds",
       "type": "Item",
@@ -323,7 +323,7 @@
     },
     {
       "name": "races",
-      "label": "Races (SRD)",
+      "label": "Races",
       "system": "dnd5e",
       "path": "packs/races",
       "type": "Item",
@@ -336,15 +336,24 @@
       }
     },
     {
-      "name": "rules",
-      "label": "Rules (SRD)",
+      "name": "spelllists",
+      "label": "Spell Lists",
       "system": "dnd5e",
-      "path": "packs/rules",
+      "path": "packs/spelllists",
       "type": "JournalEntry",
+      "private": false,
+      "flags": {}
+    },
+    {
+      "name": "monsters",
+      "label": "Summons",
+      "system": "dnd5e",
+      "path": "packs/monsters",
+      "type": "Actor",
       "private": false,
       "flags": {
         "dnd5e": {
-          "display": "table-of-contents"
+          "types": ["npc"]
         }
       }
     },
@@ -364,7 +373,6 @@
       "sorting": "m",
       "color": "#cd2c1e",
       "packs": [
-        "rules",
         "tables"
       ],
       "folders": [

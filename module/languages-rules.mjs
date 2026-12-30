@@ -17,5 +17,3 @@ export const LANGUAGES = {
   sylvan: "Sylvan",
   undercommon: "Undercommon"
 };
-
-export const CLERICAL_LANGUAGES = ["famen", "maret", "celsissime", "skyscript"];

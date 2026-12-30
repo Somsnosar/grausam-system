@@ -1,12 +1,9 @@
-_id: wF6xYTWZ8kfcGIKX
 name: Soldier's Pack
 type: container
-img: icons/containers/bags/pack-leather-brown.webp
+img: icons/containers/bags/pack-simple-leather-fur-tan.webp
 system:
   description:
-    value: >-
-      <p>A backpack holding a mess kit, a tinderbox, 15 days of rations, a
-      waterskin and a cherished keepsake. Also choose one gaming set.</p>
+    value: <p>A backpack holding a mess kit, a tinderbox, 15 days of rations, a waterskin and a cherished keepsake. Also choose one gaming set.</p>
     chat: ''
   source:
     custom: Grausam
@@ -34,26 +31,26 @@ system:
     ep: 0
     gp: 0
     pp: 0
+  container: null
   unidentified:
     description: ''
-  container: null
   properties: []
   attuned: false
   identifier: soldiers-pack
 effects: []
 folder: Dx3K2y0J1wJUPP9m
-sort: 0
-ownership:
-  default: 0
 flags: {}
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1798502400000
-  modifiedTime: 1798502400000
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
-_key: '!items!wF6xYTWZ8kfcGIKX'
-
+_id: TviUUa7FKcBMlKHS
+sort: 0
+ownership:
+  default: 0
+_key: '!items!TviUUa7FKcBMlKHS'

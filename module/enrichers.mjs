@@ -1197,17 +1197,13 @@ export async function enrichReference(config, label, options) {
       }
     }
   }
-  if ( !source ) {
-    console.warn(`No valid rule found while enriching ${config._input}.`);
-    return null;
-  }
   const uuid = foundry.utils.getType(source) === "Object" ? source.reference : source;
-  if ( !uuid ) return null;
-  const doc = await fromUuid(uuid);
+  const doc = uuid ? await fromUuid(uuid) : null;
   const span = document.createElement("span");
   span.classList.add("reference-link");
-  span.append(doc.toAnchor({ name: label || doc.name }));
-  if ( (type === "condition") && (config.apply !== false) ) {
+  const text = label || source?.name || source?.label || config[type] || config.values.join(" ");
+  span.append(doc ? doc.toAnchor({ name: label || doc.name }) : text);
+  if ( source && (type === "condition") && (config.apply !== false) ) {
     const apply = document.createElement("a");
     apply.classList.add("enricher-action");
     apply.dataset.action = "applyStatus";
