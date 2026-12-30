@@ -1,0 +1,48 @@
+_id: l6mVLBVLmsdZIjNq
+name: Magier die Tüchtigkeit
+ownership:
+  default: 0
+type: feat
+system:
+  description:
+    value: >-
+      <p>When casting a spell, roll 1d20. If the result is 15 or above, you do
+      not consume a spell slot.</p><p>When taking an ASI, you can increase
+      wisdom or intelligence.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: race
+    subtype: ''
+  requirements: Magierziege (Vaunnt)
+  properties: []
+  activities: {}
+  enchant: {}
+  prerequisites:
+    level: null
+  identifier: magier-die-tuchtigkeit
+flags: {}
+img: icons/magic/symbols/star-solid-gold.webp
+effects: []
+folder: 6JpI1GOJG0ZUECN6
+sort: 0
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!l6mVLBVLmsdZIjNq'
+

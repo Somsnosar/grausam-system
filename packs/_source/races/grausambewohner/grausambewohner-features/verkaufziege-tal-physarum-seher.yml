@@ -1,0 +1,51 @@
+_id: ZXr1Ldmu6fdRpzRd
+name: Physarum Seher
+ownership:
+  default: 0
+type: feat
+system:
+  description:
+    value: >-
+      <p>Once per long rest, you may choose the correct pathway, and select an
+      outcome of a random event with a single-word prophecy chosen from the
+      following 7 words. The effect and allowed circumstances are within the
+      GM's
+      discretion.</p><ol><li>Lucrative</li><li>Smooth</li><li>Rough</li><li>Hapless</li><li>Unpredictable</li><li>Overlong</li><li>Transient</li></ol><p>When
+      taking an ASI, you must increase charisma.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: race
+    subtype: ''
+  requirements: Verkaufziege (Tal)
+  properties: []
+  activities: {}
+  enchant: {}
+  prerequisites:
+    level: null
+  identifier: physarum-seher
+flags: {}
+img: icons/magic/symbols/star-solid-gold.webp
+effects: []
+folder: 6JpI1GOJG0ZUECN6
+sort: 0
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!ZXr1Ldmu6fdRpzRd'
+

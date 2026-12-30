@@ -51,7 +51,7 @@ system:
       denomination: 10
       bonus: ''
       types:
-      - piercing
+        - piercing
       custom:
         enabled: false
         formula: ''
@@ -67,9 +67,9 @@ system:
     dt: null
     conditions: ''
   properties:
-  - fin
-  - lod
-  - two
+    - fin
+    - lod
+    - two
   proficient: null
   type:
     value: simpleR
@@ -164,3 +164,4 @@ _stats:
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
 _key: '!items!CwNA7Ql4nnnNHy6r'
+

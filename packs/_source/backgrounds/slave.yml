@@ -1,14 +1,17 @@
 name: Slave
 type: background
-img: icons/sundries/survival/cuffs-shackles-steel.webp
+img: icons/environment/people/commoner.webp
 system:
   description:
-    value: <p>You are a slave or indentured servant bound to toil for someone of higher
-      status than you. The work you do is taxing and you are given the bare minimum
-      for survival.</p><hr /><p><strong>Skill Proficiencies:</strong> Survival, Athletics</p><p><strong>Tool
-      Proficiencies:</strong> One artisan's tool based on the work you did</p><p><strong>Languages:</strong>
-      One of your choice</p><p><strong>Equipment:</strong> A set of ragged garments,  a
-      pair of manacles, and a half eaten scrap of stale bread.</p>
+    value: >-
+      <p>You are a slave or indentured servant bound to toil for someone of
+      higher status than you. The work you do is taxing and you are given the
+      bare minimum for survival.</p><hr /><p><strong>Skill
+      Proficiencies:</strong> Survival, Athletics</p><p><strong>Tool
+      Proficiencies:</strong> One artisan's tool based on the work you
+      did</p><p><strong>Languages:</strong> One of your
+      choice</p><p><strong>Equipment:</strong> A set of ragged garments,  a pair
+      of manacles, and a half eaten scrap of stale bread.</p>
     chat: ''
   source:
     custom: Grausam
@@ -17,74 +20,67 @@ system:
     license: ''
     rules: '2014'
   advancement:
-  - _id: rallvTdp5FDboe7h
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: true
-      grants:
-      - skills:sur
-      - skills:ath
-      choices: []
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: lEmEJU8QX19IJsC0
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - tool:art:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: knlShEnlv91wkGvu
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - languages:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  startingEquipment:
-  - type: AND
-    _id: ZhceSq5txlo3pM6x
-    group: ''
-    sort: 100000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.47YbGOIebVZjVLZ4
-    _id: WieTYKrbCPSSfaSE
-    group: ZhceSq5txlo3pM6x
-    sort: 200000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.tWJLHIL6ZIZUez9k
-    _id: VfwY5vVHxxLUoYkO
-    group: ZhceSq5txlo3pM6x
-    sort: 300000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.7PskvG9R74FZ77ph
-    _id: UP2cm0M0PQ6nfvGe
-    group: ZhceSq5txlo3pM6x
-    sort: 400000
-    requiresProficiency: false
+    - _id: CuXudBrZDcRguh9o
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - skills:sur
+          - skills:ath
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: Kc31mVxjIMUCcI3M
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - tool:art:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: DS6YTTBbOz9ht2hj
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - languages:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: Kt8b5nPehQKGbQKq
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.items.Item.OE2UaDp1KZCS8q09
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.tWJLHIL6ZIZUez9k
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.RDFfj82ocEs3sHod
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Starting Equipment
   identifier: slave
 effects: []
 folder: null
@@ -92,14 +88,15 @@ sort: 0
 ownership:
   default: 0
 flags: {}
-_id: Jm3wgCGWc1kzvBBy
+_id: uO9GbpxPOXFTBq6J
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1798502400000
-  modifiedTime: 1798502400000
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
-_key: '!items!Jm3wgCGWc1kzvBBy'
+_key: '!items!uO9GbpxPOXFTBq6J'
+

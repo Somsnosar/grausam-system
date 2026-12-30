@@ -1,4 +1,4 @@
-name: "Arthritis"
+name: Arthritis
 type: feat
 _id: disarthritis0000
 img: systems/dnd5e/icons/svg/statuses/diseased.svg
@@ -8,10 +8,13 @@ system:
     value: disease
     subtype: ''
   description:
-    value: "<p>Your tendons are frail and weak. When making an attack, take 1d4 damage.</p>"
+    value: >-
+      <p>Your tendons are frail and weak. When making an attack, take 1d4
+      damage.</p>
     chat: ''
 effects: []
 folder: null
 sort: 0
 flags: {}
 _key: '!items!disarthritis0000'
+

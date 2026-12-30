@@ -1,0 +1,47 @@
+_id: ZHJG0utQWqUrqwmB
+name: Crimson Dervish
+ownership:
+  default: 0
+type: feat
+system:
+  description:
+    value: >-
+      <p>Whenever you take the attack action with a light weapon, you may attack
+      twice.</p><p>When taking an ASI, you must increase dexterity.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: race
+    subtype: ''
+  requirements: Der Fechter (Tun)
+  properties: []
+  activities: {}
+  enchant: {}
+  prerequisites:
+    level: null
+  identifier: crimson-dervish
+flags: {}
+img: icons/magic/symbols/star-solid-gold.webp
+effects: []
+folder: 6JpI1GOJG0ZUECN6
+sort: 0
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!ZHJG0utQWqUrqwmB'
+

@@ -1,4 +1,4 @@
-name: "Venals"
+name: Venals
 type: feat
 _id: disvenals0000000
 img: systems/dnd5e/icons/svg/statuses/diseased.svg
@@ -8,10 +8,14 @@ system:
     value: disease
     subtype: ''
   description:
-    value: "<p>Venal imps prevent you from warding off spirits. Being under the effect of an egis or warding charm causes you to become blinded and deafened for 1 day.</p>"
+    value: >-
+      <p>Venal imps prevent you from warding off spirits. Being under the effect
+      of an egis or warding charm causes you to become blinded and deafened for
+      1 day.</p>
     chat: ''
 effects: []
 folder: null
 sort: 0
 flags: {}
 _key: '!items!disvenals0000000'
+

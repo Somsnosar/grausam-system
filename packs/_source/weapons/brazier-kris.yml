@@ -51,8 +51,8 @@ system:
       denomination: 4
       bonus: ''
       types:
-      - slashing
-      - piercing
+        - slashing
+        - piercing
       custom:
         enabled: false
         formula: ''
@@ -68,10 +68,10 @@ system:
     dt: null
     conditions: ''
   properties:
-  - cru
-  - frg
-  - lgt
-  - stn
+    - cru
+    - frg
+    - lgt
+    - stn
   proficient: null
   type:
     value: martialM
@@ -139,18 +139,18 @@ system:
           bonus: ''
         includeBase: true
         parts:
-        - number: null
-          denomination: 0
-          bonus: '1'
-          types:
-          - fire
-          custom:
-            enabled: false
-            formula: ''
-          scaling:
-            mode: ''
-            number: null
-            formula: ''
+          - number: null
+            denomination: 0
+            bonus: '1'
+            types:
+              - fire
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
       uses:
         spent: 0
         recovery: []
@@ -177,3 +177,4 @@ _stats:
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
 _key: '!items!gM1cPATDwrLQUPoJ'
+

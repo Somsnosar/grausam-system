@@ -1,0 +1,49 @@
+_id: 9crtjCom6tNoA0YW
+name: Mercator Naturalis
+ownership:
+  default: 0
+type: feat
+system:
+  description:
+    value: >-
+      <p>You have the choice of gaining either a passive persuasion or
+      deception, equal to 10 + your skill modifier. You cannot alter this choice
+      after it is made.</p><p>When taking an ASI, you have the choice of
+      increasing dexterity or charisma.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: race
+    subtype: ''
+  requirements: Muridthrope
+  properties: []
+  activities: {}
+  enchant: {}
+  prerequisites:
+    level: null
+  identifier: mercator-naturalis
+flags: {}
+img: icons/magic/symbols/star-solid-gold.webp
+effects: []
+folder: DefeHELZ6H41jYNh
+sort: 0
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!9crtjCom6tNoA0YW'
+

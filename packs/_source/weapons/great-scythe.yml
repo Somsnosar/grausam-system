@@ -51,7 +51,7 @@ system:
       denomination: 6
       bonus: ''
       types:
-      - slashing
+        - slashing
       custom:
         enabled: false
         formula: ''
@@ -67,10 +67,10 @@ system:
     dt: null
     conditions: ''
   properties:
-  - gpc
-  - hvy
-  - rch
-  - unc
+    - gpc
+    - hvy
+    - rch
+    - unc
   proficient: null
   type:
     value: simpleM
@@ -166,3 +166,4 @@ _stats:
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
 _key: '!items!Va8aoVyCor8dw5m0'
+

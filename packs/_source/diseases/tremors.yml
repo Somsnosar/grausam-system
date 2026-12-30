@@ -1,4 +1,4 @@
-name: "Tremors"
+name: Tremors
 type: feat
 _id: distremors000000
 img: systems/dnd5e/icons/svg/statuses/diseased.svg
@@ -8,10 +8,13 @@ system:
     value: disease
     subtype: ''
   description:
-    value: "<p>Your hands shake terribly. You cannot create suffumigations or medicines.</p>"
+    value: >-
+      <p>Your hands shake terribly. You cannot create suffumigations or
+      medicines.</p>
     chat: ''
 effects: []
 folder: null
 sort: 0
 flags: {}
 _key: '!items!distremors000000'
+

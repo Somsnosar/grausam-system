@@ -51,7 +51,7 @@ system:
       denomination: 8
       bonus: ''
       types:
-      - slashing
+        - slashing
       custom:
         enabled: false
         formula: ''
@@ -67,7 +67,7 @@ system:
     dt: null
     conditions: ''
   properties:
-  - stu
+    - stu
   proficient: null
   type:
     value: simpleM
@@ -161,3 +161,4 @@ _stats:
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
 _key: '!items!09t9hHD64dh6z9sc'
+

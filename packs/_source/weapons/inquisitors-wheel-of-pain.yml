@@ -4,8 +4,9 @@ type: weapon
 img: icons/weapons/axes/axe-double-jagged-black.webp
 system:
   description:
-    value: <p>For every time you take the attack action consecutively, increase damage
-      by 1d4, up to 6d4.</p>
+    value: >-
+      <p>For every time you take the attack action consecutively, increase
+      damage by 1d4, up to 6d4.</p>
     chat: ''
   source:
     custom: Grausam
@@ -52,7 +53,7 @@ system:
       denomination: 4
       bonus: ''
       types:
-      - slashing
+        - slashing
       custom:
         enabled: false
         formula: ''
@@ -68,11 +69,11 @@ system:
     dt: null
     conditions: ''
   properties:
-  - cru
-  - hvy
-  - prf
-  - rch
-  - unc
+    - cru
+    - hvy
+    - prf
+    - rch
+    - unc
   proficient: null
   type:
     value: martialM
@@ -168,3 +169,4 @@ _stats:
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
 _key: '!items!4nEUQ7OGc6Fxm33p'
+

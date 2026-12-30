@@ -1,15 +1,17 @@
 name: Gate Family
 type: background
-img: icons/equipment/chest/robe-layered-white.webp
+img: icons/environment/people/commoner.webp
 system:
   description:
-    value: <p>You are a member of a noble gate family of Sel de Lune, either by adoption
-      or high blood. You feel a certain connection to the gate you are sworn to, whether
-      it be that of a need to protect or to forsake.</p><hr /><p><strong>Skill Proficiencies:</strong>
-      History, Perception</p><p><strong>Tool Proficiencies:</strong> Any one musical
-      instrument or gaming set of your choice</p><p><strong>Languages:</strong> Two
-      of your choice</p><p><strong>Equipment:</strong> A Diplomat's Pack, a set of
-      fine clothes, ink and ink pen, and a pouch containing 25gp</p>
+    value: >-
+      <p>You are a member of a noble gate family of Sel de Lune, either by
+      adoption or high blood. You feel a certain connection to the gate you are
+      sworn to, whether it be that of a need to protect or to forsake.</p><hr
+      /><p><strong>Skill Proficiencies:</strong> History,
+      Perception</p><p><strong>Tool Proficiencies:</strong> Any one musical
+      instrument or gaming set of your choice</p><p><strong>Languages:</strong>
+      Two of your choice</p><p><strong>Equipment:</strong> A Diplomat's Pack, a
+      set of fine clothes, ink and ink pen, and a pouch containing 25gp</p>
     chat: ''
   source:
     custom: Grausam
@@ -18,96 +20,72 @@ system:
     license: ''
     rules: '2014'
   advancement:
-  - _id: D7ShJt5RCsNUPZv5
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: true
-      grants:
-      - skills:his
-      - skills:prc
-      choices: []
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: cg0rvovZuqwTIkPQ
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - tool:music:*
-        - tool:game:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: rrdtR05ar69E59Vn
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 2
-        pool:
-        - languages:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  startingEquipment:
-  - type: AND
-    _id: ElivnzLufzAhw0mW
-    group: ''
-    sort: 100000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.Qy2aRjl4iQ8EmaT5
-    _id: EvnmgV3y7YcG1hHz
-    group: ElivnzLufzAhw0mW
-    sort: 200000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.FqFmdzIBUSxFKKfi
-    _id: wzF74FxQ3oMOb8fq
-    group: ElivnzLufzAhw0mW
-    sort: 300000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.UICmOXUKBmHp9o4y
-    _id: dCvGUxyNpiJNCyjm
-    group: ElivnzLufzAhw0mW
-    sort: 400000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.8Fe9YSSe4ymQq8UM
-    _id: ZQvTHTSNEHStuOAx
-    group: ElivnzLufzAhw0mW
-    sort: 500000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
-    _id: JdPmGeJbUc3VV5nB
-    group: ElivnzLufzAhw0mW
-    sort: 600000
-    requiresProficiency: false
-  - type: currency
-    count: 25
-    key: gp
-    _id: zJVjIdfKqgIvPcPd
-    group: ElivnzLufzAhw0mW
-    sort: 700000
-    requiresProficiency: false
+    - _id: 6CCdEQg9UugIiYxr
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - skills:his
+          - skills:prc
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: gi73qkWugCFfgI4I
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - tool:music:*
+              - tool:game:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: Q82Bk3vLo9Ln3Lnt
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 2
+            pool:
+              - languages:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: d2fZ0cKcq6p3aLBc
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.items.Item.Qy2aRjl4iQ8EmaT5
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.3OXueEpvDDCVfGFA
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.dP7jMKyHTTgVb3ii
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.uVm7MiB71QblfnoY
+            optional: false
+          - uuid: Compendium.dnd5e.backgrounds.Item.Clt0B0kr77CpdgTT
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Starting Equipment
   identifier: gate-family
 effects: []
 folder: null
@@ -115,14 +93,15 @@ sort: 0
 ownership:
   default: 0
 flags: {}
-_id: DgfJIwKwsqEr2a6E
+_id: 01S3U1bhjC7ZItwv
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1798502400000
-  modifiedTime: 1798502400000
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
-_key: '!items!DgfJIwKwsqEr2a6E'
+_key: '!items!01S3U1bhjC7ZItwv'
+

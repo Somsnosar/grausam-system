@@ -1,0 +1,116 @@
+_id: OaoDGquHvECGmGu7
+name: Gezeitenkiefer
+type: race
+img: icons/environment/people/commoner.webp
+system:
+  description:
+    value: >-
+      <p>…Wassergheist speak the tongues of man with the tongue of a fish,
+      humiliating beyond compare. Such foolish creatures to grasp at the
+      coattails of civility with webbed and wetted graspers. The Wassergheist
+      dredge through the mires and rivers of the midlands, and flipper about the
+      vast seas and lakes. Though rather dull and whimsical in nature, the
+      wisdom of these hermits is said to leave lasting thoughts in one's mind.
+      Some find it absurd to share in literacy with what appears similar to the
+      contents of a Lindport trawling catch, though rumors whisper endlessly
+      about the true purpose of these seldom gazed upon creatures.</p><hr
+      /><p>The Wassergheist Gezeitenkiefer are said to be the flesh-made spirit
+      of trawled marine, a man-eating maw returned from the darkest depths.
+      Deep-sea anglers speak hushed tales of once-known confrères swarmed by the
+      gezeitenkiefer whilst at sea. The hogshead stomachs of these creatures
+      harbors an acrid sludge of blinding acid concocted from the torn muscle
+      and bone of their victims. Though, hearsay begets
+      falsehoods.</p><p><strong>Speed.</strong> Your walking speed is 25 ft.
+      Your swimming speed is 25 ft.</p><p><strong>Size.</strong> Your size is
+      medium.</p><p><strong>Lifespan.</strong> Your lifespan is about 45
+      years.</p><h3>Water Breathing</h3><p>Wassergheist can breathe whilst fully
+      submerged in water or another breathable liquid (as defined by the
+      GM).</p><h3>Caustic Discharge</h3><p>You cannot contract diseases via
+      food, and you cannot contract maggots, tapeworm, or dysentery. When
+      consuming a day's worth of food, you gain one use of this feature. As an
+      action you may consume one use of this feature to hock up a glob of acidic
+      bile at a creature within 15 feet, where it splashes in a 5 foot-radius
+      Sphere. Each creature in that Sphere must succeed on a Dexterity saving
+      throw or take 1d8 Acid damage. You can hold up to a maximum of 4 uses of
+      this feature at a given time.</p><p>The damage increases by 1d8 when you
+      reach levels 5th level (2d8), 11th level (3d8), and 17th level
+      (4d8).</p><p>When taking an ASI, you have the choice of increasing
+      strength or constitution.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  identifier: gezeitenkiefer
+  advancement:
+    - _id: u4krcxvvqWOIY8Ml
+      type: Size
+      configuration:
+        sizes:
+          - med
+      value:
+        size: ''
+      level: 1
+      title: ''
+      hint: Your size is medium.
+    - _id: cQAilViCwAqBaFWE
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.races.Item.QqEev3rgYVNWgupj
+            optional: false
+          - uuid: Compendium.dnd5e.races.Item.jwwW2sBTpql1COtA
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Racial Traits
+  movement:
+    burrow: null
+    climb: null
+    fly: null
+    swim: 25
+    walk: 25
+    units: ft
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: ft
+    special: ''
+  type:
+    value: humanoid
+    subtype: wassergheist
+    custom: ''
+effects: []
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    asi:
+      abilities:
+        - str
+        - con
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+sort: 0
+folder: nC66fwYugdTEjCvH
+_key: '!items!OaoDGquHvECGmGu7'
+

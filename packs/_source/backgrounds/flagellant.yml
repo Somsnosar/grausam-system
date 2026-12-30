@@ -1,14 +1,17 @@
 name: Flagellant
 type: background
-img: icons/equipment/chest/robe-layered-teal.webp
+img: icons/environment/people/commoner.webp
 system:
   description:
-    value: <p>You believe that you are in need of penance, so then becoming a practitioner
-      of a form of mortification of the flesh, a flagellant.</p><hr /><p><strong>Skill
-      Proficiencies:</strong> Religion, Athletics</p><p><strong>Tool Proficiencies:</strong>
-      None</p><p><strong>Languages:</strong> One of Famen, Maret, Celsissime or Sky
-      Script and one other language of your choice</p><p><strong>Equipment:</strong>
-      A Priest's Pack, robes, rope (hempen, 50 feet), and a pouch containing 5gp</p>
+    value: >-
+      <p>You believe that you are in need of penance, so then becoming a
+      practitioner of a form of mortification of the flesh, a flagellant.</p><hr
+      /><p><strong>Skill Proficiencies:</strong> Religion,
+      Athletics</p><p><strong>Tool Proficiencies:</strong>
+      None</p><p><strong>Languages:</strong> One of Famen, Maret, Celsissime or
+      Sky Script and one other language of your
+      choice</p><p><strong>Equipment:</strong> A Priest's Pack, robes, rope
+      (hempen, 50 feet), and a pouch containing 5gp</p>
     chat: ''
   source:
     custom: Grausam
@@ -17,91 +20,61 @@ system:
     license: ''
     rules: '2014'
   advancement:
-  - _id: cFnBVbacbucHiX65
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: true
-      grants:
-      - skills:rel
-      - skills:ath
-      choices: []
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: eyqCMStKvgeRbbzo
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - languages:standard:famen
-        - languages:standard:maret
-        - languages:standard:celsissime
-        - languages:standard:skyscript
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: IYI0CBKdHm6JrJvC
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - languages:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  startingEquipment:
-  - type: AND
-    _id: 0pGLAOswE4cO3BGK
-    group: ''
-    sort: 100000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.6BybWxK5GcEzqcOV
-    _id: yaav0kgdLNqdl1kX
-    group: 0pGLAOswE4cO3BGK
-    sort: 200000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.8GCEodUsTEEpBlO6
-    _id: PwnCxyodScGUebAO
-    group: 0pGLAOswE4cO3BGK
-    sort: 300000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.oRrNK2H2vcN4Kp74
-    _id: eGWKKoPqPOcz7SGr
-    group: 0pGLAOswE4cO3BGK
-    sort: 400000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
-    _id: KKvBrC5j4R7YxQcu
-    group: 0pGLAOswE4cO3BGK
-    sort: 500000
-    requiresProficiency: false
-  - type: currency
-    count: 5
-    key: gp
-    _id: xUPMmWt5zmLwGqLs
-    group: 0pGLAOswE4cO3BGK
-    sort: 600000
-    requiresProficiency: false
+    - _id: JlmiLBPrupXBUkJy
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - skills:rel
+          - skills:ath
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: pEqX20lpj4lYh73z
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - languages:famen
+              - languages:maret
+              - languages:celsissime
+              - languages:skyscript
+          - count: 1
+            pool:
+              - languages:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: RaNHUVfHcLdZZwPu
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.items.Item.6BybWxK5GcEzqcOV
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.8GCEodUsTEEpBlO6
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.QXmaarJ4X8P0C1HV
+            optional: false
+          - uuid: Compendium.dnd5e.backgrounds.Item.Tb9yOsNrCspmbYbX
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Starting Equipment
   identifier: flagellant
 effects: []
 folder: null
@@ -109,14 +82,15 @@ sort: 0
 ownership:
   default: 0
 flags: {}
-_id: nqiNJfJgDsbZLgUQ
+_id: mF2lnbNaAv3nKS6d
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1798502400000
-  modifiedTime: 1798502400000
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
-_key: '!items!nqiNJfJgDsbZLgUQ'
+_key: '!items!mF2lnbNaAv3nKS6d'
+

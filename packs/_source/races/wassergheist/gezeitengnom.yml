@@ -1,0 +1,113 @@
+_id: 61KXtzT3BkAH7e9K
+name: Gezeitengnom
+type: race
+img: icons/environment/people/commoner.webp
+system:
+  description:
+    value: >-
+      <p>…Wassergheist speak the tongues of man with the tongue of a fish,
+      humiliating beyond compare. Such foolish creatures to grasp at the
+      coattails of civility with webbed and wetted graspers. The Wassergheist
+      dredge through the mires and rivers of the midlands, and flipper about the
+      vast seas and lakes. Though rather dull and whimsical in nature, the
+      wisdom of these hermits is said to leave lasting thoughts in one's mind.
+      Some find it absurd to share in literacy with what appears similar to the
+      contents of a Lindport trawling catch, though rumors whisper endlessly
+      about the true purpose of these seldom gazed upon creatures.</p><hr /><p>A
+      foolish and hapless little fellow, one might facetiously believe. The
+      Gezeitengnom is not to be dismissed, despite the enormity of its
+      stupidity, for the depths of hopelessness—should one find themselves
+      within its nest—one might face is beyond even the abyss within the
+      Gezeitengnom's flat skull.</p><p><strong>Speed.</strong> Your walking
+      speed is 15 ft. Your swimming speed is 45 ft.</p><p><strong>Size.</strong>
+      Your size is small.</p><p><strong>Lifespan.</strong> Your lifespan is
+      about 30 years.</p><h3>Water Breathing</h3><p>Wassergheist can breathe
+      whilst fully submerged in water or another breathable liquid (as defined
+      by the GM).</p><h3>Mighty Minnow</h3><p>Whilst fully submerged in liquid,
+      certain actions are enhanced:</p><p><strong>Shove:</strong> When shoving a
+      creature which is also fully submerged in liquid and cannot breathe that
+      liquid, that creature immediately begins
+      choking.</p><p><strong>Disengage:</strong> When disengaging from within a
+      creature's melee reach, you may make an attack against that creature as a
+      reaction.</p><p><strong>Dodge:</strong> In addition to imposing
+      disadvantage on incoming attacks until the start of your next turn, also
+      gain advantage on attacks made on your next turn.</p><p>When taking an
+      ASI, you have the choice of increasing wisdom or dexterity.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  identifier: gezeitengnom
+  advancement:
+    - _id: DHkPsbcDomnFdLOl
+      type: Size
+      configuration:
+        sizes:
+          - sm
+      value:
+        size: ''
+      level: 1
+      title: ''
+      hint: Your size is small.
+    - _id: DODT4Y0tyghonZwW
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.races.Item.QqEev3rgYVNWgupj
+            optional: false
+          - uuid: Compendium.dnd5e.races.Item.fDl2fOcHg1SW0fJy
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Racial Traits
+  movement:
+    burrow: null
+    climb: null
+    fly: null
+    swim: 45
+    walk: 15
+    units: ft
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: ft
+    special: ''
+  type:
+    value: humanoid
+    subtype: wassergheist
+    custom: ''
+effects: []
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    asi:
+      abilities:
+        - wis
+        - dex
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+sort: 0
+folder: nC66fwYugdTEjCvH
+_key: '!items!61KXtzT3BkAH7e9K'
+

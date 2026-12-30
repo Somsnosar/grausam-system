@@ -1,0 +1,103 @@
+_id: H5bS5yOhVG0nu3cR
+name: Heidnischsäftelehre
+type: race
+img: icons/environment/people/commoner.webp
+system:
+  description:
+    value: >-
+      <p>Heidnischsäftelehre are creatures resembling rather thin, pale men.
+      Their skin is white, but they bear black markings often near the lips and
+      eyes, granting them a horroresque appearance. Being sensitive to sunlight,
+      they often wear dark clothing, often cloaks covering most of their bodies,
+      as well as only emerging at night. They possess meek constitutions despite
+      often being physically strong.</p><hr /><p>Men don't detest the
+      Heidnischsäftelehre, rather fearing them. Capable of pleading to the
+      unfathomable, yet also of wielding a blade, these creatures haunt the
+      realms they inhabit. Their bodily constructions forbid them from loud
+      utterances, and cause any form of vocal exertion to become arduous, so
+      many choose to speak quietly or not at all.</p><p><strong>Speed.</strong>
+      Your walking speed is 35 ft.</p><p><strong>Size.</strong> Your size is
+      medium.</p><p><strong>Lifespan.</strong> Your lifespan is about 25
+      years.</p><h3>Lullaby</h3><p>You do not require egis or warding charms to
+      restfully long or short rest and travel.</p><h3>Shaped Glass</h3><p>You
+      cannot utilize dismemberment.</p><p>When taking an ASI, you can increase
+      Dexterity. The first ASI you take grants you one Insight.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  identifier: heidnischsaftelehre
+  advancement:
+    - _id: EbtrdcN8rLRxZvmf
+      type: Size
+      configuration:
+        sizes:
+          - med
+      value:
+        size: ''
+      level: 1
+      title: ''
+      hint: Your size is medium.
+    - _id: ZDy85orcYhUQBtTD
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.races.Item.t7uLKYLFaj5QiPEe
+            optional: false
+          - uuid: Compendium.dnd5e.races.Item.rf1I5KTBMxuMTbLu
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Racial Traits
+  movement:
+    burrow: null
+    climb: null
+    fly: null
+    swim: null
+    walk: 35
+    units: ft
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: ft
+    special: ''
+  type:
+    value: humanoid
+    subtype: heidnischsaeftelehre
+    custom: ''
+effects: []
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    asi:
+      abilities:
+        - dex
+      bonus:
+        ins: 1
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+sort: 0
+folder: YS25sFhg1IoasCKo
+_key: '!items!H5bS5yOhVG0nu3cR'
+

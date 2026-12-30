@@ -3,7 +3,8 @@ type: consumable
 img: icons/consumables/grains/bread-loaf-boule-rustic-brown.webp
 system:
   description:
-    value: <p>Rations consist of dry foods suitable for extended travel, including
+    value: >-
+      <p>Rations consist of dry foods suitable for extended travel, including
       jerky, dried fruit, hardtack, and nuts.</p>
     chat: ''
   source:
@@ -57,12 +58,12 @@ system:
         override: false
       consumption:
         targets:
-        - type: itemUses
-          target: ''
-          value: '1'
-          scaling:
-            mode: ''
-            formula: ''
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling:
+              mode: ''
+              formula: ''
         scaling:
           allowed: false
           max: ''
@@ -124,3 +125,4 @@ sort: 300000
 ownership:
   default: 0
 _key: '!items!vV8atg9DNNfgw0d4'
+

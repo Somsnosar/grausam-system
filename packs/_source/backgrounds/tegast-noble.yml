@@ -1,14 +1,16 @@
 name: Tegast Noble
 type: background
-img: icons/equipment/chest/robe-layered-white.webp
+img: icons/environment/people/commoner.webp
 system:
   description:
-    value: <p>You are a noble son or daughter of one of the great Tegast aristocrats
-      across the land.</p><hr /><p><strong>Skill Proficiencies:</strong> Performance,
-      History</p><p><strong>Tool Proficiencies:</strong> Any one musical instrument
-      or gaming set of your choice</p><p><strong>Languages:</strong> One of your choice</p><p><strong>Equipment:</strong>
-      A Diplomat's Pack, a set of fine clothes, a signet ring, and a pouch containing
-      50gp</p>
+    value: >-
+      <p>You are a noble son or daughter of one of the great Tegast aristocrats
+      across the land.</p><hr /><p><strong>Skill Proficiencies:</strong>
+      Performance, History</p><p><strong>Tool Proficiencies:</strong> Any one
+      musical instrument or gaming set of your
+      choice</p><p><strong>Languages:</strong> One of your
+      choice</p><p><strong>Equipment:</strong> A Diplomat's Pack, a set of fine
+      clothes, a signet ring, and a pouch containing 50gp</p>
     chat: ''
   source:
     custom: Grausam
@@ -17,89 +19,70 @@ system:
     license: ''
     rules: '2014'
   advancement:
-  - _id: 8CcGY2c0XlEPh64G
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: true
-      grants:
-      - skills:prf
-      - skills:his
-      choices: []
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: Uflz0r4eoXR0ThQ3
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - tool:music:*
-        - tool:game:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: lawpAHwoISzDILTH
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - languages:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  startingEquipment:
-  - type: AND
-    _id: HfMSrkzz5HaTqpmp
-    group: ''
-    sort: 100000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.Qy2aRjl4iQ8EmaT5
-    _id: z5vkV1xk3yM57k63
-    group: HfMSrkzz5HaTqpmp
-    sort: 200000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.FqFmdzIBUSxFKKfi
-    _id: vXOFpRP9r0cpCG0p
-    group: HfMSrkzz5HaTqpmp
-    sort: 300000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.kdkpSZMUHGXGM15H
-    _id: 89aWpV4dmJhCEfdh
-    group: HfMSrkzz5HaTqpmp
-    sort: 400000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
-    _id: KYA7M97aiFscnXCZ
-    group: HfMSrkzz5HaTqpmp
-    sort: 500000
-    requiresProficiency: false
-  - type: currency
-    count: 50
-    key: gp
-    _id: TXLN49c26HGIpix5
-    group: HfMSrkzz5HaTqpmp
-    sort: 600000
-    requiresProficiency: false
+    - _id: sUscW8xV5sHL8TH9
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - skills:prf
+          - skills:his
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: 9C9IODIGWQcj6kF6
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - tool:music:*
+              - tool:game:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: mBTPzyOzzQD84EVk
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - languages:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: pGqsG9s9mKRMMY22
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.items.Item.Qy2aRjl4iQ8EmaT5
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.3OXueEpvDDCVfGFA
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.kdkpSZMUHGXGM15H
+            optional: false
+          - uuid: Compendium.dnd5e.backgrounds.Item.iDiEy2cxSOfX2NQY
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Starting Equipment
   identifier: tegast-noble
 effects: []
 folder: null
@@ -107,14 +90,15 @@ sort: 0
 ownership:
   default: 0
 flags: {}
-_id: s1koDTaCNuN0DwCC
+_id: GxZNbAjD66rXu8H9
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1798502400000
-  modifiedTime: 1798502400000
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
-_key: '!items!s1koDTaCNuN0DwCC'
+_key: '!items!GxZNbAjD66rXu8H9'
+

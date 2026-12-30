@@ -1,4 +1,4 @@
-name: "Consumption"
+name: Consumption
 type: feat
 _id: disconsumption00
 img: systems/dnd5e/icons/svg/statuses/diseased.svg
@@ -8,10 +8,13 @@ system:
     value: disease
     subtype: ''
   description:
-    value: "<p>Incessant coughing breaks down your lungs. When making an action, take 1 damage. This damage counts as attack damage.</p>"
+    value: >-
+      <p>Incessant coughing breaks down your lungs. When making an action, take
+      1 damage. This damage counts as attack damage.</p>
     chat: ''
 effects: []
 folder: null
 sort: 0
 flags: {}
 _key: '!items!disconsumption00'
+

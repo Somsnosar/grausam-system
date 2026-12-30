@@ -1,14 +1,16 @@
 name: Scholar
 type: background
-img: icons/sundries/books/book-symbol-triangle-silver-brown.webp
+img: icons/environment/people/commoner.webp
 system:
   description:
-    value: <p>You conduct dilligent research in your field of interest, whether it
-      be the stars, geometry, or perhaps even occultism.</p><hr /><p><strong>Skill
-      Proficiencies:</strong> Arcana, History</p><p><strong>Tool Proficiencies:</strong>
-      One type of artisan's tools, musical instrument, or gaming set of your choice</p><p><strong>Languages:</strong>
-      Two of your choice</p><p><strong>Equipment:</strong> A Scholar's Pack, a spellbook,
-      a set of fine clothes, and a pouch containing 10gp</p>
+    value: >-
+      <p>You conduct diligent research in your field of interest, whether it be
+      the stars, geometry, or perhaps even occultism.</p><hr /><p><strong>Skill
+      Proficiencies:</strong> Arcana, History</p><p><strong>Tool
+      Proficiencies:</strong> One type of artisan's tools, musical instrument,
+      or gaming set of your choice</p><p><strong>Languages:</strong> Two of your
+      choice</p><p><strong>Equipment:</strong> A Scholar's Pack, a spellbook, a
+      set of fine clothes, and a pouch containing 10gp</p>
     chat: ''
   source:
     custom: Grausam
@@ -17,90 +19,71 @@ system:
     license: ''
     rules: '2014'
   advancement:
-  - _id: b582Bek2u7B40ABJ
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: true
-      grants:
-      - skills:arc
-      - skills:his
-      choices: []
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: VNJbOMN7Lj7FHAFB
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - tool:art:*
-        - tool:music:*
-        - tool:game:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: KAflFUyMRMBEWru7
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 2
-        pool:
-        - languages:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  startingEquipment:
-  - type: AND
-    _id: GyMEXxlu31OETdu8
-    group: ''
-    sort: 100000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.UOE8RGOpgv2oWIvM
-    _id: z4Vit99UFUMOfz3p
-    group: GyMEXxlu31OETdu8
-    sort: 200000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.LBajgahniRJbAgDr
-    _id: WV79qp0WZ9awHpbU
-    group: GyMEXxlu31OETdu8
-    sort: 300000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.FqFmdzIBUSxFKKfi
-    _id: Age1rAR9HgCE1RtH
-    group: GyMEXxlu31OETdu8
-    sort: 400000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
-    _id: XFZuoTktioutKD5I
-    group: GyMEXxlu31OETdu8
-    sort: 500000
-    requiresProficiency: false
-  - type: currency
-    count: 10
-    key: gp
-    _id: 3bKjqX0S5Ckzzcl1
-    group: GyMEXxlu31OETdu8
-    sort: 600000
-    requiresProficiency: false
+    - _id: Ei2mjflkC568jMNy
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - skills:arc
+          - skills:his
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: PxlnylO0hXKN0l60
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - tool:art:*
+              - tool:music:*
+              - tool:game:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: M2rrXtFEicJGlyWa
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 2
+            pool:
+              - languages:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: sUqmaB8SXEWXklQM
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.items.Item.UOE8RGOpgv2oWIvM
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.LBajgahniRJbAgDr
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.3OXueEpvDDCVfGFA
+            optional: false
+          - uuid: Compendium.dnd5e.backgrounds.Item.tWNLmNbK7w71LZs1
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Starting Equipment
   identifier: scholar
 effects: []
 folder: null
@@ -108,14 +91,15 @@ sort: 0
 ownership:
   default: 0
 flags: {}
-_id: hTOdC47OeIaPwlb8
+_id: wCTF9KeH028qMhk8
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1798502400000
-  modifiedTime: 1798502400000
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
-_key: '!items!hTOdC47OeIaPwlb8'
+_key: '!items!wCTF9KeH028qMhk8'
+

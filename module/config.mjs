@@ -11,6 +11,8 @@ import MappingField from "./data/fields/mapping-field.mjs";
 import * as activities from "./documents/activity/_module.mjs";
 import Actor5e from "./documents/actor/actor.mjs";
 import * as advancement from "./documents/advancement/_module.mjs";
+import { CUSTOM_TOOLS } from "./backgrounds-rules.mjs";
+import { LANGUAGES } from "./languages-rules.mjs";
 import { preLocalize } from "./utils.mjs";
 
 /**
@@ -803,6 +805,7 @@ DND5E.tools = {
     id: "Compendium.dnd5e.equipment24.Item.phbtulWoodcarver"
   }
 };
+Object.assign(DND5E.tools, CUSTOM_TOOLS);
 
 /**
  * The basic tool types in 5e. This enables specific tool proficiencies or
@@ -3966,58 +3969,8 @@ DND5E.bloodied = {
  * Languages a character can learn.
  * @enum {object}
  */
-DND5E.languages = {
-  standard: {
-    label: "DND5E.Language.Category.Standard",
-    selectable: false,
-    children: {
-      common: "DND5E.Language.Language.Common",
-      draconic: "DND5E.Language.Language.Draconic",
-      dwarvish: "DND5E.Language.Language.Dwarvish",
-      elvish: "DND5E.Language.Language.Elvish",
-      giant: "DND5E.Language.Language.Giant",
-      gnomish: "DND5E.Language.Language.Gnomish",
-      goblin: "DND5E.Language.Language.Goblin",
-      halfling: "DND5E.Language.Language.Halfling",
-      orc: "DND5E.Language.Language.Orc",
-      sign: "DND5E.Language.Language.CommonSign",
-      famen: "DND5E.Language.Language.Famen",
-      maret: "DND5E.Language.Language.Maret",
-      celsissime: "DND5E.Language.Language.Celsissime",
-      skyscript: "DND5E.Language.Language.SkyScript"
-    }
-  },
-  exotic: {
-    label: "DND5E.Language.Category.Rare",
-    selectable: false,
-    children: {
-      aarakocra: "DND5E.Language.Language.Aarakocra",
-      abyssal: "DND5E.Language.Language.Abyssal",
-      cant: "DND5E.Language.Language.ThievesCant",
-      celestial: "DND5E.Language.Language.Celestial",
-      deep: "DND5E.Language.Language.DeepSpeech",
-      druidic: "DND5E.Language.Language.Druidic",
-      gith: "DND5E.Language.Language.Gith",
-      gnoll: "DND5E.Language.Language.Gnoll",
-      infernal: "DND5E.Language.Language.Infernal",
-      primordial: {
-        label: "DND5E.Language.Language.Primordial",
-        children: {
-          aquan: "DND5E.Language.Language.Aquan",
-          auran: "DND5E.Language.Language.Auran",
-          ignan: "DND5E.Language.Language.Ignan",
-          terran: "DND5E.Language.Language.Terran"
-        }
-      },
-      sylvan: "DND5E.Language.Language.Sylvan",
-      undercommon: "DND5E.Language.Language.Undercommon"
-    }
-  }
-};
-preLocalize("languages", { key: "label" });
-preLocalize("languages.standard.children", { key: "label", sort: true });
-preLocalize("languages.exotic.children", { key: "label", sort: true });
-preLocalize("languages.exotic.children.primordial.children", { sort: true });
+DND5E.languages = LANGUAGES;
+preLocalize("languages", { sort: true });
 
 /* -------------------------------------------- */
 

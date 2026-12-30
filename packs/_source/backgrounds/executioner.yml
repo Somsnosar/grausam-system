@@ -1,14 +1,16 @@
 name: Executioner
 type: background
-img: icons/equipment/back/cloak-brown-collared-fur-white-tied.webp
+img: icons/environment/people/commoner.webp
 system:
   description:
-    value: <p>Your purpose is to cut the necks of those on the block, whether you
-      enjoy the process, or simply the result, you have been loyal to your duties.</p><hr
-      /><p><strong>Skill Proficiencies:</strong> Athletics, Intimidation</p><p><strong>Tool
-      Proficiencies:</strong> None</p><p><strong>Languages:</strong> One of your choice</p><p><strong>Equipment:</strong>
-      A Soldier's Pack, a set of traveler's clothes, manacles, and a pouch containing
-      15gp</p>
+    value: >-
+      <p>Your purpose is to cut the necks of those on the block, whether you
+      enjoy the process, or simply the result, you have been loyal to your
+      duties.</p><hr /><p><strong>Skill Proficiencies:</strong> Athletics,
+      Intimidation</p><p><strong>Tool Proficiencies:</strong>
+      None</p><p><strong>Languages:</strong> One of your
+      choice</p><p><strong>Equipment:</strong> A Soldier's Pack, a set of
+      traveler's clothes, manacles, and a pouch containing 15gp</p>
     chat: ''
   source:
     custom: Grausam
@@ -17,81 +19,55 @@ system:
     license: ''
     rules: '2014'
   advancement:
-  - _id: EC8MLqE7XYvUOSdy
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: true
-      grants:
-      - skills:ath
-      - skills:itm
-      choices: []
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: 21c1jo3ZaZASbaYh
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - languages:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  startingEquipment:
-  - type: AND
-    _id: X0rOcvUohzxAFjun
-    group: ''
-    sort: 100000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.wF6xYTWZ8kfcGIKX
-    _id: wlk7XQUJMmiOt1Qk
-    group: X0rOcvUohzxAFjun
-    sort: 200000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT
-    _id: T0FFLDWuQVwCWVWr
-    group: X0rOcvUohzxAFjun
-    sort: 300000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.tWJLHIL6ZIZUez9k
-    _id: sBY8EtBX39IqGdRd
-    group: X0rOcvUohzxAFjun
-    sort: 400000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
-    _id: xQlK99EGYsn61twR
-    group: X0rOcvUohzxAFjun
-    sort: 500000
-    requiresProficiency: false
-  - type: currency
-    count: 15
-    key: gp
-    _id: RZUwRpkTnyECSY3S
-    group: X0rOcvUohzxAFjun
-    sort: 600000
-    requiresProficiency: false
-  - type: tool
-    count: null
-    key: game
-    _id: b9FocxoJgIUF6xNc
-    group: X0rOcvUohzxAFjun
-    sort: 700000
-    requiresProficiency: false
+    - _id: jbAyY2xD7NOFvD4Y
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - skills:ath
+          - skills:itm
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: jTqqfvHrrWAPNyUD
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - languages:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: 7LRY7lc5XvIag4Qm
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.items.Item.TviUUa7FKcBMlKHS
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.tWJLHIL6ZIZUez9k
+            optional: false
+          - uuid: Compendium.dnd5e.backgrounds.Item.0r3TyshV1FX6CtKn
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Starting Equipment
   identifier: executioner
 effects: []
 folder: null
@@ -99,14 +75,15 @@ sort: 0
 ownership:
   default: 0
 flags: {}
-_id: eXQg3qRxm8vk3PQ0
+_id: ga3QTmt9dYvds82w
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1798502400000
-  modifiedTime: 1798502400000
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
-_key: '!items!eXQg3qRxm8vk3PQ0'
+_key: '!items!ga3QTmt9dYvds82w'
+

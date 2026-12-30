@@ -1,0 +1,109 @@
+_id: YE8WPS4jZH5RYjfQ
+name: Flügelschlange (Wrin)
+type: race
+img: icons/environment/people/commoner.webp
+system:
+  description:
+    value: >-
+      <p>The Gräusambewohner are a people of, generally, incredibly agile,
+      goat-like bipeds who generally group into subterranean tribes which do not
+      interact with the society of man. They are the chosen people of the
+      sprawling ancient, Psilofyr, and represent it within the Grell.
+      Gräusambewohner is the name given to them by the Church of the Good
+      Chalice, though they call each other 'Pan'. They will be referred to as
+      pan within this document, due to the ease of transcription. Their language
+      is suited only for their specific phenom, and thus is impossible to
+      achieve fluency in as a common man, though inversely, common languages are
+      likewise difficult for pan. They will speak with a distinctive 'pan'
+      accent, which is characterized by prolonged "ss" and "eh" sounds, as well
+      as propensity to 'roll' 'r' and 'la' sounds. This is not such a noticeable
+      quirk in romance-era languages, such as Wozlan, thus the believed
+      connection to why many surface-pan persist within Sanalund.</p><hr
+      /><p>The most widespread form of Pan, a Wrin is commonly seen accompanying
+      every other pan. Denominated 'Flügelschlange', Wrin do appear to just be
+      small avian creatures serving as the 'guard-dogs' of the pan. The wrin's
+      immense perceptive capabilities are a necessity for the dangerous and wild
+      subterrain of Hällirska. They have also been seen to be capable of magiks
+      akin to the Vaunnt, but not quite to the same
+      degree.</p><p><strong>Speed.</strong> Your walking speed is 15 ft. Your
+      flying speed is 30 ft.</p><p><strong>Size.</strong> Your size is
+      small.</p><p><strong>Lifespan.</strong> Your lifespan is about 60
+      years.</p><h3>Lifeline</h3><p>You gain tremorsense with a radius of 30ft.
+      Your perception modifier increases by 5.</p><p>When taking an ASI, you can
+      increase wisdom or dexterity.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  identifier: flugelschlange-wrin
+  advancement:
+    - _id: l3L5MeH0eGM2JhTA
+      type: Size
+      configuration:
+        sizes:
+          - sm
+      value:
+        size: ''
+      level: 1
+      title: ''
+      hint: Your size is small.
+    - _id: BqaZwVt2IbLsQNHb
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.races.Item.JSCXDxSeTMSlMFTx
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Racial Traits
+  movement:
+    burrow: null
+    climb: null
+    fly: 30
+    swim: null
+    walk: 15
+    units: ft
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: ft
+    special: ''
+  type:
+    value: humanoid
+    subtype: pan
+    custom: ''
+effects: []
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    asi:
+      abilities:
+        - wis
+        - dex
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+sort: 0
+folder: EclRbxW2jo6hieFZ
+_key: '!items!YE8WPS4jZH5RYjfQ'
+

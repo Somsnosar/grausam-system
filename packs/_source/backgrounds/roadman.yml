@@ -1,14 +1,16 @@
 name: Roadman
 type: background
-img: icons/equipment/back/cloak-brown-collared-fur-white-tied.webp
+img: icons/environment/people/commoner.webp
 system:
   description:
-    value: <p>You are a dreadful mugger, threatening men along the dark roads, should
-      they not give to your their pouch.</p><hr /><p><strong>Skill Proficiencies:</strong>
-      Intimidation, Acrobatics</p><p><strong>Tool Proficiencies:</strong> None</p><p><strong>Languages:</strong>
-      Undercommon and one other language of your choice</p><p><strong>Equipment:</strong>
-      A Burglar's Pack, a set of traveler's clothes, a crowbar, and a pouch containing
-      5gp</p>
+    value: >-
+      <p>You are a dreadful mugger, threatening men along the dark roads, should
+      they not give you their pouch.</p><hr /><p><strong>Skill
+      Proficiencies:</strong> Intimidation, Acrobatics</p><p><strong>Tool
+      Proficiencies:</strong> None</p><p><strong>Languages:</strong> Undercommon
+      and one other language of your choice</p><p><strong>Equipment:</strong> A
+      Burglar's Pack, a set of traveler's clothes, a crowbar, and a pouch
+      containing 5gp</p>
     chat: ''
   source:
     custom: Grausam
@@ -17,75 +19,56 @@ system:
     license: ''
     rules: '2014'
   advancement:
-  - _id: UgEmhJAIxMCVXrVL
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: true
-      grants:
-      - skills:itm
-      - skills:acr
-      - languages:exotic:undercommon
-      choices: []
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: kzkjPaFySHf89HLO
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - languages:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  startingEquipment:
-  - type: AND
-    _id: OXl5SwIGX2052Bh0
-    group: ''
-    sort: 100000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.xsB7Y2WI476kvOt4
-    _id: V3kkXNN1Xvtq5Jbm
-    group: OXl5SwIGX2052Bh0
-    sort: 200000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT
-    _id: avOB5xDBYOS1OCvV
-    group: OXl5SwIGX2052Bh0
-    sort: 300000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.yUGNrsXMfsUKwsUg
-    _id: anmi7Gg2mIYnXYhS
-    group: OXl5SwIGX2052Bh0
-    sort: 400000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
-    _id: g8acZ5gih9IrUwAA
-    group: OXl5SwIGX2052Bh0
-    sort: 500000
-    requiresProficiency: false
-  - type: currency
-    count: 5
-    key: gp
-    _id: 05XpvQv6elQsnuBS
-    group: OXl5SwIGX2052Bh0
-    sort: 600000
-    requiresProficiency: false
+    - _id: dzCrPOhe2j7aINCr
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - skills:itm
+          - skills:acr
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: yk8AS7DvPiZGFtCJ
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - languages:undercommon
+        choices:
+          - count: 1
+            pool:
+              - languages:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: E1NsOpszkuEtc4bN
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.items.Item.xsB7Y2WI476kvOt4
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.V5UAjT3ed6sDNtgm
+            optional: false
+          - uuid: Compendium.dnd5e.backgrounds.Item.Tb9yOsNrCspmbYbX
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Starting Equipment
   identifier: roadman
 effects: []
 folder: null
@@ -93,14 +76,15 @@ sort: 0
 ownership:
   default: 0
 flags: {}
-_id: j1kmgAyplml3QRYI
+_id: 6UAcetNmA71oqKQh
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1798502400000
-  modifiedTime: 1798502400000
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
-_key: '!items!j1kmgAyplml3QRYI'
+_key: '!items!6UAcetNmA71oqKQh'
+

@@ -1,0 +1,48 @@
+_id: MIAjdK8PYpBKKW2j
+name: Brain Damage
+ownership:
+  default: 0
+type: feat
+system:
+  description:
+    value: >-
+      <p>All levels of insanity gained are permanent.</p><p>Insanity no longer
+      reduces your Wisdom attribute score.</p><p>When taking an ASI, you can
+      increase Wisdom. The first ASI you take grants you one Insight.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: race
+    subtype: ''
+  requirements: Heidnischerelender
+  properties: []
+  activities: {}
+  enchant: {}
+  prerequisites:
+    level: null
+  identifier: brain-damage
+flags: {}
+img: icons/magic/symbols/star-solid-gold.webp
+effects: []
+folder: ARe2EJN3swTpuEl9
+sort: 0
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!MIAjdK8PYpBKKW2j'
+

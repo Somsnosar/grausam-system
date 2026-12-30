@@ -51,7 +51,7 @@ system:
       denomination: 6
       bonus: ''
       types:
-      - bludgeoning
+        - bludgeoning
       custom:
         enabled: false
         formula: ''
@@ -67,8 +67,8 @@ system:
     dt: null
     conditions: ''
   properties:
-  - stu
-  - unc
+    - stu
+    - unc
   proficient: null
   type:
     value: simpleM
@@ -136,18 +136,18 @@ system:
           bonus: ''
         includeBase: true
         parts:
-        - number: null
-          denomination: 0
-          bonus: '2'
-          types:
-          - fire
-          custom:
-            enabled: false
-            formula: ''
-          scaling:
-            mode: ''
-            number: null
-            formula: ''
+          - number: null
+            denomination: 0
+            bonus: '2'
+            types:
+              - fire
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
       uses:
         spent: 0
         recovery: []
@@ -174,3 +174,4 @@ _stats:
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
 _key: '!items!aZzuKijmKzZDOupD'
+

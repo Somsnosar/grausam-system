@@ -1,12 +1,15 @@
 name: Naturalist
 type: background
-img: icons/containers/bags/pouch-leather-green.webp
+img: icons/environment/people/commoner.webp
 system:
   description:
-    value: <p>You are a naturalist, practicing the natural magicks, and studying nature's
-      gifts to mend and venom.</p><hr /><p><strong>Skill Proficiencies:</strong> Medicine,
-      Nature</p><p><strong>Tool Proficiencies:</strong> Herbalism Kit, Healer's Kit</p><p><strong>Languages:</strong>
-      Two of your choice</p><p><strong>Equipment:</strong> An Explorer's Pack, a herbalism
+    value: >-
+      <p>You are a naturalist, practicing the natural magicks, and studying
+      nature's gifts to mend and venom.</p><hr /><p><strong>Skill
+      Proficiencies:</strong> Medicine, Nature</p><p><strong>Tool
+      Proficiencies:</strong> Herbalism Kit, Healer's
+      Kit</p><p><strong>Languages:</strong> Two of your
+      choice</p><p><strong>Equipment:</strong> An Explorer's Pack, a herbalism
       kit, a set of traveler's clothes, and a pouch containing 5gp</p>
     chat: ''
   source:
@@ -16,76 +19,68 @@ system:
     license: ''
     rules: '2014'
   advancement:
-  - _id: iQDSzhP4t076t7QV
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: true
-      grants:
-      - skills:med
-      - skills:nat
-      - tool:herb
-      - tool:healer
-      choices: []
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: QOAy2qZ6aEOVynL8
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 2
-        pool:
-        - languages:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  startingEquipment:
-  - type: AND
-    _id: 9w7iy11tzyTq2Brg
-    group: ''
-    sort: 100000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.8KWz5DJbWUpNWniP
-    _id: LE6L6Js1XUW9UzLH
-    group: 9w7iy11tzyTq2Brg
-    sort: 200000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.i89okN7GFTWHsvPy
-    _id: De9GbaqUhCHCi74S
-    group: 9w7iy11tzyTq2Brg
-    sort: 300000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT
-    _id: lgjajjEmSY5yRsq7
-    group: 9w7iy11tzyTq2Brg
-    sort: 400000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
-    _id: XvF7jNB2iDFZBKVa
-    group: 9w7iy11tzyTq2Brg
-    sort: 500000
-    requiresProficiency: false
-  - type: currency
-    count: 5
-    key: gp
-    _id: utecoTP17FOhsOCR
-    group: 9w7iy11tzyTq2Brg
-    sort: 600000
-    requiresProficiency: false
+    - _id: v5vNgfjzCGtcjwm5
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - skills:med
+          - skills:nat
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: HxRt5YNBGvYIIANS
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - tool:herb
+          - tool:healer
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: OAb5dFKQ1sl50muj
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 2
+            pool:
+              - languages:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: vH2vEDv1qKMnuUOZ
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.items.Item.8KWz5DJbWUpNWniP
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.i89okN7GFTWHsvPy
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT
+            optional: false
+          - uuid: Compendium.dnd5e.backgrounds.Item.Tb9yOsNrCspmbYbX
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Starting Equipment
   identifier: naturalist
 effects: []
 folder: null
@@ -93,14 +88,15 @@ sort: 0
 ownership:
   default: 0
 flags: {}
-_id: yFBNQzqMjQNczbiC
+_id: ud8hQxtJwKl7Qzc0
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1798502400000
-  modifiedTime: 1798502400000
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
-_key: '!items!yFBNQzqMjQNczbiC'
+_key: '!items!ud8hQxtJwKl7Qzc0'
+

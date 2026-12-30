@@ -1,14 +1,17 @@
 name: Infantry
 type: background
-img: icons/equipment/back/cloak-brown-collared-fur-white-tied.webp
+img: icons/environment/people/commoner.webp
 system:
   description:
-    value: <p>A marching soldier, you've gained stamina to maintain your march, and
-      the art of staying hidden, should a mortal threat appear.</p><hr /><p><strong>Skill
-      Proficiencies:</strong> Athletics, Stealth</p><p><strong>Tool Proficiencies:</strong>
-      Any one gaming set of your choice</p><p><strong>Languages:</strong> One of your
-      choice</p><p><strong>Equipment:</strong> A Soldier's Pack, a set of traveler's
-      clothes, rope (hempen, 50 feet), and a pouch containing 10gp</p>
+    value: >-
+      <p>A marching soldier, you've gained stamina to maintain your march, and
+      the art of staying hidden, should a mortal threat appear.</p><hr
+      /><p><strong>Skill Proficiencies:</strong> Athletics,
+      Stealth</p><p><strong>Tool Proficiencies:</strong> Any one gaming set of
+      your choice</p><p><strong>Languages:</strong> One of your
+      choice</p><p><strong>Equipment:</strong> A Soldier's Pack, a set of
+      traveler's clothes, rope (hempen, 50 feet), and a pouch containing
+      10gp</p>
     chat: ''
   source:
     custom: Grausam
@@ -17,95 +20,69 @@ system:
     license: ''
     rules: '2014'
   advancement:
-  - _id: hpdX1ZzgOWJv67li
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: true
-      grants:
-      - skills:ath
-      - skills:ste
-      choices: []
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: DdTFCNE7IYCBMEti
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - tool:game:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: lEeYXkOmNxZH8MGv
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - languages:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  startingEquipment:
-  - type: AND
-    _id: y5azk9vPDwfh5uUO
-    group: ''
-    sort: 100000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.wF6xYTWZ8kfcGIKX
-    _id: pGEMcbZHblwG4Ird
-    group: y5azk9vPDwfh5uUO
-    sort: 200000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT
-    _id: 8SJQCfxhjUDoUoMb
-    group: y5azk9vPDwfh5uUO
-    sort: 300000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.oRrNK2H2vcN4Kp74
-    _id: MAAUZhs8jyd6rh7y
-    group: y5azk9vPDwfh5uUO
-    sort: 400000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
-    _id: IcOgzmnZB01j6zOP
-    group: y5azk9vPDwfh5uUO
-    sort: 500000
-    requiresProficiency: false
-  - type: currency
-    count: 10
-    key: gp
-    _id: WIdquL9HBADTyNVe
-    group: y5azk9vPDwfh5uUO
-    sort: 600000
-    requiresProficiency: false
-  - type: tool
-    count: null
-    key: game
-    _id: chK823TQUBbD6f9h
-    group: y5azk9vPDwfh5uUO
-    sort: 700000
-    requiresProficiency: false
+    - _id: FfggfXQpWAQBO5uv
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - skills:ath
+          - skills:ste
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: vVSR47Qplj4Opf7c
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - tool:game:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: tXcpCI68n3QUUQ4x
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - languages:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: iipoIdV1OUXd6YPH
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.items.Item.TviUUa7FKcBMlKHS
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.QXmaarJ4X8P0C1HV
+            optional: false
+          - uuid: Compendium.dnd5e.backgrounds.Item.tWNLmNbK7w71LZs1
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Starting Equipment
   identifier: infantry
 effects: []
 folder: null
@@ -113,14 +90,15 @@ sort: 0
 ownership:
   default: 0
 flags: {}
-_id: Wy4Si82AyYNY2wDl
+_id: uZw1Pw3AvvzG3CRy
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1798502400000
-  modifiedTime: 1798502400000
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
-_key: '!items!Wy4Si82AyYNY2wDl'
+_key: '!items!uZw1Pw3AvvzG3CRy'
+

@@ -80,7 +80,7 @@ export default class BackgroundData extends ItemDataModel.mixin(
       {
         type: "Trait",
         title: game.i18n.localize("DND5E.ADVANCEMENT.Defaults.ChooseLanguages"),
-        configuration: { grants: ["languages:standard:common"] }
+        configuration: { grants: ["languages:common"] }
       },
       { type: "ItemGrant", title: game.i18n.localize("DND5E.ADVANCEMENT.Defaults.BackgroundFeat") }
     ];

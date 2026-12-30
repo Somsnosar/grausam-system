@@ -1,0 +1,88 @@
+_id: 4npJTbyjjwrJ2ec8
+name: Ragged and Diseased
+ownership:
+  default: 0
+type: feat
+system:
+  description:
+    value: >-
+      <p>When gaining a level, increase HP by 2. When under the effect of an
+      infection, disease, or poison, you gain an extra 1d4 poison damage added
+      to your melee attacks.</p><p>When taking an ASI, you have the choice of
+      increasing strength or dexterity.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: race
+    subtype: ''
+  requirements: Eügnom
+  properties: []
+  activities: {}
+  enchant: {}
+  prerequisites:
+    level: null
+  identifier: ragged-and-diseased
+flags: {}
+img: icons/magic/symbols/star-solid-gold.webp
+effects:
+  - name: Ragged and Diseased
+    img: icons/magic/symbols/star-solid-gold.webp
+    origin: null
+    _id: EIx24UkQnJuTYRpI
+    type: base
+    system: {}
+    changes:
+      - key: system.attributes.hp.bonuses.level
+        mode: 2
+        value: '2'
+        priority: null
+    disabled: false
+    duration:
+      startTime: null
+      combat: null
+      seconds: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      duplicateSource: null
+      coreVersion: '13.344'
+      systemId: dnd5e
+      systemVersion: 5.3.3
+      createdTime: 1766000000000
+      modifiedTime: 1766000000000
+      lastModifiedBy: dnd5ebuilder0000
+      exportSource: null
+    _key: '!items.effects!4npJTbyjjwrJ2ec8.EIx24UkQnJuTYRpI'
+folder: Irjo9j9Lp0NF1WvE
+sort: 0
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!4npJTbyjjwrJ2ec8'
+

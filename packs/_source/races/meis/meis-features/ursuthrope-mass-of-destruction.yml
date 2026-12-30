@@ -1,0 +1,49 @@
+_id: NSyWxEvz5JOKyIZf
+name: Mass of Destruction
+ownership:
+  default: 0
+type: feat
+system:
+  description:
+    value: >-
+      <p>You can wield a heavy weapon in one hand if you are strong enough to
+      wield it in two. All weapons gain the 'light' property if held by
+      you.</p><p>When taking an ASI, you have the choice of increasing strength
+      or constitution.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: race
+    subtype: ''
+  requirements: Ursuthrope
+  properties: []
+  activities: {}
+  enchant: {}
+  prerequisites:
+    level: null
+  identifier: mass-of-destruction
+flags: {}
+img: icons/magic/symbols/star-solid-gold.webp
+effects: []
+folder: DefeHELZ6H41jYNh
+sort: 0
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!NSyWxEvz5JOKyIZf'
+

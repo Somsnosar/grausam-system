@@ -1,4 +1,4 @@
-name: "Dysentery"
+name: Dysentery
 type: feat
 _id: disdysentery0000
 img: systems/dnd5e/icons/svg/statuses/diseased.svg
@@ -8,10 +8,13 @@ system:
     value: disease
     subtype: ''
   description:
-    value: "<p>You can't get your anus to close. Triple the resources you consume by traveling.</p>"
+    value: >-
+      <p>You can't get your anus to close. Triple the resources you consume by
+      traveling.</p>
     chat: ''
 effects: []
 folder: null
 sort: 0
 flags: {}
 _key: '!items!disdysentery0000'
+

@@ -1,0 +1,19 @@
+name: Man
+sorting: a
+folder: null
+type: Item
+_id: d8vHCUZGFX4EYb8o
+sort: 0
+color: null
+flags: {}
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!folders!d8vHCUZGFX4EYb8o'
+

@@ -1,0 +1,48 @@
+_id: FXXBpF3dRXK3I0zn
+name: Chalk (Assorted Colors)
+type: loot
+img: icons/commodities/metal/ingot-steel.webp
+system:
+  description:
+    value: <p>Five pieces of chalk of various colors.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  quantity: 5
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 1
+    denomination: cp
+  rarity: ''
+  identified: true
+  type:
+    value: ''
+    subtype: ''
+  unidentified:
+    description: ''
+  container: null
+  properties: []
+  identifier: chalk-assorted
+effects: []
+folder: RV3SLi75EOht7OOi
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!FXXBpF3dRXK3I0zn'
+

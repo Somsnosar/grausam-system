@@ -1,4 +1,4 @@
-name: "Dancing Plague"
+name: Dancing Plague
 type: feat
 _id: disdancingplague
 img: systems/dnd5e/icons/svg/statuses/diseased.svg
@@ -8,10 +8,14 @@ system:
     value: disease
     subtype: ''
   description:
-    value: "<p>Mischievous imps force you to dance, even in the absence of music. You will occasionally break into dancing fits for 3d20 minutes. Whilst dancing, you are incapacitated.</p>"
+    value: >-
+      <p>Mischievous imps force you to dance, even in the absence of music. You
+      will occasionally break into dancing fits for 3d20 minutes. Whilst
+      dancing, you are incapacitated.</p>
     chat: ''
 effects: []
 folder: null
 sort: 0
 flags: {}
 _key: '!items!disdancingplague'
+

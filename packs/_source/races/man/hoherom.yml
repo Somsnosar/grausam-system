@@ -1,0 +1,107 @@
+_id: E3s207QesGGsgR9s
+name: Höherom
+type: race
+img: icons/environment/people/commoner.webp
+system:
+  description:
+    value: >-
+      <p>Men are of no particular impedance nor proponent genetic superiority,
+      for they are the believed base upon which others deviate or are lesser
+      than. With being the ideal of grell to reach oneness, the base nature of
+      man is perceived as closer to that ideal.</p><hr /><p>The noble man. Is of
+      fair complexion and proper features. Their intellect surpasses the common
+      men, though they experience fragility as recompense. There are few Höherom
+      in Grausam, which tend to congregate amongst themselves and are shunned by
+      their lessers.</p><p><strong>Speed.</strong> Your walking speed is 25
+      ft.</p><p><strong>Size.</strong> Your size is
+      medium.</p><p><strong>Lifespan.</strong> Your lifespan is about 50
+      years.</p><h3>Talent</h3><p>You gain an ASI at level 1.</p><p>When taking
+      an ASI, you have the choice of increasing intelligence, charisma, or
+      wisdom.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  identifier: hoherom
+  advancement:
+    - _id: rtXgeXuTvrx4VkeR
+      type: Size
+      configuration:
+        sizes:
+          - med
+      value:
+        size: ''
+      level: 1
+      title: ''
+      hint: Your size is medium.
+    - _id: GjTXwyxiPqnawQ7i
+      type: AbilityScoreImprovement
+      configuration:
+        points: 2
+        fixed: {}
+        cap: 2
+        locked: []
+      value: {}
+      level: 1
+      title: Talent
+    - _id: apVANpcJm9abTCmT
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.races.Item.JVgcKGLy7DnEaRv9
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Racial Traits
+  movement:
+    burrow: null
+    climb: null
+    fly: null
+    swim: null
+    walk: 25
+    units: ft
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: ft
+    special: ''
+  type:
+    value: humanoid
+    subtype: man
+    custom: ''
+effects: []
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    asi:
+      abilities:
+        - int
+        - cha
+        - wis
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+sort: 0
+folder: d8vHCUZGFX4EYb8o
+_key: '!items!E3s207QesGGsgR9s'
+

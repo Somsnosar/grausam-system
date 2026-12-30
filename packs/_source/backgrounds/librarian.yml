@@ -1,15 +1,17 @@
 name: Librarian
 type: background
-img: icons/equipment/chest/shirt-collared-brown.webp
+img: icons/environment/people/commoner.webp
 system:
   description:
-    value: <p>You oversee countless scripts and tomes' changing hands, new additions
-      to the collection, and the removal of unsuitable texts.</p><hr /><p><strong>Skill
-      Proficiencies:</strong> History, Perception</p><p><strong>Tool Proficiencies:</strong>
-      Any one musical instrument or gaming set of your choice</p><p><strong>Languages:</strong>
-      Two of your choice</p><p><strong>Equipment:</strong> A Scholar's Pack, a set
-      of common clothes, a magnifying glass, ink and ink pen, and a pouch containing
-      10gp</p>
+    value: >-
+      <p>You oversee countless scripts and tomes' changing hands, new additions
+      to the collection, and the removal of unsuitable texts.</p><hr
+      /><p><strong>Skill Proficiencies:</strong> History,
+      Perception</p><p><strong>Tool Proficiencies:</strong> Any one musical
+      instrument or gaming set of your choice</p><p><strong>Languages:</strong>
+      Two of your choice</p><p><strong>Equipment:</strong> A Scholar's Pack, a
+      set of common clothes, a magnifying glass, ink and ink pen, and a pouch
+      containing 10gp</p>
     chat: ''
   source:
     custom: Grausam
@@ -18,103 +20,74 @@ system:
     license: ''
     rules: '2014'
   advancement:
-  - _id: Nq36qse5woIWR540
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: true
-      grants:
-      - skills:his
-      - skills:prc
-      choices: []
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: m8hozMsy1BKKCTUp
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - tool:music:*
-        - tool:game:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: oYZtrqEs5hWAddaV
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 2
-        pool:
-        - languages:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  startingEquipment:
-  - type: AND
-    _id: 1AGGzdwIZEpdMLHb
-    group: ''
-    sort: 100000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.UOE8RGOpgv2oWIvM
-    _id: B3V3cSq6I6LkFR8P
-    group: 1AGGzdwIZEpdMLHb
-    sort: 200000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.8RXjiddJ6VGyE7vB
-    _id: zvjt9ASK3Glyg0bg
-    group: 1AGGzdwIZEpdMLHb
-    sort: 300000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.PV0sn2Nlr8CNn4W9
-    _id: oAlMXnOdAXVdoxiF
-    group: 1AGGzdwIZEpdMLHb
-    sort: 400000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.UICmOXUKBmHp9o4y
-    _id: ODzTC9Z4MjE1CmsG
-    group: 1AGGzdwIZEpdMLHb
-    sort: 500000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.8Fe9YSSe4ymQq8UM
-    _id: bbatR63SXQHZsBBs
-    group: 1AGGzdwIZEpdMLHb
-    sort: 600000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
-    _id: MgQOVADU0diep0EJ
-    group: 1AGGzdwIZEpdMLHb
-    sort: 700000
-    requiresProficiency: false
-  - type: currency
-    count: 10
-    key: gp
-    _id: 1TAJBjyo859SP7jF
-    group: 1AGGzdwIZEpdMLHb
-    sort: 800000
-    requiresProficiency: false
+    - _id: AYlvyFocxjQBQeRu
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - skills:his
+          - skills:prc
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: fbjDjcybWUnBR03w
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - tool:music:*
+              - tool:game:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: bl5mar7pOfHD4NrV
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 2
+            pool:
+              - languages:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: 5hm77audh42Uzg77
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.items.Item.UOE8RGOpgv2oWIvM
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.8RXjiddJ6VGyE7vB
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.PV0sn2Nlr8CNn4W9
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.dP7jMKyHTTgVb3ii
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.uVm7MiB71QblfnoY
+            optional: false
+          - uuid: Compendium.dnd5e.backgrounds.Item.tWNLmNbK7w71LZs1
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Starting Equipment
   identifier: librarian
 effects: []
 folder: null
@@ -122,14 +95,15 @@ sort: 0
 ownership:
   default: 0
 flags: {}
-_id: M2qeBHsukX3C2rXB
+_id: kR6dXfq8ouWuLVkK
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1798502400000
-  modifiedTime: 1798502400000
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
-_key: '!items!M2qeBHsukX3C2rXB'
+_key: '!items!kR6dXfq8ouWuLVkK'
+

@@ -51,8 +51,8 @@ system:
       denomination: 6
       bonus: ''
       types:
-      - bludgeoning
-      - piercing
+        - bludgeoning
+        - piercing
       custom:
         enabled: false
         formula: ''
@@ -68,8 +68,8 @@ system:
     dt: null
     conditions: ''
   properties:
-  - stn
-  - stu
+    - stn
+    - stu
   proficient: null
   type:
     value: martialM
@@ -163,3 +163,4 @@ _stats:
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
 _key: '!items!LaszWobgZfQCeFdj'
+

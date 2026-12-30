@@ -1,4 +1,4 @@
-name: "Healthy"
+name: Healthy
 type: feat
 _id: dishealthy000000
 img: systems/dnd5e/icons/svg/statuses/diseased.svg
@@ -8,10 +8,11 @@ system:
     value: disease
     subtype: ''
   description:
-    value: "<p>You don't feel any adverse effects.</p>"
+    value: <p>You don't feel any adverse effects.</p>
     chat: ''
 effects: []
 folder: null
 sort: 0
 flags: {}
 _key: '!items!dishealthy000000'
+

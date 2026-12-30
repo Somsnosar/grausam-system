@@ -1,14 +1,16 @@
 name: Detective
 type: background
-img: icons/equipment/back/cloak-brown-collared-fur-white-tied.webp
+img: icons/environment/people/commoner.webp
 system:
   description:
-    value: <p>You are a detective either employed by a crown or a contractor, perhaps
-      investigating a pressing case or just a plain hoax.</p><hr /><p><strong>Skill
-      Proficiencies:</strong> Investigation, History</p><p><strong>Tool Proficiencies:</strong>
-      Disguise Kit</p><p><strong>Languages:</strong> Two of your choice</p><p><strong>Equipment:</strong>
-      A Diplomat's Pack, a set of traveler's clothes, a magnifying glass, and a pouch
-      containing 15gp</p>
+    value: >-
+      <p>You are a detective either employed by a crown or a contractor, perhaps
+      investigating a pressing case or just a plain hoax.</p><hr
+      /><p><strong>Skill Proficiencies:</strong> Investigation,
+      History</p><p><strong>Tool Proficiencies:</strong> Disguise
+      Kit</p><p><strong>Languages:</strong> Two of your
+      choice</p><p><strong>Equipment:</strong> A Diplomat's Pack, a set of
+      traveler's clothes, a magnifying glass, and a pouch containing 15gp</p>
     chat: ''
   source:
     custom: Grausam
@@ -17,75 +19,67 @@ system:
     license: ''
     rules: '2014'
   advancement:
-  - _id: bb1iOPesXyvNXlTh
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: true
-      grants:
-      - skills:inv
-      - skills:his
-      - tool:disg
-      choices: []
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: QQ8jQsvvU5O8nbCI
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 2
-        pool:
-        - languages:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  startingEquipment:
-  - type: AND
-    _id: 3dpKAxtMtwJlHgDp
-    group: ''
-    sort: 100000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.Qy2aRjl4iQ8EmaT5
-    _id: Q0cIO1prow5s0smb
-    group: 3dpKAxtMtwJlHgDp
-    sort: 200000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT
-    _id: 5mKm1ukSWVuTR5AZ
-    group: 3dpKAxtMtwJlHgDp
-    sort: 300000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.PV0sn2Nlr8CNn4W9
-    _id: fTnaymEphsQsCni4
-    group: 3dpKAxtMtwJlHgDp
-    sort: 400000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
-    _id: 39Ur6n2LBRB6rd7N
-    group: 3dpKAxtMtwJlHgDp
-    sort: 500000
-    requiresProficiency: false
-  - type: currency
-    count: 15
-    key: gp
-    _id: TzSNGGGdlT6fZLnG
-    group: 3dpKAxtMtwJlHgDp
-    sort: 600000
-    requiresProficiency: false
+    - _id: YdSh2CEl3vjRtsI1
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - skills:inv
+          - skills:his
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: chelUSnhqJtfmHoT
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - tool:disg
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: RnxEv2ui6B1zbtKk
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 2
+            pool:
+              - languages:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: jHcEtYDcS4wISphZ
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.items.Item.Qy2aRjl4iQ8EmaT5
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.PV0sn2Nlr8CNn4W9
+            optional: false
+          - uuid: Compendium.dnd5e.backgrounds.Item.0r3TyshV1FX6CtKn
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Starting Equipment
   identifier: detective
 effects: []
 folder: null
@@ -93,14 +87,15 @@ sort: 0
 ownership:
   default: 0
 flags: {}
-_id: NwFFfB34UXneu9Wf
+_id: sjp7MFnybPhnsN3C
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1798502400000
-  modifiedTime: 1798502400000
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
-_key: '!items!NwFFfB34UXneu9Wf'
+_key: '!items!sjp7MFnybPhnsN3C'
+

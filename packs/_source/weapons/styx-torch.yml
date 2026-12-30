@@ -51,7 +51,7 @@ system:
       denomination: 4
       bonus: ''
       types:
-      - bludgeoning
+        - bludgeoning
       custom:
         enabled: false
         formula: ''
@@ -67,7 +67,7 @@ system:
     dt: null
     conditions: ''
   properties:
-  - unc
+    - unc
   proficient: null
   type:
     value: simpleM
@@ -135,18 +135,18 @@ system:
           bonus: ''
         includeBase: true
         parts:
-        - number: null
-          denomination: 0
-          bonus: '2'
-          types:
-          - necrotic
-          custom:
-            enabled: false
-            formula: ''
-          scaling:
-            mode: ''
-            number: null
-            formula: ''
+          - number: null
+            denomination: 0
+            bonus: '2'
+            types:
+              - necrotic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
       uses:
         spent: 0
         recovery: []
@@ -173,3 +173,4 @@ _stats:
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
 _key: '!items!zvLtdvuCumZpQNdE'
+

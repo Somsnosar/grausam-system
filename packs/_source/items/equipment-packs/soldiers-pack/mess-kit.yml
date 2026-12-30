@@ -3,9 +3,10 @@ type: loot
 img: icons/tools/cooking/fork-steel-tan.webp
 system:
   description:
-    value: <p>This tin box contains a cup and simple cutlery. The box clamps together,
-      and one side can be used as a cooking pan and the other as a plate or shallow
-      bowl.</p>
+    value: >-
+      <p>This tin box contains a cup and simple cutlery. The box clamps
+      together, and one side can be used as a cooking pan and the other as a
+      plate or shallow bowl.</p>
     chat: ''
   source:
     custom: ''
@@ -47,3 +48,4 @@ sort: 100000
 ownership:
   default: 0
 _key: '!items!RO1bCiZZLg5YuWIP'
+

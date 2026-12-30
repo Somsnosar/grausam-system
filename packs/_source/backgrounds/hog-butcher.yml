@@ -1,13 +1,15 @@
 name: Hog Butcher
 type: background
-img: icons/equipment/chest/shirt-collared-brown.webp
+img: icons/environment/people/commoner.webp
 system:
   description:
-    value: <p>You are a meat butcher, chopping apart large animals into pieces ready
-      for sale or for cure.</p><hr /><p><strong>Skill Proficiencies:</strong> Animal
-      Handling, Athletics</p><p><strong>Tool Proficiencies:</strong> Cook's Tools</p><p><strong>Languages:</strong>
-      One of your choice</p><p><strong>Equipment:</strong> A Merchant's Scale a set
-      of common clothes, a bucket, a hammer(sledge), soap, and 7gp</p>
+    value: >-
+      <p>You are a meat butcher, chopping apart large animals into pieces ready
+      for sale or for cure.</p><hr /><p><strong>Skill Proficiencies:</strong>
+      Animal Handling, Athletics</p><p><strong>Tool Proficiencies:</strong>
+      Cook's Tools</p><p><strong>Languages:</strong> One of your
+      choice</p><p><strong>Equipment:</strong> A Merchant's Scale, a set of
+      common clothes, a bucket, a hammer (sledge), soap, and 7gp</p>
     chat: ''
   source:
     custom: Grausam
@@ -16,82 +18,71 @@ system:
     license: ''
     rules: '2014'
   advancement:
-  - _id: k1ESucbxl9xT7ps9
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: true
-      grants:
-      - skills:ani
-      - skills:ath
-      - tool:art:cook
-      choices: []
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: flXUDObNzR68aCQC
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - languages:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  startingEquipment:
-  - type: AND
-    _id: aJacuQIPUZcPHkkT
-    group: ''
-    sort: 100000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.vJvb6fx3JVPmhG8x
-    _id: UAcb06AYc4B3T0NQ
-    group: aJacuQIPUZcPHkkT
-    sort: 200000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.8RXjiddJ6VGyE7vB
-    _id: JOMyfnEwXz267F4K
-    group: aJacuQIPUZcPHkkT
-    sort: 300000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.mQVYcHmMSoCUnBnM
-    _id: 3lQpArFp9wz0OLrM
-    group: aJacuQIPUZcPHkkT
-    sort: 400000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.9G9QGSPgpZDSsm37
-    _id: Nth5B5k20m7uHltc
-    group: aJacuQIPUZcPHkkT
-    sort: 500000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.sJ9gfQnz2jdT6GAB
-    _id: 6Ikq4LbrZ0dMW3pL
-    group: aJacuQIPUZcPHkkT
-    sort: 600000
-    requiresProficiency: false
-  - type: currency
-    count: 7
-    key: gp
-    _id: WrEsyUc6tFnJBcpy
-    group: aJacuQIPUZcPHkkT
-    sort: 700000
-    requiresProficiency: false
+    - _id: 0eROia671zqRfYbQ
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - skills:ani
+          - skills:ath
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: EFT2pZmWd7NkPl9Z
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - tool:art:cook
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: FX91TyCdnyoz6GaG
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - languages:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: 18pI0ZoADErawGjU
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.items.Item.vJvb6fx3JVPmhG8x
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.8RXjiddJ6VGyE7vB
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.mQVYcHmMSoCUnBnM
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.9G9QGSPgpZDSsm37
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.REBWkTKe6lJaIkpn
+            optional: false
+          - uuid: Compendium.dnd5e.backgrounds.Item.CdtBSGMdWxm1Okr4
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Starting Equipment
   identifier: hog-butcher
 effects: []
 folder: null
@@ -99,14 +90,15 @@ sort: 0
 ownership:
   default: 0
 flags: {}
-_id: PvjML7BZLAycxaA5
+_id: vnsrBWXuCLhzQxIX
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1798502400000
-  modifiedTime: 1798502400000
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
-_key: '!items!PvjML7BZLAycxaA5'
+_key: '!items!vnsrBWXuCLhzQxIX'
+

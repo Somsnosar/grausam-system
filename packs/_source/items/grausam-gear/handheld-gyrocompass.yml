@@ -1,0 +1,48 @@
+_id: NdpL9tgBJv1FTIZj
+name: Handheld Gyrocompass
+type: loot
+img: icons/tools/scribal/magnifying-glass.webp
+system:
+  description:
+    value: <p>A handheld gyrocompass for finding direction below ground.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 100
+    denomination: gp
+  rarity: ''
+  identified: true
+  type:
+    value: ''
+    subtype: ''
+  unidentified:
+    description: ''
+  container: null
+  properties: []
+  identifier: handheld-gyrocompass
+effects: []
+folder: RV3SLi75EOht7OOi
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!NdpL9tgBJv1FTIZj'
+

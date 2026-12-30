@@ -51,7 +51,7 @@ system:
       denomination: 8
       bonus: ''
       types:
-      - piercing
+        - piercing
       custom:
         enabled: false
         formula: ''
@@ -67,7 +67,7 @@ system:
     dt: null
     conditions: ''
   properties:
-  - unc
+    - unc
   proficient: null
   type:
     value: martialM
@@ -161,3 +161,4 @@ _stats:
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
 _key: '!items!66K7tCfuMETw1ohc'
+

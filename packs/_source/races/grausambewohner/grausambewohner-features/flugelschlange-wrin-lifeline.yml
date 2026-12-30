@@ -1,0 +1,95 @@
+_id: JSCXDxSeTMSlMFTx
+name: Lifeline
+ownership:
+  default: 0
+type: feat
+system:
+  description:
+    value: >-
+      <p>You gain tremorsense with a radius of 30ft. Your perception modifier
+      increases by 5.</p><p>When taking an ASI, you can increase wisdom or
+      dexterity.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: race
+    subtype: ''
+  requirements: Flügelschlange (Wrin)
+  properties: []
+  activities: {}
+  enchant: {}
+  prerequisites:
+    level: null
+  identifier: lifeline
+flags: {}
+img: icons/magic/symbols/star-solid-gold.webp
+effects:
+  - name: Lifeline
+    img: icons/magic/symbols/star-solid-gold.webp
+    origin: null
+    _id: VYpgS5sqdhMOeYYx
+    type: base
+    system: {}
+    changes:
+      - key: system.attributes.senses.tremorsense
+        mode: 4
+        value: '30'
+        priority: null
+      - key: system.skills.prc.bonuses.check
+        mode: 2
+        value: '5'
+        priority: null
+      - key: system.skills.prc.bonuses.passive
+        mode: 2
+        value: '5'
+        priority: null
+    disabled: false
+    duration:
+      startTime: null
+      combat: null
+      seconds: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      duplicateSource: null
+      coreVersion: '13.344'
+      systemId: dnd5e
+      systemVersion: 5.3.3
+      createdTime: 1766000000000
+      modifiedTime: 1766000000000
+      lastModifiedBy: dnd5ebuilder0000
+      exportSource: null
+    _key: '!items.effects!JSCXDxSeTMSlMFTx.VYpgS5sqdhMOeYYx'
+folder: 6JpI1GOJG0ZUECN6
+sort: 0
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!JSCXDxSeTMSlMFTx'
+

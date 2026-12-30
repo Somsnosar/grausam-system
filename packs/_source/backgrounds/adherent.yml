@@ -1,15 +1,17 @@
 name: Adherent
 type: background
-img: icons/containers/bags/pouch-leather-brown-green.webp
+img: icons/environment/people/commoner.webp
 system:
   description:
-    value: <p>You adhere vehemently to a specific church, and have become part of
-      a community of like adherents. Should your faith waiver, your fellows shall
-      be there to guide you, as you have them.</p><hr /><p><strong>Skill Proficiencies:</strong>
-      Religion, Medicine</p><p><strong>Tool Proficiencies:</strong> None</p><p><strong>Languages:</strong>
-      One of Famen, Maret, Celsissime or Sky Script and one other language of your
-      choice</p><p><strong>Equipment:</strong> A Priest's Pack, a healer's kit, a
-      holy symbol (emblem), and a pouch containing 5gp</p>
+    value: >-
+      <p>You adhere vehemently to a specific church, and have become part of a
+      community of like adherents. Should your faith waiver, your fellows shall
+      be there to guide you, as you have them.</p><hr /><p><strong>Skill
+      Proficiencies:</strong> Religion, Medicine</p><p><strong>Tool
+      Proficiencies:</strong> None</p><p><strong>Languages:</strong> One of
+      Famen, Maret, Celsissime or Sky Script and one other language of your
+      choice</p><p><strong>Equipment:</strong> A Priest's Pack, a healer's kit,
+      a holy symbol (emblem), and a pouch containing 5gp</p>
     chat: ''
   source:
     custom: Grausam
@@ -18,91 +20,61 @@ system:
     license: ''
     rules: '2014'
   advancement:
-  - _id: 1wvu1lXq1cjMxXqf
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: true
-      grants:
-      - skills:rel
-      - skills:med
-      choices: []
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: I0jjlvpAb3ZkbavL
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - languages:standard:famen
-        - languages:standard:maret
-        - languages:standard:celsissime
-        - languages:standard:skyscript
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: GcUpKsG4pdVVHzmL
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - languages:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  startingEquipment:
-  - type: AND
-    _id: ElAHCmEsGOhHbHjY
-    group: ''
-    sort: 100000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.6BybWxK5GcEzqcOV
-    _id: d2hTMFbCFXEyv7y0
-    group: ElAHCmEsGOhHbHjY
-    sort: 200000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.6rocoBx5jdzG1QQH
-    _id: Um7k5yItuxAPx6Ku
-    group: ElAHCmEsGOhHbHjY
-    sort: 300000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.laVqttkGMW4B9654
-    _id: WFp9IoLNB6NubaTk
-    group: ElAHCmEsGOhHbHjY
-    sort: 400000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
-    _id: glDvUz9vEDy5PMJP
-    group: ElAHCmEsGOhHbHjY
-    sort: 500000
-    requiresProficiency: false
-  - type: currency
-    count: 5
-    key: gp
-    _id: LV9cS5hOmdqRGIXD
-    group: ElAHCmEsGOhHbHjY
-    sort: 600000
-    requiresProficiency: false
+    - _id: MDdHUZfozFiGVRDp
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - skills:rel
+          - skills:med
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: i7kZ6RT6tnX8MgIn
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - languages:famen
+              - languages:maret
+              - languages:celsissime
+              - languages:skyscript
+          - count: 1
+            pool:
+              - languages:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: gUrhdfzueqLf5pw2
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.items.Item.6BybWxK5GcEzqcOV
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.6rocoBx5jdzG1QQH
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.laVqttkGMW4B9654
+            optional: false
+          - uuid: Compendium.dnd5e.backgrounds.Item.Tb9yOsNrCspmbYbX
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Starting Equipment
   identifier: adherent
 effects: []
 folder: null
@@ -110,14 +82,15 @@ sort: 0
 ownership:
   default: 0
 flags: {}
-_id: ptrNOd8Mnrkek7Yl
+_id: SQ4kOOJBnisJ8fFH
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1798502400000
-  modifiedTime: 1798502400000
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
-_key: '!items!ptrNOd8Mnrkek7Yl'
+_key: '!items!SQ4kOOJBnisJ8fFH'
+

@@ -3,9 +3,10 @@ type: consumable
 img: icons/sundries/survival/wetskin-leather-purple.webp
 system:
   description:
-    value: <p>A leather hide sewn into an enclosed skin which can contain up to 4
-      pints of liquid. It weighs 5 pounds when full; a pint of water is approximately
-      1 pound.</p>
+    value: >-
+      <p>A leather hide sewn into an enclosed skin which can contain up to 4
+      pints of liquid. It weighs 5 pounds when full; a pint of water is
+      approximately 1 pound.</p>
     chat: ''
   source:
     custom: ''
@@ -58,12 +59,12 @@ system:
         override: false
       consumption:
         targets:
-        - type: itemUses
-          target: ''
-          value: '1'
-          scaling:
-            mode: ''
-            formula: ''
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling:
+              mode: ''
+              formula: ''
         scaling:
           allowed: false
           max: ''
@@ -125,3 +126,4 @@ sort: 400000
 ownership:
   default: 0
 _key: '!items!e3oBpgpAgrg2S1p6'
+

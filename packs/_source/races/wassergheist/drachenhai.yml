@@ -1,0 +1,110 @@
+_id: obpsa8Fwaqszyefc
+name: Drachenhai
+type: race
+img: icons/environment/people/commoner.webp
+system:
+  description:
+    value: >-
+      <p>…Wassergheist speak the tongues of man with the tongue of a fish,
+      humiliating beyond compare. Such foolish creatures to grasp at the
+      coattails of civility with webbed and wetted graspers. The Wassergheist
+      dredge through the mires and rivers of the midlands, and flipper about the
+      vast seas and lakes. Though rather dull and whimsical in nature, the
+      wisdom of these hermits is said to leave lasting thoughts in one's mind.
+      Some find it absurd to share in literacy with what appears similar to the
+      contents of a Lindport trawling catch, though rumors whisper endlessly
+      about the true purpose of these seldom gazed upon creatures.</p><hr
+      /><p>The Drachenhai are terrifying predators of beastly vigor and power
+      who lurk below even the deepest depths of trawl within the Wachsea. Such
+      ancient and powerful creatures seldom walk upon the blighted Gräusam of
+      Hällirska, and thus with great pain labor to do so. For such they are
+      regarded as drifting revenants, set to wander for until their purpose is
+      fulfilled, where then they may return to the sunless
+      depths.</p><p><strong>Speed.</strong> Your walking speed is 30 ft. Your
+      swimming speed is 35 ft.</p><p><strong>Size.</strong> Your size is
+      large.</p><p><strong>Lifespan.</strong> Your lifespan is about 25
+      years.</p><h3>Water Breathing</h3><p>Wassergheist can breathe whilst fully
+      submerged in water or another breathable liquid (as defined by the
+      GM).</p><h3>Prehistoric Predator</h3><p>You have advantage on all saving
+      throws, ability checks, and attacks made using the Strength and
+      Constitution attributes.</p><p>You do not benefit from restless rests or
+      short rests whilst outside the hadal Wachsea.</p><p>When taking an ASI,
+      you have the choice of increasing strength or constitution.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  identifier: drachenhai
+  advancement:
+    - _id: 5quCyEf2GPGjfTgC
+      type: Size
+      configuration:
+        sizes:
+          - lg
+      value:
+        size: ''
+      level: 1
+      title: ''
+      hint: Your size is large.
+    - _id: hTKUBh24pxMIBUeW
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.races.Item.QqEev3rgYVNWgupj
+            optional: false
+          - uuid: Compendium.dnd5e.races.Item.qSe06cl02Q7kQHNr
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Racial Traits
+  movement:
+    burrow: null
+    climb: null
+    fly: null
+    swim: 35
+    walk: 30
+    units: ft
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: ft
+    special: ''
+  type:
+    value: humanoid
+    subtype: wassergheist
+    custom: ''
+effects: []
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    asi:
+      abilities:
+        - str
+        - con
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+sort: 0
+folder: nC66fwYugdTEjCvH
+_key: '!items!obpsa8Fwaqszyefc'
+

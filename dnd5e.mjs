@@ -46,6 +46,8 @@ import { registerObscurationHooks } from "./module/obscuration.mjs";
 import { registerPositioningHooks } from "./module/positioning.mjs";
 import { registerTerrainRegions } from "./module/terrain-regions.mjs";
 import { registerFatigueHooks } from "./module/fatigues.mjs";
+import { registerStartingGearHooks } from "./module/starting-gear.mjs";
+import { registerRaceAsiHooks } from "./module/race-asi.mjs";
 import AttributesFields from "./module/data/actor/templates/attributes.mjs";
 
 /* -------------------------------------------- */
@@ -145,6 +147,10 @@ Hooks.once("init", function() {
   registerDurabilityHooks({ AttributesFields });
   registerWeaponryHooks({ AttributesFields, WeaponData: dataModels.item.WeaponData });
   registerGarbHooks({ AttributesFields, TokenDocument5e: documents.TokenDocument5e });
+  registerStartingGearHooks({ ItemGrantAdvancement: documents.advancement.ItemGrantAdvancement });
+  registerRaceAsiHooks({
+    AbilityScoreImprovementAdvancement: documents.advancement.AbilityScoreImprovementAdvancement
+  });
 
   // Configure module art
   game.dnd5e.moduleArt = new ModuleArt();

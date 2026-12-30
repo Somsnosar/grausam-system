@@ -51,7 +51,7 @@ system:
       denomination: 6
       bonus: ''
       types:
-      - bludgeoning
+        - bludgeoning
       custom:
         enabled: false
         formula: ''
@@ -67,11 +67,11 @@ system:
     dt: null
     conditions: ''
   properties:
-  - hvy
-  - stu
-  - two
-  - unc
-  - wer
+    - hvy
+    - stu
+    - two
+    - unc
+    - wer
   proficient: null
   type:
     value: simpleM
@@ -166,3 +166,4 @@ _stats:
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
 _key: '!items!EbSHtJDsnORvNDQy'
+

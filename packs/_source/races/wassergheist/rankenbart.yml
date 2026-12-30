@@ -1,0 +1,116 @@
+_id: VW1cZa8kFDDqA3LZ
+name: Rankenbart
+type: race
+img: icons/environment/people/commoner.webp
+system:
+  description:
+    value: >-
+      <p>…Wassergheist speak the tongues of man with the tongue of a fish,
+      humiliating beyond compare. Such foolish creatures to grasp at the
+      coattails of civility with webbed and wetted graspers. The Wassergheist
+      dredge through the mires and rivers of the midlands, and flipper about the
+      vast seas and lakes. Though rather dull and whimsical in nature, the
+      wisdom of these hermits is said to leave lasting thoughts in one's mind.
+      Some find it absurd to share in literacy with what appears similar to the
+      contents of a Lindport trawling catch, though rumors whisper endlessly
+      about the true purpose of these seldom gazed upon creatures.</p><hr
+      /><p>Lurking in the shimmering algal ripples of this shallow wetland is a
+      silent hunter, watching its prey walk idly through what will soon be their
+      murky, damp grave. Often, expeditions through the wetlands of Somerset are
+      taken to root out the vile hags who dwell within their moldering hovels.
+      In such a place, the capacity of state wears thin, allowing for puny
+      squadrons to be sent along the wetland paths, as if to throw feed to the
+      Rankenbart. With each soldier, a tale of this looming menace is brought
+      along the paths, spoken back and towards each other as a form of pastime.
+      Some claim it to be the very roots of the Gräusam snatching away brethren,
+      and others claim a lumbering beast of timber &amp; lichen prowls. Though,
+      each of these tales is well fated to face its end within the wetlands,
+      where it so belongs.</p><p><strong>Speed.</strong> Your walking speed is
+      30 ft. Your swimming speed is 25 ft.</p><p><strong>Size.</strong> Your
+      size is medium.</p><p><strong>Lifespan.</strong> Your lifespan is about 40
+      years.</p><h3>Water Breathing</h3><p>Wassergheist can breathe whilst fully
+      submerged in water or another breathable liquid (as defined by the
+      GM).</p><h3>Thulêan Lurker</h3><p>Whilst gaining cover from a substance
+      you are submerged into, you are invisible.</p><p>When taking an ASI, you
+      have the choice of increasing intelligence, wisdom, charisma, or
+      dexterity.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  identifier: rankenbart
+  advancement:
+    - _id: K3ssfXL2BMRTJEUq
+      type: Size
+      configuration:
+        sizes:
+          - med
+      value:
+        size: ''
+      level: 1
+      title: ''
+      hint: Your size is medium.
+    - _id: gdFiHxHEBxflqFgS
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.races.Item.QqEev3rgYVNWgupj
+            optional: false
+          - uuid: Compendium.dnd5e.races.Item.UGIwlzF0kU8LlRIL
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Racial Traits
+  movement:
+    burrow: null
+    climb: null
+    fly: null
+    swim: 25
+    walk: 30
+    units: ft
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: ft
+    special: ''
+  type:
+    value: humanoid
+    subtype: wassergheist
+    custom: ''
+effects: []
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    asi:
+      abilities:
+        - int
+        - wis
+        - cha
+        - dex
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+sort: 0
+folder: nC66fwYugdTEjCvH
+_key: '!items!VW1cZa8kFDDqA3LZ'
+

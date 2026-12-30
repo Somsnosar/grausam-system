@@ -1,13 +1,15 @@
 name: Black Robe
 type: background
-img: icons/equipment/chest/robe-layered-teal.webp
+img: icons/environment/people/commoner.webp
 system:
   description:
-    value: <p>You are a black-robed occultist, practitioner of all the vile, cruel
-      magicks and tricks alike.</p><hr /><p><strong>Skill Proficiencies:</strong>
-      Stealth, Insight</p><p><strong>Tool Proficiencies:</strong> None</p><p><strong>Languages:</strong>
-      Two of your choice</p><p><strong>Equipment:</strong> A Burglar's Pack, robes,
-      a pouch, and 3gp</p>
+    value: >-
+      <p>You are a black-robed occultist, practitioner of all the vile, cruel
+      magicks and tricks alike.</p><hr /><p><strong>Skill
+      Proficiencies:</strong> Stealth, Insight</p><p><strong>Tool
+      Proficiencies:</strong> None</p><p><strong>Languages:</strong> Two of your
+      choice</p><p><strong>Equipment:</strong> A Burglar's Pack, robes, a pouch,
+      and 3gp</p>
     chat: ''
   source:
     custom: Grausam
@@ -16,67 +18,53 @@ system:
     license: ''
     rules: '2014'
   advancement:
-  - _id: tUK3LFKbt89ZbwXe
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: true
-      grants:
-      - skills:ste
-      - skills:ins
-      choices: []
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: Fp0ZsZd229j9Yf8e
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 2
-        pool:
-        - languages:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  startingEquipment:
-  - type: AND
-    _id: KUcUkTtjSw6anG4k
-    group: ''
-    sort: 100000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.xsB7Y2WI476kvOt4
-    _id: wCEFOD7mk4pDAapj
-    group: KUcUkTtjSw6anG4k
-    sort: 200000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.8GCEodUsTEEpBlO6
-    _id: 99FEgYhzfL5o8pme
-    group: KUcUkTtjSw6anG4k
-    sort: 300000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
-    _id: kpMsoKZMY3VF0p8g
-    group: KUcUkTtjSw6anG4k
-    sort: 400000
-    requiresProficiency: false
-  - type: currency
-    count: 3
-    key: gp
-    _id: 5dIZQqJrvGm60kRf
-    group: KUcUkTtjSw6anG4k
-    sort: 500000
-    requiresProficiency: false
+    - _id: A3ww1DwfmO7KHxQE
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - skills:ste
+          - skills:ins
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: aLoI6Sizx2joxQ00
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 2
+            pool:
+              - languages:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: 5HYJ55CvPZ26psAx
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.items.Item.xsB7Y2WI476kvOt4
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.8GCEodUsTEEpBlO6
+            optional: false
+          - uuid: Compendium.dnd5e.backgrounds.Item.xSDwTrh1adZ83ONR
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Starting Equipment
   identifier: black-robe
 effects: []
 folder: null
@@ -84,14 +72,15 @@ sort: 0
 ownership:
   default: 0
 flags: {}
-_id: AUfKlN0NApZARFFR
+_id: e9cPxqdsOddi7BaO
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1798502400000
-  modifiedTime: 1798502400000
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
-_key: '!items!AUfKlN0NApZARFFR'
+_key: '!items!e9cPxqdsOddi7BaO'
+

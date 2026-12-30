@@ -1,0 +1,102 @@
+_id: tHKTCvmQ2x6dPSym
+name: Muridthrope
+type: race
+img: icons/environment/people/commoner.webp
+system:
+  description:
+    value: >-
+      <p>'Demi' men. They are resembling both beast and man. Often deformed fur,
+      snout, and horn sprout from the cursed flesh of the Mëis. Their faces can
+      vary from resembling their respective breed to simply having a beast's
+      head. Should one be born to a noble family, it serves as an omen of their
+      disgrace. Perceived as wholly lesser than the common man, for blood of
+      wild beasts run in their veins. Human speech was not composed to be spoken
+      by a beast, and so language is difficult for these creatures, certain
+      pronunciations are impossible and speech has a distinct accent which is
+      often perceived as 'savage' or 'primal'.</p><hr /><p>A humanoid creature
+      closely resembling a rodent. They are traditionally small, hunched
+      creatures with pointed furry faces and buck teeth. Sly and cunning by
+      nature, they often find themselves swindling or selling farces to the
+      unsuspecting man.</p><p><strong>Speed.</strong> Your walking speed is 30
+      ft.</p><p><strong>Size.</strong> Your size is
+      small.</p><p><strong>Lifespan.</strong> Your lifespan is about 60
+      years.</p><h3>Mercator Naturalis</h3><p>You have the choice of gaining
+      either a passive persuasion or deception, equal to 10 + your skill
+      modifier. You cannot alter this choice after it is made.</p><p>When taking
+      an ASI, you have the choice of increasing dexterity or charisma.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  identifier: muridthrope
+  advancement:
+    - _id: CsqIxtnZLWEoqf0z
+      type: Size
+      configuration:
+        sizes:
+          - sm
+      value:
+        size: ''
+      level: 1
+      title: ''
+      hint: Your size is small.
+    - _id: Qq4QSN0DMLe2TTTM
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.races.Item.9crtjCom6tNoA0YW
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Racial Traits
+  movement:
+    burrow: null
+    climb: null
+    fly: null
+    swim: null
+    walk: 30
+    units: ft
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: ft
+    special: ''
+  type:
+    value: humanoid
+    subtype: meis
+    custom: ''
+effects: []
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    asi:
+      abilities:
+        - dex
+        - cha
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+sort: 0
+folder: CmYpR9KqNANzXEBx
+_key: '!items!tHKTCvmQ2x6dPSym'
+

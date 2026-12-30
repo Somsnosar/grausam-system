@@ -1,0 +1,102 @@
+_id: zVdoFfWAx3I6DNZa
+name: Scrofanthrope
+type: race
+img: icons/environment/people/commoner.webp
+system:
+  description:
+    value: >-
+      <p>'Demi' men. They are resembling both beast and man. Often deformed fur,
+      snout, and horn sprout from the cursed flesh of the Mëis. Their faces can
+      vary from resembling their respective breed to simply having a beast's
+      head. Should one be born to a noble family, it serves as an omen of their
+      disgrace. Perceived as wholly lesser than the common man, for blood of
+      wild beasts run in their veins. Human speech was not composed to be spoken
+      by a beast, and so language is difficult for these creatures, certain
+      pronunciations are impossible and speech has a distinct accent which is
+      often perceived as 'savage' or 'primal'.</p><hr /><p>An amalgamation
+      between a boar of some sort and a man. They are tall and heavy set, with
+      grotesque coarse fur and the head of a hog. Viewed as the most
+      undesirable, disgusting creatures.</p><p><strong>Speed.</strong> Your
+      walking speed is 35 ft.</p><p><strong>Size.</strong> Your size is
+      medium.</p><p><strong>Lifespan.</strong> Your lifespan is about 50
+      years.</p><h3>Gross Resilience</h3><p>For the purposes of increasing
+      maximum health, or recovering hitpoints, double your constitution
+      modifier. You are more susceptible to disease and infection.</p><p>When
+      taking an ASI, you have the choice of increasing strength or
+      constitution.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  identifier: scrofanthrope
+  advancement:
+    - _id: zbPzCI7XRzKGJKF2
+      type: Size
+      configuration:
+        sizes:
+          - med
+      value:
+        size: ''
+      level: 1
+      title: ''
+      hint: Your size is medium.
+    - _id: oW7e1o5iAbkaT5qD
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.races.Item.hmmJFfS3RXTHGAde
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Racial Traits
+  movement:
+    burrow: null
+    climb: null
+    fly: null
+    swim: null
+    walk: 35
+    units: ft
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: ft
+    special: ''
+  type:
+    value: humanoid
+    subtype: meis
+    custom: ''
+effects: []
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    asi:
+      abilities:
+        - str
+        - con
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+sort: 0
+folder: CmYpR9KqNANzXEBx
+_key: '!items!zVdoFfWAx3I6DNZa'
+

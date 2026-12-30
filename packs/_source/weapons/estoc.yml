@@ -51,8 +51,8 @@ system:
       denomination: 8
       bonus: ''
       types:
-      - piercing
-      - slashing
+        - piercing
+        - slashing
       custom:
         enabled: false
         formula: ''
@@ -68,8 +68,8 @@ system:
     dt: null
     conditions: ''
   properties:
-  - fin
-  - stn
+    - fin
+    - stn
   proficient: null
   type:
     value: martialM
@@ -163,3 +163,4 @@ _stats:
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
 _key: '!items!NEh031W7UQ4n3ihP'
+

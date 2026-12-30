@@ -51,7 +51,7 @@ system:
       denomination: 4
       bonus: ''
       types:
-      - slashing
+        - slashing
       custom:
         enabled: false
         formula: ''
@@ -67,10 +67,10 @@ system:
     dt: null
     conditions: ''
   properties:
-  - fin
-  - lgt
-  - rch
-  - tor
+    - fin
+    - lgt
+    - rch
+    - tor
   proficient: null
   type:
     value: martialM
@@ -164,3 +164,4 @@ _stats:
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
 _key: '!items!ZLoHXznqeDPpwR1T'
+

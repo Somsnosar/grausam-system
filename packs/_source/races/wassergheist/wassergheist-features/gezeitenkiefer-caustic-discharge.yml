@@ -1,0 +1,55 @@
+_id: jwwW2sBTpql1COtA
+name: Caustic Discharge
+ownership:
+  default: 0
+type: feat
+system:
+  description:
+    value: >-
+      <p>You cannot contract diseases via food, and you cannot contract maggots,
+      tapeworm, or dysentery. When consuming a day's worth of food, you gain one
+      use of this feature. As an action you may consume one use of this feature
+      to hock up a glob of acidic bile at a creature within 15 feet, where it
+      splashes in a 5 foot-radius Sphere. Each creature in that Sphere must
+      succeed on a Dexterity saving throw or take 1d8 Acid damage. You can hold
+      up to a maximum of 4 uses of this feature at a given time.</p><p>The
+      damage increases by 1d8 when you reach levels 5th level (2d8), 11th level
+      (3d8), and 17th level (4d8).</p><p>When taking an ASI, you have the choice
+      of increasing strength or constitution.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: race
+    subtype: ''
+  requirements: Gezeitenkiefer
+  properties: []
+  activities: {}
+  enchant: {}
+  prerequisites:
+    level: null
+  identifier: caustic-discharge
+flags: {}
+img: icons/magic/symbols/star-solid-gold.webp
+effects: []
+folder: Hfpq5PwfhkAYpb1a
+sort: 0
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!jwwW2sBTpql1COtA'
+

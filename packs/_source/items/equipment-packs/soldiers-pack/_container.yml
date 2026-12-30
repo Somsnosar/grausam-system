@@ -4,8 +4,9 @@ type: container
 img: icons/containers/bags/pack-leather-brown.webp
 system:
   description:
-    value: <p>A backpack holding a mess kit, a tinderbox, 15 days of rations, a waterskin
-      and a cherished keepsake. Also choose one gaming set.</p>
+    value: >-
+      <p>A backpack holding a mess kit, a tinderbox, 15 days of rations, a
+      waterskin and a cherished keepsake. Also choose one gaming set.</p>
     chat: ''
   source:
     custom: Grausam
@@ -55,3 +56,4 @@ _stats:
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
 _key: '!items!wF6xYTWZ8kfcGIKX'
+

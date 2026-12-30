@@ -1,0 +1,55 @@
+_id: fDl2fOcHg1SW0fJy
+name: Mighty Minnow
+ownership:
+  default: 0
+type: feat
+system:
+  description:
+    value: >-
+      <p>Whilst fully submerged in liquid, certain actions are
+      enhanced:</p><p><strong>Shove:</strong> When shoving a creature which is
+      also fully submerged in liquid and cannot breathe that liquid, that
+      creature immediately begins choking.</p><p><strong>Disengage:</strong>
+      When disengaging from within a creature's melee reach, you may make an
+      attack against that creature as a reaction.</p><p><strong>Dodge:</strong>
+      In addition to imposing disadvantage on incoming attacks until the start
+      of your next turn, also gain advantage on attacks made on your next
+      turn.</p><p>When taking an ASI, you have the choice of increasing wisdom
+      or dexterity.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: race
+    subtype: ''
+  requirements: Gezeitengnom
+  properties: []
+  activities: {}
+  enchant: {}
+  prerequisites:
+    level: null
+  identifier: mighty-minnow
+flags: {}
+img: icons/magic/symbols/star-solid-gold.webp
+effects: []
+folder: Hfpq5PwfhkAYpb1a
+sort: 0
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!fDl2fOcHg1SW0fJy'
+

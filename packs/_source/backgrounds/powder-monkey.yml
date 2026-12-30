@@ -1,13 +1,15 @@
 name: Powder Monkey
 type: background
-img: icons/equipment/chest/shirt-collared-brown.webp
+img: icons/environment/people/commoner.webp
 system:
   description:
-    value: <p>You are obsessed with the volatile substance that is black powder, and
-      the firearms it fuels.</p><hr /><p><strong>Skill Proficiencies:</strong> Acrobatics,
-      Sleight of Hand</p><p><strong>Tool Proficiencies:</strong> Tinker's Tools</p><p><strong>Languages:</strong>
-      One of your choice</p><p><strong>Equipment:</strong> A Burglar's Pack, a set
-      of common clothes, a tinderbox, and a pouch containing 5gp</p>
+    value: >-
+      <p>You are obsessed with the volatile substance that is black powder, and
+      the firearms it fuels.</p><hr /><p><strong>Skill Proficiencies:</strong>
+      Acrobatics, Sleight of Hand</p><p><strong>Tool Proficiencies:</strong>
+      Tinker's Tools</p><p><strong>Languages:</strong> One of your
+      choice</p><p><strong>Equipment:</strong> A Burglar's Pack, a set of common
+      clothes, a tinderbox, and a pouch containing 5gp</p>
     chat: ''
   source:
     custom: Grausam
@@ -16,75 +18,67 @@ system:
     license: ''
     rules: '2014'
   advancement:
-  - _id: 7D9hXVvkEpq5kVyq
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: true
-      grants:
-      - skills:acr
-      - skills:slt
-      - tool:art:tinker
-      choices: []
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: hzvuhHxptBSMecxO
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - languages:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  startingEquipment:
-  - type: AND
-    _id: R23Vcy570qTh5fN0
-    group: ''
-    sort: 100000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.xsB7Y2WI476kvOt4
-    _id: GQ94Esyc250RgaZo
-    group: R23Vcy570qTh5fN0
-    sort: 200000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.8RXjiddJ6VGyE7vB
-    _id: 2Q48leKmejWY2f73
-    group: R23Vcy570qTh5fN0
-    sort: 300000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.CG0LhGQtc3KOAeE1
-    _id: idQAgahWFKKzpDYx
-    group: R23Vcy570qTh5fN0
-    sort: 400000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
-    _id: udd0R6bIwHkp6pFL
-    group: R23Vcy570qTh5fN0
-    sort: 500000
-    requiresProficiency: false
-  - type: currency
-    count: 5
-    key: gp
-    _id: Le9Wz937HVnsbhG0
-    group: R23Vcy570qTh5fN0
-    sort: 600000
-    requiresProficiency: false
+    - _id: lm2TymcZgbWvR4JJ
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - skills:acr
+          - skills:slt
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: QUZuWGfk90CsThnF
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - tool:art:tinker
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: MeFsXoZSDfRWSC6h
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - languages:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: pSoOEw5wI3w0ZkXG
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.items.Item.xsB7Y2WI476kvOt4
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.8RXjiddJ6VGyE7vB
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.DNOSEAvF4Oh1DlWy
+            optional: false
+          - uuid: Compendium.dnd5e.backgrounds.Item.Tb9yOsNrCspmbYbX
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Starting Equipment
   identifier: powder-monkey
 effects: []
 folder: null
@@ -92,14 +86,15 @@ sort: 0
 ownership:
   default: 0
 flags: {}
-_id: XYdkqOm32BX80dcD
+_id: U7KY1UPBzUZgMWrs
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1798502400000
-  modifiedTime: 1798502400000
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
-_key: '!items!XYdkqOm32BX80dcD'
+_key: '!items!U7KY1UPBzUZgMWrs'
+

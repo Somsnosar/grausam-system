@@ -1,0 +1,49 @@
+_id: bOrLrbsEmthTwgKy
+name: Blank Slate
+ownership:
+  default: 0
+type: feat
+system:
+  description:
+    value: >-
+      <p>Any skills granted by background, class, etc. can be changed into any
+      other skills. If you gain proficiency in the same skill three times, it
+      becomes an expertise in said skill.</p><p>When taking an ASI, you have the
+      choice of increasing any attribute.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: race
+    subtype: ''
+  requirements: Häufom
+  properties: []
+  activities: {}
+  enchant: {}
+  prerequisites:
+    level: null
+  identifier: blank-slate
+flags: {}
+img: icons/magic/symbols/star-solid-gold.webp
+effects: []
+folder: Irjo9j9Lp0NF1WvE
+sort: 0
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!bOrLrbsEmthTwgKy'
+

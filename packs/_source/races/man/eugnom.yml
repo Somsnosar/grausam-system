@@ -1,0 +1,99 @@
+_id: azBdpcsL2kvcQfa4
+name: Eügnom
+type: race
+img: icons/environment/people/commoner.webp
+system:
+  description:
+    value: >-
+      <p>Men are of no particular impedance nor proponent genetic superiority,
+      for they are the believed base upon which others deviate or are lesser
+      than. With being the ideal of grell to reach oneness, the base nature of
+      man is perceived as closer to that ideal.</p><hr /><p>The lesser man.
+      Their faces are one of bent, squashed, or stretched and their intellect is
+      lesser as is their form. Usually delegated to meagre vocations such as
+      farmhands or foot soldiers, otherwise, preferred as Zwangsarbeit by the
+      Höherom. There are many Eügnom in Grausam, all which tend to congregate
+      amongst their specific villages and shun all
+      else.</p><p><strong>Speed.</strong> Your walking speed is 30
+      ft.</p><p><strong>Size.</strong> Your size is
+      medium.</p><p><strong>Lifespan.</strong> Your lifespan is about 30
+      years.</p><h3>Ragged and Diseased</h3><p>When gaining a level, increase HP
+      by 2. When under the effect of an infection, disease, or poison, you gain
+      an extra 1d4 poison damage added to your melee attacks.</p><p>When taking
+      an ASI, you have the choice of increasing strength or dexterity.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  identifier: eugnom
+  advancement:
+    - _id: HJTF6nwoHDNhi5fA
+      type: Size
+      configuration:
+        sizes:
+          - med
+      value:
+        size: ''
+      level: 1
+      title: ''
+      hint: Your size is medium.
+    - _id: BjvwMPEM50m8vrOa
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.races.Item.4npJTbyjjwrJ2ec8
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Racial Traits
+  movement:
+    burrow: null
+    climb: null
+    fly: null
+    swim: null
+    walk: 30
+    units: ft
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: ft
+    special: ''
+  type:
+    value: humanoid
+    subtype: man
+    custom: ''
+effects: []
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    asi:
+      abilities:
+        - str
+        - dex
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+sort: 0
+folder: d8vHCUZGFX4EYb8o
+_key: '!items!azBdpcsL2kvcQfa4'
+

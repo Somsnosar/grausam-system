@@ -1,13 +1,15 @@
 name: Pilgrim
 type: background
-img: icons/equipment/neck/pendant-bronze-gem-blue.webp
+img: icons/environment/people/commoner.webp
 system:
   description:
-    value: <p>You are a devout pilgrim to a certain church, to which you shall venture
-      across Hällirska to prove your faith.</p><hr /><p><strong>Skill Proficiencies:</strong>
-      Religion, Survival</p><p><strong>Tool Proficiencies:</strong> None</p><p><strong>Languages:</strong>
-      Two of your choice</p><p><strong>Equipment:</strong> A Priest's Pack, a holy
-      symbol (amulet), a set of traveler's clothes, and a pouch containing 10gp</p>
+    value: >-
+      <p>You are a devout pilgrim to a certain church, to which you shall
+      venture across Hällirska to prove your faith.</p><hr /><p><strong>Skill
+      Proficiencies:</strong> Religion, Survival</p><p><strong>Tool
+      Proficiencies:</strong> None</p><p><strong>Languages:</strong> Two of your
+      choice</p><p><strong>Equipment:</strong> A Priest's Pack, a holy symbol
+      (amulet), a set of traveler's clothes, and a pouch containing 10gp</p>
     chat: ''
   source:
     custom: Grausam
@@ -16,74 +18,55 @@ system:
     license: ''
     rules: '2014'
   advancement:
-  - _id: 59kSupYoxCmVwTIf
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: true
-      grants:
-      - skills:rel
-      - skills:sur
-      choices: []
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: gUxj6MEdsPVQnw5e
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 2
-        pool:
-        - languages:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  startingEquipment:
-  - type: AND
-    _id: j7as2Nre2i4CgmVx
-    group: ''
-    sort: 100000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.6BybWxK5GcEzqcOV
-    _id: QVYqTdvRdVdkD9jZ
-    group: j7as2Nre2i4CgmVx
-    sort: 200000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.paqlMjggWkBIAeCe
-    _id: Je8XspeXCTrheqkY
-    group: j7as2Nre2i4CgmVx
-    sort: 300000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT
-    _id: S40NXa3xbaF9rDLV
-    group: j7as2Nre2i4CgmVx
-    sort: 400000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
-    _id: PXiE3DRzlOMfgGfb
-    group: j7as2Nre2i4CgmVx
-    sort: 500000
-    requiresProficiency: false
-  - type: currency
-    count: 10
-    key: gp
-    _id: 3ieWjMZqdPck54tF
-    group: j7as2Nre2i4CgmVx
-    sort: 600000
-    requiresProficiency: false
+    - _id: 4XFqHJ30ZHG28j50
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - skills:rel
+          - skills:sur
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: IfUuN2RJciGU0w6a
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 2
+            pool:
+              - languages:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: ny5qDwBlBBJpFBZp
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.items.Item.6BybWxK5GcEzqcOV
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.paqlMjggWkBIAeCe
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT
+            optional: false
+          - uuid: Compendium.dnd5e.backgrounds.Item.tWNLmNbK7w71LZs1
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Starting Equipment
   identifier: pilgrim
 effects: []
 folder: null
@@ -91,14 +74,15 @@ sort: 0
 ownership:
   default: 0
 flags: {}
-_id: VZKMFoFj6rNwBoXj
+_id: la8EpGC2lNl6N97H
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1798502400000
-  modifiedTime: 1798502400000
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
-_key: '!items!VZKMFoFj6rNwBoXj'
+_key: '!items!la8EpGC2lNl6N97H'
+

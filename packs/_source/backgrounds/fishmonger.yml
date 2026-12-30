@@ -1,14 +1,16 @@
 name: Fishmonger
 type: background
-img: icons/equipment/chest/shirt-collared-brown.webp
+img: icons/environment/people/commoner.webp
 system:
   description:
-    value: <p>You are a butcher of the sea, chopping, deboning, and bleeding the catches
-      of your fishing men.</p><hr /><p><strong>Skill Proficiencies:</strong> Animal
-      Handling, Sleight of Hand</p><p><strong>Tool Proficiencies:</strong> Cook's
-      Tools</p><p><strong>Languages:</strong> One of your choice</p><p><strong>Equipment:</strong>
-      A Merchant's Scale, a set of common clothes, fishing tackle, a bucket, soap,
-      and 6gp</p>
+    value: >-
+      <p>You are a butcher of the sea, chopping, deboning, and bleeding the
+      catches of your fishing men.</p><hr /><p><strong>Skill
+      Proficiencies:</strong> Animal Handling, Sleight of
+      Hand</p><p><strong>Tool Proficiencies:</strong> Cook's
+      Tools</p><p><strong>Languages:</strong> One of your
+      choice</p><p><strong>Equipment:</strong> A Merchant's Scale, a set of
+      common clothes, fishing tackle, a bucket, soap, and 6gp</p>
     chat: ''
   source:
     custom: Grausam
@@ -17,82 +19,71 @@ system:
     license: ''
     rules: '2014'
   advancement:
-  - _id: AyXvwRsT7dFmzBeU
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: true
-      grants:
-      - skills:ani
-      - skills:slt
-      - tool:art:cook
-      choices: []
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: Joal1IUvI9pGFeHA
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - languages:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  startingEquipment:
-  - type: AND
-    _id: FbwAhiEvzM8Ws6Qo
-    group: ''
-    sort: 100000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.vJvb6fx3JVPmhG8x
-    _id: XvPM96MDJHbw8ei5
-    group: FbwAhiEvzM8Ws6Qo
-    sort: 200000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.8RXjiddJ6VGyE7vB
-    _id: XHHZUZm8FXtjLOdy
-    group: FbwAhiEvzM8Ws6Qo
-    sort: 300000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.hOzuSDqmOIOx8z3Z
-    _id: 09JL5dvGl7xbjZYU
-    group: FbwAhiEvzM8Ws6Qo
-    sort: 400000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.mQVYcHmMSoCUnBnM
-    _id: md0Az5zPdr8WWelH
-    group: FbwAhiEvzM8Ws6Qo
-    sort: 500000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.sJ9gfQnz2jdT6GAB
-    _id: TxgDOcqSpJMTTtBv
-    group: FbwAhiEvzM8Ws6Qo
-    sort: 600000
-    requiresProficiency: false
-  - type: currency
-    count: 6
-    key: gp
-    _id: DYh6o29yn1UE1pLr
-    group: FbwAhiEvzM8Ws6Qo
-    sort: 700000
-    requiresProficiency: false
+    - _id: QqxPBqR68I7zkrsc
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - skills:ani
+          - skills:slt
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: wfSOIj4gGQ1GHkZh
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - tool:art:cook
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: WVN9sjejGGDwYTvn
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - languages:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: cOhi4pNe1pkoxLGd
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.items.Item.vJvb6fx3JVPmhG8x
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.8RXjiddJ6VGyE7vB
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.hOzuSDqmOIOx8z3Z
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.mQVYcHmMSoCUnBnM
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.REBWkTKe6lJaIkpn
+            optional: false
+          - uuid: Compendium.dnd5e.backgrounds.Item.FmqXIesVhQ1bhQEt
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Starting Equipment
   identifier: fishmonger
 effects: []
 folder: null
@@ -100,14 +91,15 @@ sort: 0
 ownership:
   default: 0
 flags: {}
-_id: GDUKwoXyzX7BnqkF
+_id: txatywQrxU3xy0eM
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1798502400000
-  modifiedTime: 1798502400000
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
-_key: '!items!GDUKwoXyzX7BnqkF'
+_key: '!items!txatywQrxU3xy0eM'
+

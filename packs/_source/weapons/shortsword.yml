@@ -51,9 +51,9 @@ system:
       denomination: 6
       bonus: ''
       types:
-      - slashing
-      - piercing
-      - bludgeoning
+        - slashing
+        - piercing
+        - bludgeoning
       custom:
         enabled: false
         formula: ''
@@ -69,8 +69,8 @@ system:
     dt: null
     conditions: ''
   properties:
-  - fin
-  - stn
+    - fin
+    - stn
   proficient: null
   type:
     value: simpleM
@@ -164,3 +164,4 @@ _stats:
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
 _key: '!items!KvEhYphWOq21rmJB'
+

@@ -1,4 +1,4 @@
-name: "King's Evil"
+name: King's Evil
 type: feat
 _id: diskingsevil0000
 img: systems/dnd5e/icons/svg/statuses/diseased.svg
@@ -8,10 +8,15 @@ system:
     value: disease
     subtype: ''
   description:
-    value: "<p>Hard black scab-masses grow in clusters inside your neck. While mildly painful and grotesque at worst, this ail is viewed as a sign of rampant curse within a man, thus providing reason for execution. This disease is curable only by the touch of a legitimate monarch.</p>"
+    value: >-
+      <p>Hard black scab-masses grow in clusters inside your neck. While mildly
+      painful and grotesque at worst, this ail is viewed as a sign of rampant
+      curse within a man, thus providing reason for execution. This disease is
+      curable only by the touch of a legitimate monarch.</p>
     chat: ''
 effects: []
 folder: null
 sort: 0
 flags: {}
 _key: '!items!diskingsevil0000'
+

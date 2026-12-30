@@ -1,0 +1,47 @@
+_id: rf1I5KTBMxuMTbLu
+name: Shaped Glass
+ownership:
+  default: 0
+type: feat
+system:
+  description:
+    value: >-
+      <p>You cannot utilize dismemberment.</p><p>When taking an ASI, you can
+      increase Dexterity. The first ASI you take grants you one Insight.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: race
+    subtype: ''
+  requirements: Heidnischsäftelehre
+  properties: []
+  activities: {}
+  enchant: {}
+  prerequisites:
+    level: null
+  identifier: shaped-glass
+flags: {}
+img: icons/magic/symbols/star-solid-gold.webp
+effects: []
+folder: ARe2EJN3swTpuEl9
+sort: 0
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!rf1I5KTBMxuMTbLu'
+

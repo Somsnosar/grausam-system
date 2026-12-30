@@ -1,0 +1,49 @@
+_id: hSMhRORzMM1uOXJE
+name: Burden of the Carrier
+ownership:
+  default: 0
+type: feat
+system:
+  description:
+    value: >-
+      <p>For every 5lbs a weapon you are proficient in, and are holding weighs,
+      deal an additional 1 bludgeoning damage when making damage rolls with said
+      weapon.</p><p>When taking an ASI, you can increase strength or
+      constitution.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: race
+    subtype: ''
+  requirements: Großziege (Gul)
+  properties: []
+  activities: {}
+  enchant: {}
+  prerequisites:
+    level: null
+  identifier: burden-of-the-carrier
+flags: {}
+img: icons/magic/symbols/star-solid-gold.webp
+effects: []
+folder: 6JpI1GOJG0ZUECN6
+sort: 0
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!hSMhRORzMM1uOXJE'
+

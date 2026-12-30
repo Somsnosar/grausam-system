@@ -1,14 +1,16 @@
 name: Charlatan
 type: background
-img: icons/equipment/head/crown-feather-brown.webp
+img: icons/environment/people/commoner.webp
 system:
   description:
-    value: <p>You are a cunning charlatan, taking advantage of men's beliefs, ignorant
-      to your deception.</p><hr /><p><strong>Skill Proficiencies:</strong> Religion,
-      Sleight of Hand</p><p><strong>Tool Proficiencies:</strong> Disguise Kit, Forgery
-      Kit</p><p><strong>Languages:</strong> Two of your choice</p><p><strong>Equipment:</strong>
-      A set of fine clothes, a set of costume clothes, a disguise kit, and a pouch
-      containing 25gp</p>
+    value: >-
+      <p>You are a cunning charlatan, taking advantage of men's beliefs,
+      ignorant to your deception.</p><hr /><p><strong>Skill
+      Proficiencies:</strong> Religion, Sleight of Hand</p><p><strong>Tool
+      Proficiencies:</strong> Disguise Kit, Forgery
+      Kit</p><p><strong>Languages:</strong> Two of your
+      choice</p><p><strong>Equipment:</strong> A set of fine clothes, a set of
+      costume clothes, a disguise kit, and a pouch containing 25gp</p>
     chat: ''
   source:
     custom: Grausam
@@ -17,76 +19,68 @@ system:
     license: ''
     rules: '2014'
   advancement:
-  - _id: MdG9d3HadnJ1kqHV
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: true
-      grants:
-      - skills:rel
-      - skills:slt
-      - tool:disg
-      - tool:forg
-      choices: []
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: erBRbogf3mOAf04P
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 2
-        pool:
-        - languages:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  startingEquipment:
-  - type: AND
-    _id: 6S9zyQHqkCiDzjTw
-    group: ''
-    sort: 100000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.FqFmdzIBUSxFKKfi
-    _id: xAEBWSni0a2YQxzL
-    group: 6S9zyQHqkCiDzjTw
-    sort: 200000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.ug9bTGmTTEN7JwmP
-    _id: XgaIQIT1aNMPX0zU
-    group: 6S9zyQHqkCiDzjTw
-    sort: 300000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.kj5DNiBKasYWyuj6
-    _id: XXx4kPjUBfc8kRuc
-    group: 6S9zyQHqkCiDzjTw
-    sort: 400000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
-    _id: ctTcIvuZy3UmWnzN
-    group: 6S9zyQHqkCiDzjTw
-    sort: 500000
-    requiresProficiency: false
-  - type: currency
-    count: 25
-    key: gp
-    _id: 4ngN87HgnZecGiqh
-    group: 6S9zyQHqkCiDzjTw
-    sort: 600000
-    requiresProficiency: false
+    - _id: W1IGvIRfpKnlLgZ9
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - skills:rel
+          - skills:slt
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: WnJVnbNou21Wqpki
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - tool:disg
+          - tool:forg
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: zo6S7AEcudDu4GaU
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 2
+            pool:
+              - languages:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: Q4P6T0BrRNlBEuL2
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.items.Item.3OXueEpvDDCVfGFA
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.E2h6sEe6FU2tnU96
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.IBhDAr7WkhWPYLVn
+            optional: false
+          - uuid: Compendium.dnd5e.backgrounds.Item.Clt0B0kr77CpdgTT
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Starting Equipment
   identifier: charlatan
 effects: []
 folder: null
@@ -94,14 +88,15 @@ sort: 0
 ownership:
   default: 0
 flags: {}
-_id: dPwoqwrFvDlVhrNY
+_id: 5xZ0mBlwXdZlYNBj
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1798502400000
-  modifiedTime: 1798502400000
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
-_key: '!items!dPwoqwrFvDlVhrNY'
+_key: '!items!5xZ0mBlwXdZlYNBj'
+

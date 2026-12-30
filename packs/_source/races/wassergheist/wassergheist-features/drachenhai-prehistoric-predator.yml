@@ -1,0 +1,50 @@
+_id: qSe06cl02Q7kQHNr
+name: Prehistoric Predator
+ownership:
+  default: 0
+type: feat
+system:
+  description:
+    value: >-
+      <p>You have advantage on all saving throws, ability checks, and attacks
+      made using the Strength and Constitution attributes.</p><p>You do not
+      benefit from restless rests or short rests whilst outside the hadal
+      Wachsea.</p><p>When taking an ASI, you have the choice of increasing
+      strength or constitution.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: race
+    subtype: ''
+  requirements: Drachenhai
+  properties: []
+  activities: {}
+  enchant: {}
+  prerequisites:
+    level: null
+  identifier: prehistoric-predator
+flags: {}
+img: icons/magic/symbols/star-solid-gold.webp
+effects: []
+folder: Hfpq5PwfhkAYpb1a
+sort: 0
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!qSe06cl02Q7kQHNr'
+

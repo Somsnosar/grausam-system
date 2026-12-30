@@ -1,0 +1,113 @@
+_id: nCoCPUCrZRRJNWgA
+name: Verkaufziege (Tal)
+type: race
+img: icons/environment/people/commoner.webp
+system:
+  description:
+    value: >-
+      <p>The Gräusambewohner are a people of, generally, incredibly agile,
+      goat-like bipeds who generally group into subterranean tribes which do not
+      interact with the society of man. They are the chosen people of the
+      sprawling ancient, Psilofyr, and represent it within the Grell.
+      Gräusambewohner is the name given to them by the Church of the Good
+      Chalice, though they call each other 'Pan'. They will be referred to as
+      pan within this document, due to the ease of transcription. Their language
+      is suited only for their specific phenom, and thus is impossible to
+      achieve fluency in as a common man, though inversely, common languages are
+      likewise difficult for pan. They will speak with a distinctive 'pan'
+      accent, which is characterized by prolonged "ss" and "eh" sounds, as well
+      as propensity to 'roll' 'r' and 'la' sounds. This is not such a noticeable
+      quirk in romance-era languages, such as Wozlan, thus the believed
+      connection to why many surface-pan persist within Sanalund.</p><hr /><p>An
+      uncommon form of pan, yet often mistaken for Tun by man, and even by
+      fellow pan. Denominated 'Verkaufziege', Tal are seen acting primarily as
+      merchants, traders, or even swindlers in most observations. They are, in
+      reality, a form of pan blessed be by Psilofyr, of status akin to Vaunnt.
+      This can be seen in a light similar to powerful merchants of the surface
+      possessing power in the priesthood or council, though the nature is surely
+      different. That is due to the Tal possessing the secondary capability of
+      the sprawling ancient, the propensity to choose the right pathway in a
+      labyrinth with myriad paths.</p><p><strong>Speed.</strong> Your walking
+      speed is 25 ft.</p><p><strong>Size.</strong> Your size is
+      medium.</p><p><strong>Lifespan.</strong> Your lifespan is about 250
+      years.</p><h3>Physarum Seher</h3><p>Once per long rest, you may choose the
+      correct pathway, and select an outcome of a random event with a
+      single-word prophecy chosen from the following 7 words. The effect and
+      allowed circumstances are within the GM's
+      discretion.</p><ol><li>Lucrative</li><li>Smooth</li><li>Rough</li><li>Hapless</li><li>Unpredictable</li><li>Overlong</li><li>Transient</li></ol><p>When
+      taking an ASI, you must increase charisma.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  identifier: verkaufziege-tal
+  advancement:
+    - _id: Ipk1xUoOlMwRHFmN
+      type: Size
+      configuration:
+        sizes:
+          - med
+      value:
+        size: ''
+      level: 1
+      title: ''
+      hint: Your size is medium.
+    - _id: II2ZAGoCjAZRxJP4
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.races.Item.ZXr1Ldmu6fdRpzRd
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Racial Traits
+  movement:
+    burrow: null
+    climb: null
+    fly: null
+    swim: null
+    walk: 25
+    units: ft
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: ft
+    special: ''
+  type:
+    value: humanoid
+    subtype: pan
+    custom: ''
+effects: []
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    asi:
+      abilities:
+        - cha
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+sort: 0
+folder: EclRbxW2jo6hieFZ
+_key: '!items!nCoCPUCrZRRJNWgA'
+

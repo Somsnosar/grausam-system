@@ -180,7 +180,7 @@ export default class RaceData extends ItemDataModel.mixin(AdvancementTemplate, I
     if ( dnd5e.settings.rulesVersion === "legacy" ) return [
       { type: "AbilityScoreImprovement" },
       { type: "Size" },
-      { type: "Trait", configuration: { grants: ["languages:standard:common"] } }
+      { type: "Trait", configuration: { grants: ["languages:common"] } }
     ];
 
     return [{ type: "Size" }];

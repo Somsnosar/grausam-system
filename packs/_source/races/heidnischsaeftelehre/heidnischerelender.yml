@@ -1,0 +1,106 @@
+_id: fUyfeP3H1ngMqkX7
+name: Heidnischerelender
+type: race
+img: icons/environment/people/commoner.webp
+system:
+  description:
+    value: >-
+      <p>Heidnischsäftelehre are creatures resembling rather thin, pale men.
+      Their skin is white, but they bear black markings often near the lips and
+      eyes, granting them a horroresque appearance. Being sensitive to sunlight,
+      they often wear dark clothing, often cloaks covering most of their bodies,
+      as well as only emerging at night. They possess meek constitutions despite
+      often being physically strong.</p><hr /><p>Occasionally, certain
+      Heidnischsäftelehre may be born with exceptionally frail bones, leaving
+      their thin infantile skulls vulnerable to insertions from beyond. When
+      matured, such cosmic influences will have molded the brain into squirming
+      spirals most credulous to the Glyphs of
+      Anselm.</p><p><strong>Speed.</strong> Your walking speed is 35
+      ft.</p><p><strong>Size.</strong> Your size is
+      medium.</p><p><strong>Lifespan.</strong> Your lifespan is about 25
+      years.</p><h3>Anselmic Bridge</h3><p>When evoking a glyph, roll 1d20. If
+      the result is 15 or above, you do not consume a glyph slot.</p><p>You can
+      perceive and learn glyphs which require more glyph slots than you
+      possess.</p><h3>Brain Damage</h3><p>All levels of insanity gained are
+      permanent.</p><p>Insanity no longer reduces your Wisdom attribute
+      score.</p><p>When taking an ASI, you can increase Wisdom. The first ASI
+      you take grants you one Insight.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  identifier: heidnischerelender
+  advancement:
+    - _id: a0tjJovLwaGOSJ7B
+      type: Size
+      configuration:
+        sizes:
+          - med
+      value:
+        size: ''
+      level: 1
+      title: ''
+      hint: Your size is medium.
+    - _id: aMpX3bop607YScil
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.races.Item.u6K4Pawfrbi10gZW
+            optional: false
+          - uuid: Compendium.dnd5e.races.Item.MIAjdK8PYpBKKW2j
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Racial Traits
+  movement:
+    burrow: null
+    climb: null
+    fly: null
+    swim: null
+    walk: 35
+    units: ft
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: ft
+    special: ''
+  type:
+    value: humanoid
+    subtype: heidnischsaeftelehre
+    custom: ''
+effects: []
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    asi:
+      abilities:
+        - wis
+      bonus:
+        ins: 1
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+sort: 0
+folder: YS25sFhg1IoasCKo
+_key: '!items!fUyfeP3H1ngMqkX7'
+

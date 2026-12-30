@@ -1,14 +1,16 @@
 name: Logistician
 type: background
-img: icons/tools/hand/scale-balances-merchant-brown.webp
+img: icons/environment/people/commoner.webp
 system:
   description:
-    value: <p>You are proficient in the fields of geometry and strategy, using both
-      to conduct both battle and civil affairs to your whims.</p><hr /><p><strong>Skill
-      Proficiencies:</strong> Investigation, Perception</p><p><strong>Tool Proficiencies:</strong>
-      Any gaming set of your choice</p><p><strong>Languages:</strong> One of your
-      choice</p><p><strong>Equipment:</strong> A Diplomat's Pack, a merchant's scale,
-      a set of fine clothes, and a pouch containing 25gp</p>
+    value: >-
+      <p>You are proficient in the fields of geometry and strategy, using both
+      to conduct both battle and civil affairs to your whims.</p><hr
+      /><p><strong>Skill Proficiencies:</strong> Investigation,
+      Perception</p><p><strong>Tool Proficiencies:</strong> Any gaming set of
+      your choice</p><p><strong>Languages:</strong> One of your
+      choice</p><p><strong>Equipment:</strong> A Diplomat's Pack, a merchant's
+      scale, a set of fine clothes, and a pouch containing 25gp</p>
     chat: ''
   source:
     custom: Grausam
@@ -17,88 +19,69 @@ system:
     license: ''
     rules: '2014'
   advancement:
-  - _id: Sxkj1MWTJOAt5KNp
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: true
-      grants:
-      - skills:inv
-      - skills:prc
-      choices: []
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: L7Q8m5ESQEIgTfd7
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - tool:game:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: 9MEKmWxHXoMaHveb
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - languages:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  startingEquipment:
-  - type: AND
-    _id: Gkfsdf86cXyPcGRB
-    group: ''
-    sort: 100000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.Qy2aRjl4iQ8EmaT5
-    _id: oqBHDLkeD3rtReHS
-    group: Gkfsdf86cXyPcGRB
-    sort: 200000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.vJvb6fx3JVPmhG8x
-    _id: a0tGxQ0IYvWrxaAl
-    group: Gkfsdf86cXyPcGRB
-    sort: 300000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.FqFmdzIBUSxFKKfi
-    _id: N50tAJK0nhpvnvz2
-    group: Gkfsdf86cXyPcGRB
-    sort: 400000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
-    _id: hOXyR0MfVS9WlMPP
-    group: Gkfsdf86cXyPcGRB
-    sort: 500000
-    requiresProficiency: false
-  - type: currency
-    count: 25
-    key: gp
-    _id: ylhzBFylAPPS8DME
-    group: Gkfsdf86cXyPcGRB
-    sort: 600000
-    requiresProficiency: false
+    - _id: jD8FIAi6M39tMMOJ
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - skills:inv
+          - skills:prc
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: psujF4DHwmk3nEaI
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - tool:game:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: CYbj1WM2RNrwI6Il
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - languages:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: 4siiqxNqNx5FVYZw
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.items.Item.Qy2aRjl4iQ8EmaT5
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.vJvb6fx3JVPmhG8x
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.3OXueEpvDDCVfGFA
+            optional: false
+          - uuid: Compendium.dnd5e.backgrounds.Item.Clt0B0kr77CpdgTT
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Starting Equipment
   identifier: logistician
 effects: []
 folder: null
@@ -106,14 +89,15 @@ sort: 0
 ownership:
   default: 0
 flags: {}
-_id: f295ujm1YK5789FW
+_id: urspPdX5M3OOAqIN
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1798502400000
-  modifiedTime: 1798502400000
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
-_key: '!items!f295ujm1YK5789FW'
+_key: '!items!urspPdX5M3OOAqIN'
+

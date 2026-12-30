@@ -1,0 +1,142 @@
+_id: FKzXpymsWvKm5JcX
+name: Unrechtom
+type: race
+img: icons/environment/people/commoner.webp
+system:
+  description:
+    value: >-
+      <p>Men are of no particular impedance nor proponent genetic superiority,
+      for they are the believed base upon which others deviate or are lesser
+      than. With being the ideal of grell to reach oneness, the base nature of
+      man is perceived as closer to that ideal.</p><hr /><p>The mangled and
+      disfigured man. Those born unrechtom are the smallest of the man-dregs,
+      disgusting freakish creatures which ought not to be called men to begin
+      with. If exists a thing of worth about the unrecht, it may be their
+      bizarre forms are of such preposterousness that it evokes laughter in
+      those of even a copper's worth.</p><p><strong>Speed.</strong> Your speed
+      varies.</p><p><strong>Size.</strong> Your size is either small, medium, or
+      large.</p><p><strong>Lifespan.</strong> Your lifespan is about 25
+      years.</p><h3>Disgusting Deformity</h3><p>You may choose for your size to
+      be small, medium, or large. In addition, you may choose to take one of the
+      deformity types listed below.</p><h3>Deformity</h3><p>You may choose one
+      of the following deformity types.</p><h4>Head Deformity</h4><p>Your head
+      bears a disgusting deformity, whether it be a third eye, an awful face, or
+      even a twinned head.</p><p>Your speed is 25ft.</p><p>Whenever you force a
+      creature to make a saving throw during your turn, you can use your
+      reaction to impose disadvantage on that roll. You may use this feature a
+      number of times equal to your proficiency bonus, and may only affect a
+      given creature once per day with this feature.</p><p>When taking an ASI,
+      you have the choice of increasing intelligence, wisdom, or
+      charisma.</p><h4>Appendage Deformity</h4><p>Your appendages bear a
+      horrible deformity, whether it be another set of fingers or toes, a lack
+      thereof, or even a third arm.</p><p>Your speed is 35ft.</p><p>Whilst
+      wielding an unconventional or improvised weapon, you have advantage on
+      intimidation checks &amp; checks to resist being frightened.</p><p>When
+      forced to take a dismemberment, you may instead choose to lose your
+      deformity. A dismembered deformity does not count towards the
+      dismemberment cap.</p><p>When taking an ASI, you have the choice of
+      increasing strength or dexterity.</p><h4>Body Deformity</h4><p>You are
+      horribly deformed, perhaps appearing near split in Twain, possessing a
+      second spine, or the like.</p><p>Your speed is 30ft.</p><p>Damage
+      inflicted upon you by a creature you can see or otherwise perceive is
+      reduced by an amount equal to your proficiency bonus. Damage reduced in
+      this way cannot be reduced below 1.</p><p>When taking an ASI, you have the
+      choice of increasing strength or constitution.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  identifier: unrechtom
+  advancement:
+    - _id: pTwBlEtBUyPybTzu
+      type: Size
+      configuration:
+        sizes:
+          - sm
+          - med
+          - lg
+      value:
+        size: ''
+      level: 1
+      title: ''
+      hint: Your size is either small, medium, or large.
+    - _id: EdpRBCHup8xWHQpQ
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.races.Item.573gqNDM2MzQvxDM
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Racial Traits
+    - _id: 3NqApPWUoi7asVXB
+      type: ItemChoice
+      configuration:
+        choices:
+          '1':
+            count: 1
+            replacement: false
+        allowDrops: false
+        type: feat
+        pool:
+          - uuid: Compendium.dnd5e.races.Item.0UZR5m7dqhLcNR6T
+          - uuid: Compendium.dnd5e.races.Item.9IbrIVyk8KRbZa4p
+          - uuid: Compendium.dnd5e.races.Item.kHBX08pfQeLLr57t
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+        restriction:
+          type: ''
+          subtype: ''
+      value: {}
+      level: 1
+      title: Deformity
+  movement:
+    burrow: null
+    climb: null
+    fly: null
+    swim: null
+    walk: 30
+    units: ft
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: ft
+    special: ''
+  type:
+    value: humanoid
+    subtype: man
+    custom: ''
+effects: []
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+sort: 0
+folder: d8vHCUZGFX4EYb8o
+_key: '!items!FKzXpymsWvKm5JcX'
+

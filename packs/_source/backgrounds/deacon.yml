@@ -1,15 +1,17 @@
 name: Deacon
 type: background
-img: icons/sundries/books/book-symbol-triangle-silver-brown.webp
+img: icons/environment/people/commoner.webp
 system:
   description:
-    value: <p>You are a deacon in solumn service to a specific church, accomplishing
-      your duties in good faith.</p><hr /><p><strong>Skill Proficiencies:</strong>
-      Religion, Arcana</p><p><strong>Tool Proficiencies:</strong> Any one musical
-      instrument or gaming set of your choice</p><p><strong>Languages:</strong> One
-      of Famen, Maret, Celsissime or Sky Script and one other language of your choice</p><p><strong>Equipment:</strong>
-      A Priest's Pack, a spellbook, a holy symbol (reliquary), and a pouch containing
-      10gp</p>
+    value: >-
+      <p>You are a deacon in solemn service to a specific church, accomplishing
+      your duties in good faith.</p><hr /><p><strong>Skill
+      Proficiencies:</strong> Religion, Arcana</p><p><strong>Tool
+      Proficiencies:</strong> Any one musical instrument or gaming set of your
+      choice</p><p><strong>Languages:</strong> One of Famen, Maret, Celsissime
+      or Sky Script and one other language of your
+      choice</p><p><strong>Equipment:</strong> A Priest's Pack, a spellbook, a
+      holy symbol (reliquary), and a pouch containing 10gp</p>
     chat: ''
   source:
     custom: Grausam
@@ -18,106 +20,76 @@ system:
     license: ''
     rules: '2014'
   advancement:
-  - _id: KzRZyroAGVQq48zQ
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: true
-      grants:
-      - skills:rel
-      - skills:arc
-      choices: []
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: vPuotsIJ3umxNVI3
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - tool:music:*
-        - tool:game:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: KVGPfFXvPGFKSmHA
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - languages:standard:famen
-        - languages:standard:maret
-        - languages:standard:celsissime
-        - languages:standard:skyscript
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: ELXNkDxySkYkBTOI
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - languages:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  startingEquipment:
-  - type: AND
-    _id: oZmw3LpoInvA0TJs
-    group: ''
-    sort: 100000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.6BybWxK5GcEzqcOV
-    _id: FVqClwN3HhHPrchQ
-    group: oZmw3LpoInvA0TJs
-    sort: 200000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.LBajgahniRJbAgDr
-    _id: bRu7nG2bjY7ei1ny
-    group: oZmw3LpoInvA0TJs
-    sort: 300000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.gP1URGq3kVIIFHJ7
-    _id: 8TwpqKUCNb7T3ydZ
-    group: oZmw3LpoInvA0TJs
-    sort: 400000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
-    _id: Yvi37yebUT0c3lOe
-    group: oZmw3LpoInvA0TJs
-    sort: 500000
-    requiresProficiency: false
-  - type: currency
-    count: 10
-    key: gp
-    _id: ivQ3Qh0YilQmPZEg
-    group: oZmw3LpoInvA0TJs
-    sort: 600000
-    requiresProficiency: false
+    - _id: Rks9mrmyDLWRT8AK
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - skills:rel
+          - skills:arc
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: ZjG6R47Wt1CBsgCP
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - tool:music:*
+              - tool:game:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: gNgYHWuMVv06LjYs
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - languages:famen
+              - languages:maret
+              - languages:celsissime
+              - languages:skyscript
+          - count: 1
+            pool:
+              - languages:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: lDARplU0mSG1zx4o
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.items.Item.6BybWxK5GcEzqcOV
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.LBajgahniRJbAgDr
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.gP1URGq3kVIIFHJ7
+            optional: false
+          - uuid: Compendium.dnd5e.backgrounds.Item.tWNLmNbK7w71LZs1
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Starting Equipment
   identifier: deacon
 effects: []
 folder: null
@@ -125,14 +97,15 @@ sort: 0
 ownership:
   default: 0
 flags: {}
-_id: XJ9wT6cIKVx4i0LJ
+_id: YtyFmBxXxSlAZRg2
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1798502400000
-  modifiedTime: 1798502400000
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
-_key: '!items!XJ9wT6cIKVx4i0LJ'
+_key: '!items!YtyFmBxXxSlAZRg2'
+

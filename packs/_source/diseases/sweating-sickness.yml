@@ -1,4 +1,4 @@
-name: "Sweating Sickness"
+name: Sweating Sickness
 type: feat
 _id: dissweatingsickn
 img: systems/dnd5e/icons/svg/statuses/diseased.svg
@@ -8,10 +8,16 @@ system:
     value: disease
     subtype: ''
   description:
-    value: "<p>You do not feel any adverse effects until 1d6 weeks after contracting the disease. At that time, you will be paralyzed and begin profusely sweating and seizing aggressively for 1 hour. If you take damage during this hour, you immediately die, otherwise you are cured of the sweating sickness.</p>"
+    value: >-
+      <p>You do not feel any adverse effects until 1d6 weeks after contracting
+      the disease. At that time, you will be paralyzed and begin profusely
+      sweating and seizing aggressively for 1 hour. If you take damage during
+      this hour, you immediately die, otherwise you are cured of the sweating
+      sickness.</p>
     chat: ''
 effects: []
 folder: null
 sort: 0
 flags: {}
 _key: '!items!dissweatingsickn'
+

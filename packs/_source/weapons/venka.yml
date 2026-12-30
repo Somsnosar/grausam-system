@@ -51,7 +51,7 @@ system:
       denomination: 6
       bonus: ''
       types:
-      - slashing
+        - slashing
       custom:
         enabled: false
         formula: ''
@@ -67,9 +67,9 @@ system:
     dt: null
     conditions: ''
   properties:
-  - fin
-  - two
-  - unc
+    - fin
+    - two
+    - unc
   proficient: null
   type:
     value: martialM
@@ -163,3 +163,4 @@ _stats:
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
 _key: '!items!FUUYN5s04IaYKxXS'
+

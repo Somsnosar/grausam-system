@@ -1,0 +1,112 @@
+_id: goYEFJmXa9t5ydbl
+name: Koteleiten
+type: race
+img: icons/environment/people/commoner.webp
+system:
+  description:
+    value: >-
+      <p>…Wassergheist speak the tongues of man with the tongue of a fish,
+      humiliating beyond compare. Such foolish creatures to grasp at the
+      coattails of civility with webbed and wetted graspers. The Wassergheist
+      dredge through the mires and rivers of the midlands, and flipper about the
+      vast seas and lakes. Though rather dull and whimsical in nature, the
+      wisdom of these hermits is said to leave lasting thoughts in one's mind.
+      Some find it absurd to share in literacy with what appears similar to the
+      contents of a Lindport trawling catch, though rumors whisper endlessly
+      about the true purpose of these seldom gazed upon creatures.</p><hr
+      /><p>Naval crews upon the great blood-dark seas peer across the horizons,
+      straining to sight a prize sea-hog. The Koteleiten at his rickety
+      war-machine helm, decks teeming with the starving maws twitching at their
+      sword hands. This brined admiral stroking upon his mutton-chop fin rays,
+      and a taking an unhurried draw of his wetted humidor. The Koteleiten is a
+      steadfast helmsman, and a gregarious mouth for the seabound Wassergheist.
+      A congregation of the Wassergheist without one to lead is simply a
+      devouring swarm, but one with… is a voracious
+      corsair.</p><p><strong>Speed.</strong> Your walking speed is 25 ft. Your
+      swimming speed is 25 ft.</p><p><strong>Size.</strong> Your size is
+      medium.</p><p><strong>Lifespan.</strong> Your lifespan is about 45
+      years.</p><h3>Water Breathing</h3><p>Wassergheist can breathe whilst fully
+      submerged in water or another breathable liquid (as defined by the
+      GM).</p><h3>Brined Admiral</h3><p>The armor class &amp; crew size of
+      vehicles captained by you increases by an amount equal to your charisma
+      modifier.</p><p>You gain expertise in either Vehicles (Water) or Vehicles
+      (Land).</p><p>When taking an ASI, you have the choice of increasing
+      charisma or dexterity.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  identifier: koteleiten
+  advancement:
+    - _id: 740NEPt162wCG5Ak
+      type: Size
+      configuration:
+        sizes:
+          - med
+      value:
+        size: ''
+      level: 1
+      title: ''
+      hint: Your size is medium.
+    - _id: Gk5aKQYGvFQV5qXl
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.races.Item.QqEev3rgYVNWgupj
+            optional: false
+          - uuid: Compendium.dnd5e.races.Item.c9lVUHC8rHcrzSFj
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Racial Traits
+  movement:
+    burrow: null
+    climb: null
+    fly: null
+    swim: 25
+    walk: 25
+    units: ft
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: ft
+    special: ''
+  type:
+    value: humanoid
+    subtype: wassergheist
+    custom: ''
+effects: []
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    asi:
+      abilities:
+        - cha
+        - dex
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+sort: 0
+folder: nC66fwYugdTEjCvH
+_key: '!items!goYEFJmXa9t5ydbl'
+

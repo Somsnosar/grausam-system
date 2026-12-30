@@ -1,4 +1,4 @@
-name: "Fire of St. Vikernes"
+name: Fire of St. Vikernes
 type: feat
 _id: disfireofstviker
 img: systems/dnd5e/icons/svg/statuses/diseased.svg
@@ -8,10 +8,14 @@ system:
     value: disease
     subtype: ''
   description:
-    value: "<p>Bright red boils form across your body. When taking damage, a boil pops and deals damage equal to one of your hit-die to you and all creatures within 5ft of you.</p>"
+    value: >-
+      <p>Bright red boils form across your body. When taking damage, a boil pops
+      and deals damage equal to one of your hit-die to you and all creatures
+      within 5ft of you.</p>
     chat: ''
 effects: []
 folder: null
 sort: 0
 flags: {}
 _key: '!items!disfireofstviker'
+

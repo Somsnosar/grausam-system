@@ -1,4 +1,4 @@
-name: "Water Elf's Plague"
+name: Water Elf's Plague
 type: feat
 _id: diswaterelfsplag
 img: systems/dnd5e/icons/svg/statuses/diseased.svg
@@ -8,10 +8,15 @@ system:
     value: disease
     subtype: ''
   description:
-    value: "<p>Malicious elves cause your eyes and lungs to swell with water, as well as your nails to become black, a sign of foul magicks. You will occasionally (see occasional effects) suffer bouts of suffocation lasting 1d10 minutes.</p>"
+    value: >-
+      <p>Malicious elves cause your eyes and lungs to swell with water, as well
+      as your nails to become black, a sign of foul magicks. You will
+      occasionally (see occasional effects) suffer bouts of suffocation lasting
+      1d10 minutes.</p>
     chat: ''
 effects: []
 folder: null
 sort: 0
 flags: {}
 _key: '!items!diswaterelfsplag'
+

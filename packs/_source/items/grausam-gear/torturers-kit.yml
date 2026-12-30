@@ -1,0 +1,60 @@
+_id: y1sfxLtTyHrGTz89
+name: Torturer's Kit
+type: tool
+img: icons/containers/bags/pouch-leather-green.webp
+system:
+  description:
+    value: <p>The instruments of a torturer.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  quantity: 1
+  weight:
+    value: 3
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  attunement: ''
+  equipped: false
+  rarity: ''
+  identified: true
+  ability: cha
+  chatFlavor: ''
+  proficient: null
+  bonus: ''
+  type:
+    value: ''
+    baseItem: torturer
+  unidentified:
+    description: ''
+  container: null
+  properties: []
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  activities: {}
+  attuned: false
+  identifier: torturers-kit
+effects: []
+folder: RV3SLi75EOht7OOi
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!y1sfxLtTyHrGTz89'
+

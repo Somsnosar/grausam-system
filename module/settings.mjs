@@ -694,15 +694,6 @@ export function applyLegacyRules() {
     delete DND5E.transformation.presets[preset].settings.tempFormula;
   }
 
-  // Adjust language categories.
-  delete DND5E.languages.standard.children.sign;
-  DND5E.languages.exotic.children.draconic = DND5E.languages.standard.children.draconic;
-  delete DND5E.languages.standard.children.draconic;
-  DND5E.languages.cant = DND5E.languages.exotic.children.cant;
-  delete DND5E.languages.exotic.children.cant;
-  DND5E.languages.druidic = DND5E.languages.exotic.children.druidic;
-  delete DND5E.languages.exotic.children.druidic;
-
   // Stunned stops movement in legacy & surprised doesn't provide initiative disadvantage.
   DND5E.conditionEffects.noMovement.add("stunned");
   DND5E.conditionEffects.initiativeAdvantage.delete("invisible");

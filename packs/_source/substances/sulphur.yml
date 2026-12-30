@@ -8,7 +8,9 @@ system:
     value: substance
     subtype: ''
   description:
-    value: <p>Violently combustible, though inhibited by moisture. Must be let to dry fully.</p>
+    value: >-
+      <p>Violently combustible, though inhibited by moisture. Must be let to dry
+      fully.</p>
     chat: ''
   quantity: 10
   weight:
@@ -21,3 +23,4 @@ flags:
   dnd5e:
     substanceId: sulphur
 _key: '!items!suffsulphur00000'
+

@@ -1,0 +1,96 @@
+_id: kHBX08pfQeLLr57t
+name: Body Deformity
+ownership:
+  default: 0
+type: feat
+system:
+  description:
+    value: >-
+      <p>You are horribly deformed, perhaps appearing near split in Twain,
+      possessing a second spine, or the like.</p><p>Your speed is
+      30ft.</p><p>Damage inflicted upon you by a creature you can see or
+      otherwise perceive is reduced by an amount equal to your proficiency
+      bonus. Damage reduced in this way cannot be reduced below 1.</p><p>When
+      taking an ASI, you have the choice of increasing strength or
+      constitution.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: race
+    subtype: ''
+  requirements: Unrechtom
+  properties: []
+  activities: {}
+  enchant: {}
+  prerequisites:
+    level: null
+  identifier: body-deformity
+flags:
+  dnd5e:
+    asi:
+      abilities:
+        - str
+        - con
+img: icons/magic/symbols/star-solid-gold.webp
+effects:
+  - name: Body Deformity
+    img: icons/magic/symbols/star-solid-gold.webp
+    origin: null
+    _id: cxX4dlmdLZhu8Ng8
+    type: base
+    system: {}
+    changes:
+      - key: system.attributes.movement.walk
+        mode: 5
+        value: '30'
+        priority: null
+    disabled: false
+    duration:
+      startTime: null
+      combat: null
+      seconds: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      duplicateSource: null
+      coreVersion: '13.344'
+      systemId: dnd5e
+      systemVersion: 5.3.3
+      createdTime: 1766000000000
+      modifiedTime: 1766000000000
+      lastModifiedBy: dnd5ebuilder0000
+      exportSource: null
+    _key: '!items.effects!kHBX08pfQeLLr57t.cxX4dlmdLZhu8Ng8'
+folder: Irjo9j9Lp0NF1WvE
+sort: 0
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!kHBX08pfQeLLr57t'
+

@@ -1,14 +1,16 @@
 name: Scabber
 type: background
-img: icons/equipment/chest/shirt-collared-brown.webp
+img: icons/environment/people/commoner.webp
 system:
   description:
-    value: <p>You are a vile crook, banding together with those alike yourself to
-      terrify and purloin the innocent. You use cruel and brutal methods to spread
-      fear.</p><hr /><p><strong>Skill Proficiencies:</strong> Deception, Stealth</p><p><strong>Tool
-      Proficiencies:</strong> None</p><p><strong>Languages:</strong> One of your choice</p><p><strong>Equipment:</strong>
-      A Burglar's Pack, a set of common clothes, a pouch, perfume (vial), chalk, and
-      2gp</p>
+    value: >-
+      <p>You are a vile crook, banding together with those alike yourself to
+      terrify and purloin the innocent. You use cruel and brutal methods to
+      spread fear.</p><hr /><p><strong>Skill Proficiencies:</strong> Deception,
+      Stealth</p><p><strong>Tool Proficiencies:</strong>
+      None</p><p><strong>Languages:</strong> One of your
+      choice</p><p><strong>Equipment:</strong> A Burglar's Pack, a set of common
+      clothes, a pouch, perfume (vial), chalk, and 2gp</p>
     chat: ''
   source:
     custom: Grausam
@@ -17,81 +19,57 @@ system:
     license: ''
     rules: '2014'
   advancement:
-  - _id: B6bcFV2Fvk6IJgck
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: true
-      grants:
-      - skills:dec
-      - skills:ste
-      choices: []
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: lCYhiaTZ80KaR1QI
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - languages:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  startingEquipment:
-  - type: AND
-    _id: FK9Ze8ZNDTRvBG6r
-    group: ''
-    sort: 100000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.xsB7Y2WI476kvOt4
-    _id: JneCtB5VCzO7zho2
-    group: FK9Ze8ZNDTRvBG6r
-    sort: 200000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.8RXjiddJ6VGyE7vB
-    _id: aD4FqJkKekfkAkrz
-    group: FK9Ze8ZNDTRvBG6r
-    sort: 300000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
-    _id: Y4WzRD1FNfuJjA9X
-    group: FK9Ze8ZNDTRvBG6r
-    sort: 400000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.LECtCKWa0mt0Vy1U
-    _id: KyfKr45lcAfW3kCC
-    group: FK9Ze8ZNDTRvBG6r
-    sort: 500000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.5fJn3LQ2eQG7luEO
-    _id: lEv31GMkjsFZ36Ux
-    group: FK9Ze8ZNDTRvBG6r
-    sort: 600000
-    requiresProficiency: false
-  - type: currency
-    count: 2
-    key: gp
-    _id: rlLgqoeMlyYkf2FG
-    group: FK9Ze8ZNDTRvBG6r
-    sort: 700000
-    requiresProficiency: false
+    - _id: Uuu0oi1dRrgg08lK
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - skills:dec
+          - skills:ste
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: TBqp6OIRCdztfJU4
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - languages:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: WX8KTM5BD117HOEz
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.items.Item.xsB7Y2WI476kvOt4
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.8RXjiddJ6VGyE7vB
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.uuh4UH3Jx5CsFjdA
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.5fJn3LQ2eQG7luEO
+            optional: false
+          - uuid: Compendium.dnd5e.backgrounds.Item.yfLdNcBMeZCXR7cK
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Starting Equipment
   identifier: scabber
 effects: []
 folder: null
@@ -99,14 +77,15 @@ sort: 0
 ownership:
   default: 0
 flags: {}
-_id: uLDT1pPzYsyw0EAz
+_id: J5VzkQltyK5PDY1m
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1798502400000
-  modifiedTime: 1798502400000
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
-_key: '!items!uLDT1pPzYsyw0EAz'
+_key: '!items!J5VzkQltyK5PDY1m'
+

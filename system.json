@@ -159,34 +159,6 @@
   },
   "packs": [
     {
-      "name": "heroes",
-      "label": "Starter Heroes",
-      "system": "dnd5e",
-      "path": "packs/heroes",
-      "type": "Actor",
-      "private": false,
-      "flags": {
-        "dnd5e": {
-          "sourceBook": "SRD 5.1",
-          "types": ["character"]
-        }
-      }
-    },
-    {
-      "name": "monsters",
-      "label": "Monsters (SRD)",
-      "system": "dnd5e",
-      "path": "packs/monsters",
-      "type": "Actor",
-      "private": false,
-      "flags": {
-        "dnd5e": {
-          "sourceBook": "SRD 5.1",
-          "types": ["npc"]
-        }
-      }
-    },
-    {
       "name": "substances",
       "label": "Substances",
       "system": "dnd5e",
@@ -364,20 +336,6 @@
       }
     },
     {
-      "name": "monsterfeatures",
-      "label": "Monster Features (SRD)",
-      "system": "dnd5e",
-      "path": "packs/monsterfeatures",
-      "type": "Item",
-      "private": false,
-      "flags": {
-        "dnd5e": {
-          "sourceBook": "SRD 5.1",
-          "types": ["feat", "weapon"]
-        }
-      }
-    },
-    {
       "name": "rules",
       "label": "Rules (SRD)",
       "system": "dnd5e",
@@ -407,8 +365,7 @@
       "color": "#cd2c1e",
       "packs": [
         "rules",
-        "tables",
-        "heroes"
+        "tables"
       ],
       "folders": [
         {
@@ -431,15 +388,6 @@
             "items",
             "spells",
             "tradegoods"
-          ]
-        },
-        {
-          "name": "Monsters",
-          "sorting": "m",
-          "color": "#7d160c",
-          "packs": [
-            "monsters",
-            "monsterfeatures"
           ]
         }
       ]

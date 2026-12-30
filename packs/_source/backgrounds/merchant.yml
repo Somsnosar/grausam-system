@@ -1,14 +1,16 @@
 name: Merchant
 type: background
-img: icons/equipment/chest/robe-layered-white.webp
+img: icons/environment/people/commoner.webp
 system:
   description:
-    value: <p>You are a merchant, a purveyor of goods & service of some sort, thus
-      one in search of material and social wealth.</p><hr /><p><strong>Skill Proficiencies:</strong>
-      Persuasion, Deception</p><p><strong>Tool Proficiencies:</strong> Any one gaming
-      set of your choice</p><p><strong>Languages:</strong> Three of your choice</p><p><strong>Equipment:</strong>
-      A Diplomat's Pack, a set of fine clothes, a merchant's scale, and a pouch containing
-      25gp</p>
+    value: >-
+      <p>You are a merchant, a purveyor of goods & service of some sort, thus
+      one in search of material and social wealth.</p><hr /><p><strong>Skill
+      Proficiencies:</strong> Persuasion, Deception</p><p><strong>Tool
+      Proficiencies:</strong> Any one gaming set of your
+      choice</p><p><strong>Languages:</strong> Three of your
+      choice</p><p><strong>Equipment:</strong> A Diplomat's Pack, a set of fine
+      clothes, a merchant's scale, and a pouch containing 25gp</p>
     chat: ''
   source:
     custom: Grausam
@@ -17,88 +19,69 @@ system:
     license: ''
     rules: '2014'
   advancement:
-  - _id: Hzn9OeTwGsxydrWB
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: true
-      grants:
-      - skills:per
-      - skills:dec
-      choices: []
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: k7a2XonH9BNuciCQ
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 1
-        pool:
-        - tool:game:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  - _id: 4QzEtOTt76QD7uQ6
-    type: Trait
-    configuration:
-      mode: default
-      allowReplacements: false
-      grants: []
-      choices:
-      - count: 3
-        pool:
-        - languages:*
-    level: 0
-    title: ''
-    value:
-      chosen: []
-  startingEquipment:
-  - type: AND
-    _id: lYXwlricGyqCuU9w
-    group: ''
-    sort: 100000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.Qy2aRjl4iQ8EmaT5
-    _id: JiVgVlMtdltvaLM3
-    group: lYXwlricGyqCuU9w
-    sort: 200000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.FqFmdzIBUSxFKKfi
-    _id: Mz4lbnRAGM0SCTHH
-    group: lYXwlricGyqCuU9w
-    sort: 300000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.vJvb6fx3JVPmhG8x
-    _id: hvgBQ0HxGMEnpjGF
-    group: lYXwlricGyqCuU9w
-    sort: 400000
-    requiresProficiency: false
-  - type: linked
-    count: null
-    key: Compendium.dnd5e.items.Item.9bWTRRDym06PzSAf
-    _id: xU9yqHfQxuSTmpBn
-    group: lYXwlricGyqCuU9w
-    sort: 500000
-    requiresProficiency: false
-  - type: currency
-    count: 25
-    key: gp
-    _id: wBQSTXQHGwAnsR6A
-    group: lYXwlricGyqCuU9w
-    sort: 600000
-    requiresProficiency: false
+    - _id: Rl7A6KNO9op0jDcj
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants:
+          - skills:per
+          - skills:dec
+        choices: []
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: QUqmJqAgnwuEJESP
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: true
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - tool:game:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: hZgtlFtqKEUtvPsZ
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 3
+            pool:
+              - languages:*
+      level: 0
+      title: ''
+      value:
+        chosen: []
+    - _id: hZUxzHpJumo26AVY
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.items.Item.Qy2aRjl4iQ8EmaT5
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.3OXueEpvDDCVfGFA
+            optional: false
+          - uuid: Compendium.dnd5e.items.Item.vJvb6fx3JVPmhG8x
+            optional: false
+          - uuid: Compendium.dnd5e.backgrounds.Item.Clt0B0kr77CpdgTT
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Starting Equipment
   identifier: merchant
 effects: []
 folder: null
@@ -106,14 +89,15 @@ sort: 0
 ownership:
   default: 0
 flags: {}
-_id: cba8N896MhK4ibej
+_id: SbhyXAhXtssYI8yJ
 _stats:
   duplicateSource: null
   coreVersion: '13.344'
   systemId: dnd5e
-  systemVersion: 4.0.0
-  createdTime: 1798502400000
-  modifiedTime: 1798502400000
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
-_key: '!items!cba8N896MhK4ibej'
+_key: '!items!SbhyXAhXtssYI8yJ'
+

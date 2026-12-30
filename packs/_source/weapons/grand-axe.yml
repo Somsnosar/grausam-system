@@ -51,7 +51,7 @@ system:
       denomination: 12
       bonus: ''
       types:
-      - slashing
+        - slashing
       custom:
         enabled: false
         formula: ''
@@ -67,8 +67,8 @@ system:
     dt: null
     conditions: ''
   properties:
-  - hvy
-  - stu
+    - hvy
+    - stu
   proficient: null
   type:
     value: martialM
@@ -164,3 +164,4 @@ _stats:
   lastModifiedBy: dnd5ebuilder0000
   exportSource: null
 _key: '!items!4UHrrBC43tMei7CN'
+

@@ -1,0 +1,110 @@
+_id: PM4EnMzo3xDJerX5
+name: Magierziege (Vaunnt)
+type: race
+img: icons/environment/people/commoner.webp
+system:
+  description:
+    value: >-
+      <p>The Gräusambewohner are a people of, generally, incredibly agile,
+      goat-like bipeds who generally group into subterranean tribes which do not
+      interact with the society of man. They are the chosen people of the
+      sprawling ancient, Psilofyr, and represent it within the Grell.
+      Gräusambewohner is the name given to them by the Church of the Good
+      Chalice, though they call each other 'Pan'. They will be referred to as
+      pan within this document, due to the ease of transcription. Their language
+      is suited only for their specific phenom, and thus is impossible to
+      achieve fluency in as a common man, though inversely, common languages are
+      likewise difficult for pan. They will speak with a distinctive 'pan'
+      accent, which is characterized by prolonged "ss" and "eh" sounds, as well
+      as propensity to 'roll' 'r' and 'la' sounds. This is not such a noticeable
+      quirk in romance-era languages, such as Wozlan, thus the believed
+      connection to why many surface-pan persist within Sanalund.</p><hr
+      /><p>The least widespread, and most noble form of pan. Denominated
+      'Magierziege', Vaunnt have always been seen as practicing some form of
+      arcane magiks, or in devout priesthood to Psilofyr. The ruling class of
+      the Eastern Underground consists of Vaunnt, they can be seen as the
+      Höherom of the subsurface. They are taller and weigh more than Tun, and
+      their horns grow from the sides of their heads, and can curve purely
+      upwards or recurve straight.</p><p><strong>Speed.</strong> Your walking
+      speed is 25 ft.</p><p><strong>Size.</strong> Your size is
+      medium.</p><p><strong>Lifespan.</strong> Your lifespan is about 300
+      years.</p><h3>Magier die Tüchtigkeit</h3><p>When casting a spell, roll
+      1d20. If the result is 15 or above, you do not consume a spell
+      slot.</p><p>When taking an ASI, you can increase wisdom or
+      intelligence.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  identifier: magierziege-vaunnt
+  advancement:
+    - _id: wNChp7zO13CWOrVu
+      type: Size
+      configuration:
+        sizes:
+          - med
+      value:
+        size: ''
+      level: 1
+      title: ''
+      hint: Your size is medium.
+    - _id: zb7qUU2hRh1Lmpfy
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.races.Item.l6mVLBVLmsdZIjNq
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Racial Traits
+  movement:
+    burrow: null
+    climb: null
+    fly: null
+    swim: null
+    walk: 25
+    units: ft
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: ft
+    special: ''
+  type:
+    value: humanoid
+    subtype: pan
+    custom: ''
+effects: []
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    asi:
+      abilities:
+        - wis
+        - int
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+sort: 0
+folder: EclRbxW2jo6hieFZ
+_key: '!items!PM4EnMzo3xDJerX5'
+

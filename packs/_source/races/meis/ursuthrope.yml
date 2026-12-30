@@ -1,0 +1,101 @@
+_id: 1GZ7ilFcYAV2KTNp
+name: Ursuthrope
+type: race
+img: icons/environment/people/commoner.webp
+system:
+  description:
+    value: >-
+      <p>'Demi' men. They are resembling both beast and man. Often deformed fur,
+      snout, and horn sprout from the cursed flesh of the Mëis. Their faces can
+      vary from resembling their respective breed to simply having a beast's
+      head. Should one be born to a noble family, it serves as an omen of their
+      disgrace. Perceived as wholly lesser than the common man, for blood of
+      wild beasts run in their veins. Human speech was not composed to be spoken
+      by a beast, and so language is difficult for these creatures, certain
+      pronunciations are impossible and speech has a distinct accent which is
+      often perceived as 'savage' or 'primal'.</p><hr /><p>A humanoid bear. They
+      tend to resemble far more bears than men, though stand on two feet. They
+      are large, strong creatures who are possess thick fur and hide across
+      their entire bodies.</p><p><strong>Speed.</strong> Your walking speed is
+      30 ft.</p><p><strong>Size.</strong> Your size is
+      large.</p><p><strong>Lifespan.</strong> Your lifespan is about 35
+      years.</p><h3>Mass of Destruction</h3><p>You can wield a heavy weapon in
+      one hand if you are strong enough to wield it in two. All weapons gain the
+      'light' property if held by you.</p><p>When taking an ASI, you have the
+      choice of increasing strength or constitution.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  identifier: ursuthrope
+  advancement:
+    - _id: vh2BtVuZCxZlMWZs
+      type: Size
+      configuration:
+        sizes:
+          - lg
+      value:
+        size: ''
+      level: 1
+      title: ''
+      hint: Your size is large.
+    - _id: oEBctjtwEf39XytG
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.races.Item.NSyWxEvz5JOKyIZf
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Racial Traits
+  movement:
+    burrow: null
+    climb: null
+    fly: null
+    swim: null
+    walk: 30
+    units: ft
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: ft
+    special: ''
+  type:
+    value: humanoid
+    subtype: meis
+    custom: ''
+effects: []
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    asi:
+      abilities:
+        - str
+        - con
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+sort: 0
+folder: CmYpR9KqNANzXEBx
+_key: '!items!1GZ7ilFcYAV2KTNp'
+

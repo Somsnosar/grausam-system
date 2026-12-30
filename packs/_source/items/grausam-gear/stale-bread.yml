@@ -1,0 +1,48 @@
+_id: RDFfj82ocEs3sHod
+name: Half-Eaten Scrap of Stale Bread
+type: loot
+img: icons/sundries/survival/soap.webp
+system:
+  description:
+    value: <p>A half-eaten scrap of stale bread.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 2
+    denomination: cp
+  rarity: ''
+  identified: true
+  type:
+    value: ''
+    subtype: ''
+  unidentified:
+    description: ''
+  container: null
+  properties: []
+  identifier: stale-bread
+effects: []
+folder: RV3SLi75EOht7OOi
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!items!RDFfj82ocEs3sHod'
+

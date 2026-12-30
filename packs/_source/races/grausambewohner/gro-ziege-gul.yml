@@ -1,0 +1,113 @@
+_id: QisFjdKCwAGcg41N
+name: Großziege (Gul)
+type: race
+img: icons/environment/people/commoner.webp
+system:
+  description:
+    value: >-
+      <p>The Gräusambewohner are a people of, generally, incredibly agile,
+      goat-like bipeds who generally group into subterranean tribes which do not
+      interact with the society of man. They are the chosen people of the
+      sprawling ancient, Psilofyr, and represent it within the Grell.
+      Gräusambewohner is the name given to them by the Church of the Good
+      Chalice, though they call each other 'Pan'. They will be referred to as
+      pan within this document, due to the ease of transcription. Their language
+      is suited only for their specific phenom, and thus is impossible to
+      achieve fluency in as a common man, though inversely, common languages are
+      likewise difficult for pan. They will speak with a distinctive 'pan'
+      accent, which is characterized by prolonged "ss" and "eh" sounds, as well
+      as propensity to 'roll' 'r' and 'la' sounds. This is not such a noticeable
+      quirk in romance-era languages, such as Wozlan, thus the believed
+      connection to why many surface-pan persist within Sanalund.</p><hr /><p>A
+      comparatively sparse form of pan. Denominated 'Großziege', Gul are truly
+      large and powerful beings, capable of lifting stone cubes the height of
+      the Tun. The Gul are forbidden from living within the protective walls of
+      the subterranean ziggurats and are the most common to observe from the
+      shallow caves. Some Gul who have grown to immense size and strength often
+      enlisted to be either the builders or protectors of the very ziggurats
+      they were denied from. It is truly easy to realize unfairness when
+      observing another species, I wonder how much of this could apply to us?
+      Though I wonder if my judgement is facile, not as if I could speak to the
+      Pan personally.</p><p><strong>Speed.</strong> Your walking speed is 30
+      ft.</p><p><strong>Size.</strong> Your size is
+      large.</p><p><strong>Lifespan.</strong> Your lifespan is about 50
+      years.</p><h3>Burden of the Carrier</h3><p>For every 5lbs a weapon you are
+      proficient in, and are holding weighs, deal an additional 1 bludgeoning
+      damage when making damage rolls with said weapon.</p><p>When taking an
+      ASI, you can increase strength or constitution.</p>
+    chat: ''
+  source:
+    custom: Grausam
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+  identifier: gro-ziege-gul
+  advancement:
+    - _id: 3kllnlZC05Wl5ShQ
+      type: Size
+      configuration:
+        sizes:
+          - lg
+      value:
+        size: ''
+      level: 1
+      title: ''
+      hint: Your size is large.
+    - _id: ywofF1EF98rsF4cw
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.races.Item.hSMhRORzMM1uOXJE
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+      level: 0
+      title: Racial Traits
+  movement:
+    burrow: null
+    climb: null
+    fly: null
+    swim: null
+    walk: 30
+    units: ft
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: ft
+    special: ''
+  type:
+    value: humanoid
+    subtype: pan
+    custom: ''
+effects: []
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    asi:
+      abilities:
+        - str
+        - con
+_stats:
+  duplicateSource: null
+  coreVersion: '13.344'
+  systemId: dnd5e
+  systemVersion: 5.3.3
+  createdTime: 1766000000000
+  modifiedTime: 1766000000000
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+sort: 0
+folder: EclRbxW2jo6hieFZ
+_key: '!items!QisFjdKCwAGcg41N'
+
